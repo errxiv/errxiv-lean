@@ -1,0 +1,13 @@
+import Mathlib.Analysis.InnerProductSpace.Basic
+#check real_inner_self_eq_norm_sq
+#check norm_sub_sq_real
+#check norm_sq_eq_real_inner
+#check real_inner_comm
+#check real_inner_smul_left
+#check inner_sub_left
+#check norm_sub_le_iff
+#check sq_le_sq₀
+#check sub_sub_sub_comm
+#check inner_sub_right
+#check norm_eq_zero
+#check neg_nonneg

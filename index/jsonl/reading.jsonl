@@ -1,0 +1,330 @@
+{"plan":"one","w":"W119997944","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"one","w":"W1566625883","selected":1,"mandatory":0,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"one","w":"W1630192938","selected":1,"mandatory":0,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"one","w":"W1638511702","selected":1,"mandatory":1,"possible":1,"scope":"基追踪与零空间条件 / 单位核向量集中到一半则恢复失败"}
+{"plan":"one","w":"W1675061566","selected":1,"mandatory":0,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"one","w":"W1774526428","selected":0,"mandatory":0,"possible":0,"scope":"随机合并保留行支撑"}
+{"plan":"one","w":"W1860736741","selected":1,"mandatory":0,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"one","w":"W1922757677","selected":1,"mandatory":0,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"one","w":"W1948737560","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"one","w":"W1966946151","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"one","w":"W1967020502","selected":1,"mandatory":0,"possible":1,"scope":"近端映射牢固非扩张 / 最小点与不动点 / 标量近端的区间收缩 / 前向后向不动点"}
+{"plan":"one","w":"W1967357291","selected":1,"mandatory":1,"possible":1,"scope":"容量分配 / 低秩测试的内积界"}
+{"plan":"one","w":"W1974335001","selected":1,"mandatory":0,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"one","w":"W1974499748","selected":0,"mandatory":0,"possible":0,"scope":"核支撑下界保证单个稀疏解唯一"}
+{"plan":"one","w":"W1976709621","selected":1,"mandatory":1,"possible":1,"scope":"相干性保证唯一最稀疏解 / 核支撑下界保证单个稀疏解唯一"}
+{"plan":"one","w":"W1978885364","selected":1,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"one","w":"W1980454827","selected":0,"mandatory":0,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"one","w":"W1983579205","selected":1,"mandatory":0,"possible":1,"scope":"最小点与不动点 / 标量近端的区间收缩 / 正交坐标可分最小化 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"one","w":"W1984305442","selected":1,"mandatory":0,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"one","w":"W1986184145","selected":1,"mandatory":0,"possible":1,"scope":"积列相干性"}
+{"plan":"one","w":"W1988529089","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"one","w":"W1988828143","selected":1,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"one","w":"W1993335267","selected":1,"mandatory":0,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"one","w":"W1998310695","selected":1,"mandatory":0,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"one","w":"W1998812875","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"one","w":"W1998991750","selected":0,"mandatory":0,"possible":0,"scope":"缩放梯度与余强单调性"}
+{"plan":"one","w":"W1999788007","selected":1,"mandatory":0,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"one","w":"W2004544971","selected":1,"mandatory":0,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"one","w":"W2006262045","selected":0,"mandatory":0,"possible":1,"scope":"近端映射牢固非扩张 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"one","w":"W2006579621","selected":1,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"one","w":"W2010825468","selected":1,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"one","w":"W2011240585","selected":0,"mandatory":0,"possible":0,"scope":"低秩测试的内积界"}
+{"plan":"one","w":"W2011359124","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"one","w":"W2015418199","selected":0,"mandatory":0,"possible":0,"scope":"不交支撑近似正交"}
+{"plan":"one","w":"W2017761965","selected":1,"mandatory":0,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"one","w":"W2018784354","selected":0,"mandatory":0,"possible":1,"scope":"近端映射牢固非扩张"}
+{"plan":"one","w":"W2018990310","selected":0,"mandatory":0,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"one","w":"W2019741018","selected":0,"mandatory":0,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"one","w":"W2022098235","selected":0,"mandatory":0,"possible":0,"scope":"容量分配"}
+{"plan":"one","w":"W2023982864","selected":0,"mandatory":0,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"one","w":"W2025223969","selected":1,"mandatory":0,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"one","w":"W2025666718","selected":0,"mandatory":0,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"one","w":"W2028191993","selected":0,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"one","w":"W2030254567","selected":1,"mandatory":1,"possible":1,"scope":"牢固非扩张与反射 / 极大单调图的预解式 / 缩放梯度与余强单调性"}
+{"plan":"one","w":"W2037964547","selected":0,"mandatory":0,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"one","w":"W2040167422","selected":0,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"one","w":"W2044762091","selected":1,"mandatory":1,"possible":1,"scope":"张成空间相同保留联合稀疏解 / 随机合并保留行支撑 / 行圆盘覆盖所有特征值"}
+{"plan":"one","w":"W2051237969","selected":0,"mandatory":0,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"one","w":"W2056636001","selected":0,"mandatory":0,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"one","w":"W2058532290","selected":0,"mandatory":0,"possible":0,"scope":"牢固非扩张与反射 / 极大单调图的预解式"}
+{"plan":"one","w":"W2064436512","selected":0,"mandatory":0,"possible":0,"scope":"行圆盘覆盖所有特征值"}
+{"plan":"one","w":"W2065321782","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"one","w":"W2072327470","selected":1,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"one","w":"W2082473969","selected":1,"mandatory":0,"possible":1,"scope":"正交坐标可分最小化 / 紧算子下的复合近端公式"}
+{"plan":"one","w":"W2082633388","selected":0,"mandatory":0,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"one","w":"W2083080669","selected":1,"mandatory":0,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"one","w":"W2083138589","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"one","w":"W2087445541","selected":0,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"one","w":"W2090778665","selected":0,"mandatory":0,"possible":1,"scope":"积列相干性"}
+{"plan":"one","w":"W2093564504","selected":0,"mandatory":0,"possible":0,"scope":"不交支撑近似正交"}
+{"plan":"one","w":"W2096504426","selected":0,"mandatory":0,"possible":0,"scope":"张成空间相同保留联合稀疏解"}
+{"plan":"one","w":"W2098996169","selected":1,"mandatory":0,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"one","w":"W2100556411","selected":1,"mandatory":0,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"one","w":"W2112405755","selected":1,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"one","w":"W2114503967","selected":0,"mandatory":0,"possible":0,"scope":"相干性保证唯一最稀疏解"}
+{"plan":"one","w":"W2114748345","selected":0,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"one","w":"W2115139597","selected":1,"mandatory":0,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"one","w":"W2116148865","selected":1,"mandatory":0,"possible":1,"scope":"稀疏单射与核支撑"}
+{"plan":"one","w":"W2119323121","selected":1,"mandatory":0,"possible":1,"scope":"三段移位不等式"}
+{"plan":"one","w":"W2120961178","selected":0,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"one","w":"W2126444227","selected":1,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"one","w":"W2127114523","selected":0,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"one","w":"W2127300249","selected":0,"mandatory":0,"possible":0,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"one","w":"W2127455914","selected":0,"mandatory":0,"possible":0,"scope":"基追踪与零空间条件"}
+{"plan":"one","w":"W2128007683","selected":0,"mandatory":0,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"one","w":"W2132702454","selected":0,"mandatory":0,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"one","w":"W2135660950","selected":0,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"one","w":"W2135780853","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"one","w":"W2136863976","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"one","w":"W2137198385","selected":0,"mandatory":0,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"one","w":"W2137959902","selected":0,"mandatory":0,"possible":1,"scope":"三段移位不等式"}
+{"plan":"one","w":"W2140466267","selected":0,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"one","w":"W2142280715","selected":0,"mandatory":0,"possible":1,"scope":"正交坐标可分最小化 / 前向后向不动点 / 紧算子下的复合近端公式"}
+{"plan":"one","w":"W2142971061","selected":0,"mandatory":0,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"one","w":"W2147276092","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"one","w":"W2147846067","selected":0,"mandatory":0,"possible":0,"scope":"基追踪与零空间条件"}
+{"plan":"one","w":"W2149206122","selected":1,"mandatory":1,"possible":1,"scope":"严格最优证书 / 最小二乘加绝对值惩罚的最优条件"}
+{"plan":"one","w":"W2152374199","selected":0,"mandatory":0,"possible":0,"scope":"基追踪与零空间条件"}
+{"plan":"one","w":"W2153609494","selected":0,"mandatory":0,"possible":0,"scope":"核支撑下界保证单个稀疏解唯一 / 张成空间相同保留联合稀疏解"}
+{"plan":"one","w":"W2154332973","selected":0,"mandatory":0,"possible":0,"scope":"单位核向量集中到一半则恢复失败"}
+{"plan":"one","w":"W2157969180","selected":0,"mandatory":0,"possible":0,"scope":"严格最优证书"}
+{"plan":"one","w":"W2160074925","selected":0,"mandatory":0,"possible":0,"scope":"基追踪与零空间条件"}
+{"plan":"one","w":"W2160396672","selected":0,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"one","w":"W2160979406","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降 / 不交支撑近似正交"}
+{"plan":"one","w":"W2162451874","selected":1,"mandatory":0,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"one","w":"W2163112044","selected":0,"mandatory":0,"possible":0,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"one","w":"W2164094257","selected":0,"mandatory":0,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"one","w":"W2164452299","selected":0,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"one","w":"W2164696938","selected":0,"mandatory":0,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"one","w":"W2166207339","selected":0,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"one","w":"W2171534739","selected":0,"mandatory":0,"possible":0,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"one","w":"W2289917018","selected":0,"mandatory":0,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"one","w":"W2508393166","selected":0,"mandatory":0,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"one","w":"W2532988047","selected":1,"mandatory":0,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"one","w":"W2552015277","selected":0,"mandatory":0,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"one","w":"W2557873547","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"one","w":"W2565293665","selected":0,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"one","w":"W2962738640","selected":0,"mandatory":0,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"one","w":"W2963898043","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"one","w":"W2964026624","selected":0,"mandatory":0,"possible":1,"scope":"稀疏单射与核支撑"}
+{"plan":"two","w":"W119997944","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"two","w":"W1566625883","selected":1,"mandatory":1,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"two","w":"W1630192938","selected":1,"mandatory":1,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"two","w":"W1638511702","selected":1,"mandatory":1,"possible":1,"scope":"基追踪与零空间条件 / 单位核向量集中到一半则恢复失败"}
+{"plan":"two","w":"W1675061566","selected":1,"mandatory":1,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"two","w":"W1774526428","selected":1,"mandatory":1,"possible":1,"scope":"随机合并保留行支撑"}
+{"plan":"two","w":"W1860736741","selected":1,"mandatory":1,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"two","w":"W1922757677","selected":1,"mandatory":1,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"two","w":"W1948737560","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"two","w":"W1966946151","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"two","w":"W1967020502","selected":1,"mandatory":1,"possible":1,"scope":"近端映射牢固非扩张 / 最小点与不动点 / 标量近端的区间收缩 / 前向后向不动点"}
+{"plan":"two","w":"W1967357291","selected":1,"mandatory":1,"possible":1,"scope":"容量分配 / 低秩测试的内积界"}
+{"plan":"two","w":"W1974335001","selected":1,"mandatory":1,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"two","w":"W1974499748","selected":0,"mandatory":0,"possible":0,"scope":"核支撑下界保证单个稀疏解唯一"}
+{"plan":"two","w":"W1976709621","selected":1,"mandatory":1,"possible":1,"scope":"相干性保证唯一最稀疏解 / 核支撑下界保证单个稀疏解唯一"}
+{"plan":"two","w":"W1978885364","selected":1,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"two","w":"W1980454827","selected":1,"mandatory":1,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"two","w":"W1983579205","selected":1,"mandatory":1,"possible":1,"scope":"最小点与不动点 / 标量近端的区间收缩 / 正交坐标可分最小化 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"two","w":"W1984305442","selected":1,"mandatory":1,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"two","w":"W1986184145","selected":1,"mandatory":1,"possible":1,"scope":"积列相干性"}
+{"plan":"two","w":"W1988529089","selected":1,"mandatory":1,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"two","w":"W1988828143","selected":1,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"two","w":"W1993335267","selected":1,"mandatory":1,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"two","w":"W1998310695","selected":1,"mandatory":1,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"two","w":"W1998812875","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"two","w":"W1998991750","selected":1,"mandatory":1,"possible":1,"scope":"缩放梯度与余强单调性"}
+{"plan":"two","w":"W1999788007","selected":1,"mandatory":1,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"two","w":"W2004544971","selected":1,"mandatory":1,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"two","w":"W2006262045","selected":1,"mandatory":1,"possible":1,"scope":"近端映射牢固非扩张 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"two","w":"W2006579621","selected":1,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"two","w":"W2010825468","selected":1,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"two","w":"W2011240585","selected":1,"mandatory":1,"possible":1,"scope":"低秩测试的内积界"}
+{"plan":"two","w":"W2011359124","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"two","w":"W2015418199","selected":0,"mandatory":0,"possible":0,"scope":"不交支撑近似正交"}
+{"plan":"two","w":"W2017761965","selected":1,"mandatory":1,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"two","w":"W2018784354","selected":0,"mandatory":0,"possible":0,"scope":"近端映射牢固非扩张"}
+{"plan":"two","w":"W2018990310","selected":1,"mandatory":1,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"two","w":"W2019741018","selected":1,"mandatory":1,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"two","w":"W2022098235","selected":1,"mandatory":1,"possible":1,"scope":"容量分配"}
+{"plan":"two","w":"W2023982864","selected":1,"mandatory":1,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"two","w":"W2025223969","selected":1,"mandatory":1,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"two","w":"W2025666718","selected":1,"mandatory":1,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"two","w":"W2028191993","selected":1,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"two","w":"W2030254567","selected":1,"mandatory":1,"possible":1,"scope":"牢固非扩张与反射 / 极大单调图的预解式 / 缩放梯度与余强单调性"}
+{"plan":"two","w":"W2037964547","selected":1,"mandatory":1,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"two","w":"W2040167422","selected":1,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"two","w":"W2044762091","selected":1,"mandatory":1,"possible":1,"scope":"张成空间相同保留联合稀疏解 / 随机合并保留行支撑 / 行圆盘覆盖所有特征值"}
+{"plan":"two","w":"W2051237969","selected":1,"mandatory":1,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"two","w":"W2056636001","selected":1,"mandatory":1,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"two","w":"W2058532290","selected":1,"mandatory":1,"possible":1,"scope":"牢固非扩张与反射 / 极大单调图的预解式"}
+{"plan":"two","w":"W2064436512","selected":1,"mandatory":1,"possible":1,"scope":"行圆盘覆盖所有特征值"}
+{"plan":"two","w":"W2065321782","selected":1,"mandatory":1,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"two","w":"W2072327470","selected":1,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"two","w":"W2082473969","selected":1,"mandatory":1,"possible":1,"scope":"正交坐标可分最小化 / 紧算子下的复合近端公式"}
+{"plan":"two","w":"W2082633388","selected":1,"mandatory":1,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"two","w":"W2083080669","selected":1,"mandatory":1,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"two","w":"W2083138589","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"two","w":"W2087445541","selected":1,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"two","w":"W2090778665","selected":1,"mandatory":1,"possible":1,"scope":"积列相干性"}
+{"plan":"two","w":"W2093564504","selected":0,"mandatory":0,"possible":0,"scope":"不交支撑近似正交"}
+{"plan":"two","w":"W2096504426","selected":0,"mandatory":0,"possible":0,"scope":"张成空间相同保留联合稀疏解"}
+{"plan":"two","w":"W2098996169","selected":1,"mandatory":1,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"two","w":"W2100556411","selected":1,"mandatory":1,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"two","w":"W2112405755","selected":1,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"two","w":"W2114503967","selected":1,"mandatory":1,"possible":1,"scope":"相干性保证唯一最稀疏解"}
+{"plan":"two","w":"W2114748345","selected":1,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"two","w":"W2115139597","selected":1,"mandatory":1,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"two","w":"W2116148865","selected":1,"mandatory":1,"possible":1,"scope":"稀疏单射与核支撑"}
+{"plan":"two","w":"W2119323121","selected":1,"mandatory":1,"possible":1,"scope":"三段移位不等式"}
+{"plan":"two","w":"W2120961178","selected":0,"mandatory":0,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"two","w":"W2126444227","selected":1,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"two","w":"W2127114523","selected":1,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"two","w":"W2127300249","selected":1,"mandatory":0,"possible":1,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"two","w":"W2127455914","selected":1,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"two","w":"W2128007683","selected":1,"mandatory":1,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"two","w":"W2132702454","selected":1,"mandatory":1,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"two","w":"W2135660950","selected":0,"mandatory":0,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"two","w":"W2135780853","selected":1,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"two","w":"W2136863976","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"two","w":"W2137198385","selected":1,"mandatory":1,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"two","w":"W2137959902","selected":1,"mandatory":1,"possible":1,"scope":"三段移位不等式"}
+{"plan":"two","w":"W2140466267","selected":1,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"two","w":"W2142280715","selected":1,"mandatory":1,"possible":1,"scope":"正交坐标可分最小化 / 前向后向不动点 / 紧算子下的复合近端公式"}
+{"plan":"two","w":"W2142971061","selected":1,"mandatory":1,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"two","w":"W2147276092","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"two","w":"W2147846067","selected":0,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"two","w":"W2149206122","selected":1,"mandatory":1,"possible":1,"scope":"严格最优证书 / 最小二乘加绝对值惩罚的最优条件"}
+{"plan":"two","w":"W2152374199","selected":0,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"two","w":"W2153609494","selected":1,"mandatory":1,"possible":1,"scope":"核支撑下界保证单个稀疏解唯一 / 张成空间相同保留联合稀疏解"}
+{"plan":"two","w":"W2154332973","selected":1,"mandatory":1,"possible":1,"scope":"单位核向量集中到一半则恢复失败"}
+{"plan":"two","w":"W2157969180","selected":1,"mandatory":1,"possible":1,"scope":"严格最优证书"}
+{"plan":"two","w":"W2160074925","selected":0,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"two","w":"W2160396672","selected":0,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"two","w":"W2160979406","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降 / 不交支撑近似正交"}
+{"plan":"two","w":"W2162451874","selected":1,"mandatory":1,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"two","w":"W2163112044","selected":0,"mandatory":0,"possible":1,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"two","w":"W2164094257","selected":1,"mandatory":1,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"two","w":"W2164452299","selected":0,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"two","w":"W2164696938","selected":1,"mandatory":1,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"two","w":"W2166207339","selected":0,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"two","w":"W2171534739","selected":0,"mandatory":0,"possible":1,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"two","w":"W2289917018","selected":1,"mandatory":1,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"two","w":"W2508393166","selected":1,"mandatory":1,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"two","w":"W2532988047","selected":1,"mandatory":1,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"two","w":"W2552015277","selected":1,"mandatory":1,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"two","w":"W2557873547","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"two","w":"W2565293665","selected":0,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"two","w":"W2962738640","selected":1,"mandatory":1,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"two","w":"W2963898043","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"two","w":"W2964026624","selected":1,"mandatory":1,"possible":1,"scope":"稀疏单射与核支撑"}
+{"plan":"separated","w":"W119997944","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降"}
+{"plan":"separated","w":"W1566625883","selected":1,"mandatory":1,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"separated","w":"W1630192938","selected":1,"mandatory":1,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"separated","w":"W1638511702","selected":1,"mandatory":1,"possible":1,"scope":"基追踪与零空间条件 / 单位核向量集中到一半则恢复失败"}
+{"plan":"separated","w":"W1675061566","selected":1,"mandatory":1,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"separated","w":"W1774526428","selected":1,"mandatory":1,"possible":1,"scope":"随机合并保留行支撑"}
+{"plan":"separated","w":"W1860736741","selected":1,"mandatory":1,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"separated","w":"W1922757677","selected":1,"mandatory":1,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"separated","w":"W1948737560","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"separated","w":"W1966946151","selected":1,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"separated","w":"W1967020502","selected":1,"mandatory":1,"possible":1,"scope":"近端映射牢固非扩张 / 最小点与不动点 / 标量近端的区间收缩 / 前向后向不动点"}
+{"plan":"separated","w":"W1967357291","selected":1,"mandatory":1,"possible":1,"scope":"容量分配 / 低秩测试的内积界"}
+{"plan":"separated","w":"W1974335001","selected":1,"mandatory":1,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"separated","w":"W1974499748","selected":0,"mandatory":0,"possible":0,"scope":"核支撑下界保证单个稀疏解唯一"}
+{"plan":"separated","w":"W1976709621","selected":1,"mandatory":1,"possible":1,"scope":"相干性保证唯一最稀疏解 / 核支撑下界保证单个稀疏解唯一"}
+{"plan":"separated","w":"W1978885364","selected":1,"mandatory":1,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"separated","w":"W1980454827","selected":1,"mandatory":1,"possible":1,"scope":"保留最大项的欧氏投影"}
+{"plan":"separated","w":"W1983579205","selected":1,"mandatory":1,"possible":1,"scope":"最小点与不动点 / 标量近端的区间收缩 / 正交坐标可分最小化 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"separated","w":"W1984305442","selected":1,"mandatory":1,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"separated","w":"W1986184145","selected":1,"mandatory":1,"possible":1,"scope":"积列相干性"}
+{"plan":"separated","w":"W1988529089","selected":1,"mandatory":1,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"separated","w":"W1988828143","selected":1,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"separated","w":"W1993335267","selected":1,"mandatory":1,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"separated","w":"W1998310695","selected":1,"mandatory":1,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"separated","w":"W1998812875","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降"}
+{"plan":"separated","w":"W1998991750","selected":1,"mandatory":1,"possible":1,"scope":"缩放梯度与余强单调性"}
+{"plan":"separated","w":"W1999788007","selected":1,"mandatory":1,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"separated","w":"W2004544971","selected":1,"mandatory":1,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"separated","w":"W2006262045","selected":1,"mandatory":1,"possible":1,"scope":"近端映射牢固非扩张 / 近端变换的四条公式 / 前向后向不动点"}
+{"plan":"separated","w":"W2006579621","selected":1,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"separated","w":"W2010825468","selected":0,"mandatory":0,"possible":0,"scope":"两个预解式的精确迭代"}
+{"plan":"separated","w":"W2011240585","selected":1,"mandatory":1,"possible":1,"scope":"低秩测试的内积界"}
+{"plan":"separated","w":"W2011359124","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"separated","w":"W2015418199","selected":0,"mandatory":0,"possible":0,"scope":"不交支撑近似正交"}
+{"plan":"separated","w":"W2017761965","selected":1,"mandatory":1,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"separated","w":"W2018784354","selected":1,"mandatory":1,"possible":1,"scope":"近端映射牢固非扩张"}
+{"plan":"separated","w":"W2018990310","selected":1,"mandatory":1,"possible":1,"scope":"加权奇异值收缩 / 核范数惩罚与奇异值软阈值"}
+{"plan":"separated","w":"W2019741018","selected":1,"mandatory":1,"possible":1,"scope":"绝对值唯一恢复推广到一族惩罚"}
+{"plan":"separated","w":"W2022098235","selected":1,"mandatory":1,"possible":1,"scope":"容量分配"}
+{"plan":"separated","w":"W2023982864","selected":1,"mandatory":1,"possible":1,"scope":"单位球网与凸包"}
+{"plan":"separated","w":"W2025223969","selected":1,"mandatory":1,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"separated","w":"W2025666718","selected":1,"mandatory":1,"possible":1,"scope":"小 p 的精确稀疏恢复"}
+{"plan":"separated","w":"W2028191993","selected":1,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"separated","w":"W2030254567","selected":1,"mandatory":1,"possible":1,"scope":"牢固非扩张与反射 / 极大单调图的预解式 / 缩放梯度与余强单调性"}
+{"plan":"separated","w":"W2037964547","selected":1,"mandatory":1,"possible":1,"scope":"高阶等距条件推出谱间隔"}
+{"plan":"separated","w":"W2040167422","selected":1,"mandatory":1,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"separated","w":"W2044762091","selected":1,"mandatory":1,"possible":1,"scope":"张成空间相同保留联合稀疏解 / 随机合并保留行支撑 / 行圆盘覆盖所有特征值"}
+{"plan":"separated","w":"W2051237969","selected":1,"mandatory":1,"possible":1,"scope":"凸解混的下降锥交"}
+{"plan":"separated","w":"W2056636001","selected":1,"mandatory":1,"possible":1,"scope":"逐坐标软阈值"}
+{"plan":"separated","w":"W2058532290","selected":1,"mandatory":1,"possible":1,"scope":"牢固非扩张与反射 / 极大单调图的预解式"}
+{"plan":"separated","w":"W2064436512","selected":1,"mandatory":1,"possible":1,"scope":"行圆盘覆盖所有特征值"}
+{"plan":"separated","w":"W2065321782","selected":1,"mandatory":1,"possible":1,"scope":"等距常数随阶数不降 / 正交匹配追踪的归纳选列"}
+{"plan":"separated","w":"W2072327470","selected":1,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"separated","w":"W2082473969","selected":1,"mandatory":1,"possible":1,"scope":"正交坐标可分最小化 / 紧算子下的复合近端公式"}
+{"plan":"separated","w":"W2082633388","selected":1,"mandatory":1,"possible":1,"scope":"相干性控制等距误差"}
+{"plan":"separated","w":"W2083080669","selected":1,"mandatory":1,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"separated","w":"W2083138589","selected":0,"mandatory":0,"possible":0,"scope":"核范数惩罚与奇异值软阈值"}
+{"plan":"separated","w":"W2087445541","selected":1,"mandatory":1,"possible":1,"scope":"投影后能量的下界"}
+{"plan":"separated","w":"W2090778665","selected":1,"mandatory":1,"possible":1,"scope":"积列相干性"}
+{"plan":"separated","w":"W2093564504","selected":1,"mandatory":1,"possible":1,"scope":"不交支撑近似正交"}
+{"plan":"separated","w":"W2096504426","selected":0,"mandatory":0,"possible":0,"scope":"张成空间相同保留联合稀疏解"}
+{"plan":"separated","w":"W2098996169","selected":1,"mandatory":1,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"separated","w":"W2100556411","selected":1,"mandatory":1,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"separated","w":"W2112405755","selected":1,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"separated","w":"W2114503967","selected":1,"mandatory":1,"possible":1,"scope":"相干性保证唯一最稀疏解"}
+{"plan":"separated","w":"W2114748345","selected":1,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"separated","w":"W2115139597","selected":1,"mandatory":1,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"separated","w":"W2116148865","selected":1,"mandatory":1,"possible":1,"scope":"稀疏单射与核支撑"}
+{"plan":"separated","w":"W2119323121","selected":1,"mandatory":1,"possible":1,"scope":"三段移位不等式"}
+{"plan":"separated","w":"W2120961178","selected":0,"mandatory":0,"possible":0,"scope":"投影后能量的下界"}
+{"plan":"separated","w":"W2126444227","selected":1,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"separated","w":"W2127114523","selected":1,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"separated","w":"W2127300249","selected":0,"mandatory":0,"possible":0,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"separated","w":"W2127455914","selected":1,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"separated","w":"W2128007683","selected":1,"mandatory":1,"possible":1,"scope":"分块最小化与严格块范数不等式"}
+{"plan":"separated","w":"W2132702454","selected":1,"mandatory":1,"possible":1,"scope":"最近的单位紧框架"}
+{"plan":"separated","w":"W2135660950","selected":1,"mandatory":1,"possible":1,"scope":"两个预解式的精确迭代"}
+{"plan":"separated","w":"W2135780853","selected":1,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"separated","w":"W2136863976","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"separated","w":"W2137198385","selected":1,"mandatory":1,"possible":1,"scope":"近似对偶证书保证唯一最优"}
+{"plan":"separated","w":"W2137959902","selected":1,"mandatory":1,"possible":1,"scope":"三段移位不等式"}
+{"plan":"separated","w":"W2140466267","selected":1,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"separated","w":"W2142280715","selected":1,"mandatory":1,"possible":1,"scope":"正交坐标可分最小化 / 前向后向不动点 / 紧算子下的复合近端公式"}
+{"plan":"separated","w":"W2142971061","selected":1,"mandatory":1,"possible":1,"scope":"给定信号的非增核扰动"}
+{"plan":"separated","w":"W2147276092","selected":0,"mandatory":0,"possible":1,"scope":"块可辨识与块支撑"}
+{"plan":"separated","w":"W2147846067","selected":0,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"separated","w":"W2149206122","selected":1,"mandatory":1,"possible":1,"scope":"严格最优证书 / 最小二乘加绝对值惩罚的最优条件"}
+{"plan":"separated","w":"W2152374199","selected":0,"mandatory":0,"possible":1,"scope":"基追踪与零空间条件"}
+{"plan":"separated","w":"W2153609494","selected":1,"mandatory":1,"possible":1,"scope":"核支撑下界保证单个稀疏解唯一 / 张成空间相同保留联合稀疏解"}
+{"plan":"separated","w":"W2154332973","selected":1,"mandatory":1,"possible":1,"scope":"单位核向量集中到一半则恢复失败"}
+{"plan":"separated","w":"W2157969180","selected":1,"mandatory":1,"possible":1,"scope":"严格最优证书"}
+{"plan":"separated","w":"W2160074925","selected":0,"mandatory":0,"possible":0,"scope":"基追踪与零空间条件"}
+{"plan":"separated","w":"W2160396672","selected":0,"mandatory":0,"possible":1,"scope":"独立有界和的双侧偏离"}
+{"plan":"separated","w":"W2160979406","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降 / 不交支撑近似正交"}
+{"plan":"separated","w":"W2162451874","selected":1,"mandatory":1,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"separated","w":"W2163112044","selected":0,"mandatory":0,"possible":0,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"separated","w":"W2164094257","selected":1,"mandatory":1,"possible":1,"scope":"一范数尾项恢复的充分方向"}
+{"plan":"separated","w":"W2164452299","selected":0,"mandatory":0,"possible":1,"scope":"噪声与尾项的双项界"}
+{"plan":"separated","w":"W2164696938","selected":1,"mandatory":1,"possible":1,"scope":"一范数输入的诱导范数"}
+{"plan":"separated","w":"W2166207339","selected":0,"mandatory":0,"possible":1,"scope":"扩张图邻接矩阵的一范数界"}
+{"plan":"separated","w":"W2171534739","selected":1,"mandatory":1,"possible":1,"scope":"最小二乘加绝对值惩罚的最优条件"}
+{"plan":"separated","w":"W2289917018","selected":1,"mandatory":1,"possible":1,"scope":"不交支撑近似正交 / 合并支撑控制剩余能量"}
+{"plan":"separated","w":"W2508393166","selected":1,"mandatory":1,"possible":1,"scope":"梯度变化界推出二次上界"}
+{"plan":"separated","w":"W2532988047","selected":1,"mandatory":1,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"separated","w":"W2552015277","selected":1,"mandatory":1,"possible":1,"scope":"硬阈值二倍误差界"}
+{"plan":"separated","w":"W2557873547","selected":0,"mandatory":0,"possible":0,"scope":"等距常数随阶数不降"}
+{"plan":"separated","w":"W2565293665","selected":0,"mandatory":0,"possible":1,"scope":"复多项式的一阶 Bernstein 界"}
+{"plan":"separated","w":"W2962738640","selected":1,"mandatory":1,"possible":1,"scope":"非零奇异测量的最坏尾风险"}
+{"plan":"separated","w":"W2963898043","selected":0,"mandatory":0,"possible":1,"scope":"等距常数随阶数不降 / 受限 Gram 范数界"}
+{"plan":"separated","w":"W2964026624","selected":1,"mandatory":1,"possible":1,"scope":"稀疏单射与核支撑"}

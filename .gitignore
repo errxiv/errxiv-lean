@@ -1,0 +1,18 @@
+# Build & editor artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# Never commit copyrighted PDFs or large local archives
+*.pdf
+*.zip
+*.tar.gz
+*.sqlite
+*.db

@@ -1,0 +1,321 @@
+{"group_id":"01","seq":1,"rule":"k稀疏集合上测量单射 ↔ 每个非零核向量的支撑大小大于2k","name":"Atlas.kernel"}
+{"group_id":"01","seq":2,"rule":"存在对全部k稀疏信号精确的解码器 ↔ k稀疏集合上测量单射","name":"Atlas.decode"}
+{"group_id":"01","seq":3,"rule":"k稀疏集合上测量单射 ↔ 单元素块可辨认","name":"Atlas.scalarBlock"}
+{"group_id":"01","seq":4,"rule":"单元素块可辨认 ↔ 单元素块的核支撑阈值","name":"Atlas.bKernel"}
+{"group_id":"01","seq":5,"rule":"单元素块精确解码器 ↔ 单元素块可辨认","name":"Atlas.bDecode"}
+{"group_id":"01","seq":6,"rule":"k稀疏集合上测量单射 ↔ 每个k稀疏解都是唯一最稀疏解","name":"Atlas.sparseMin"}
+{"group_id":"01","seq":7,"rule":"k稀疏集合上测量单射 ↔ 每个测量值至多对应一个k稀疏解","name":"Atlas.fibre"}
+{"group_id":"01","seq":8,"rule":"每个非零核向量的支撑大小大于2k ↔ 不同同测量解的支撑大小之和大于2k","name":"Atlas.collide"}
+{"group_id":"01","seq":9,"rule":"每个非零核向量的支撑大小大于2k ↔ 任意至多2k个坐标上的限制无非零核","name":"Atlas.independent"}
+{"group_id":"01","seq":10,"rule":"任意至多2k个坐标上的限制无非零核 ↔ 同一至多2k元支撑上测量单射","name":"Atlas.restriction"}
+{"group_id":"01","seq":11,"rule":"每个非零核向量负分量个数大于k → k稀疏集合上测量单射","name":"Atlas.signInj"}
+{"group_id":"01","seq":12,"rule":"所有k稀疏目标唯一ℓ₁最优 → k稀疏集合上测量单射","name":"Atlas.exactInj"}
+{"group_id":"02","seq":1,"rule":"所有k稀疏目标唯一ℓ₁最优 ↔ 非零核向量的内侧ℓ₁严格小于外侧","name":"Atlas.recovery"}
+{"group_id":"02","seq":2,"rule":"非零核向量的内侧ℓ₁严格小于外侧 ↔ 内侧质量严格小于总量的一半","name":"Atlas.mass"}
+{"group_id":"02","seq":3,"rule":"所有k稀疏目标唯一ℓ₁最优 ↔ 增广测量下一维全变差唯一恢复","name":"Atlas.tv"}
+{"group_id":"02","seq":4,"rule":"非零核向量的内侧ℓ₁严格小于外侧 ↔ 增广测量下差分的零空间条件","name":"Atlas.gap"}
+{"group_id":"02","seq":5,"rule":"截断惩罚取全体坐标时唯一恢复 ↔ 非零核向量的内侧ℓ₁严格小于外侧","name":"Atlas.trunc"}
+{"group_id":"02","seq":6,"rule":"所有k稀疏目标唯一ℓ₁最优 ↔ 所有非零核扰动使代价严格增加","name":"Atlas.perturb"}
+{"group_id":"02","seq":7,"rule":"所有非零核扰动使代价严格增加 ↔ 非增方向集与核只有零交点","name":"Atlas.descent"}
+{"group_id":"02","seq":8,"rule":"所有正惩罚尺度的共同不动点集恰为目标 ↔ 同测量纤维上最小点集合恰为目标","name":"Atlas.fibres"}
+{"group_id":"02","seq":9,"rule":"非增方向集与核只有零交点 ↔ 同测量纤维上最小点集合恰为目标","name":"Atlas.uniquelyBest"}
+{"group_id":"02","seq":10,"rule":"所有k稀疏目标唯一ℓ₁最优 → 非负目标在全体竞争解中唯一最优","name":"Atlas.positiveTarget"}
+{"group_id":"02","seq":11,"rule":"所有k稀疏目标唯一ℓ₁最优 → k稀疏集合上测量单射","name":"Atlas.exactInj"}
+{"group_id":"02","seq":12,"rule":"强零空间条件 C·内侧ℓ₁≤外侧ℓ₁ → 非零核向量的内侧ℓ₁严格小于外侧","name":"Atlas.stableGap"}
+{"group_id":"03","seq":1,"rule":"强零空间条件 C·内侧ℓ₁≤外侧ℓ₁ ↔ 所有同测量且代价不增的解满足尾误差界","name":"Atlas.stability"}
+{"group_id":"03","seq":2,"rule":"强零空间条件 C·内侧ℓ₁≤外侧ℓ₁ ↔ 内侧质量至多占1/(C+1)","name":"Atlas.ratio"}
+{"group_id":"03","seq":3,"rule":"内侧质量至多占1/(C+1) ↔ 外内质量差至少为总质量的(C−1)/(C+1)","name":"Atlas.robustMargin"}
+{"group_id":"03","seq":4,"rule":"所有同测量且代价不增的解满足尾误差界 → 每个最优解满足尾误差界","name":"Atlas.weak"}
+{"group_id":"03","seq":5,"rule":"强零空间条件 C·内侧ℓ₁≤外侧ℓ₁ → 非零核向量的内侧ℓ₁严格小于外侧","name":"Atlas.stableGap"}
+{"group_id":"04","seq":1,"rule":"每个非零核向量满足 μ·支撑大小≥1+μ ↔ 两个不同同测量解的支撑大小之和乘μ≥1+μ","name":"Atlas.lowerEquiv"}
+{"group_id":"05","seq":1,"rule":"非负目标在全体竞争解中唯一最优 ↔ 目标支撑上带符号求和加外侧绝对值为正","name":"Atlas.signed"}
+{"group_id":"05","seq":2,"rule":"非负目标在全体竞争解中唯一最优 → 非负目标在非负竞争解中唯一最优","name":"Atlas.restrict"}
+{"group_id":"05","seq":3,"rule":"所有k稀疏目标唯一ℓ₁最优 → 非负目标在全体竞争解中唯一最优","name":"Atlas.positiveTarget"}
+{"group_id":"06","seq":1,"rule":"每个非零核向量负分量个数大于k ↔ 非负目标有唯一非负可行解","name":"Atlas.count"}
+{"group_id":"06","seq":2,"rule":"非负目标有唯一非负可行解 ↔ 每个非零核向量在支撑外至少有一个负分量","name":"Atlas.outside"}
+{"group_id":"06","seq":3,"rule":"每个非零核向量在支撑外至少有一个负分量 ↔ 支撑外非负的核向量只能是零","name":"Atlas.escaping"}
+{"group_id":"06","seq":4,"rule":"非负目标有唯一非负可行解 → 非负目标在非负竞争解中唯一最优","name":"Atlas.detFree"}
+{"group_id":"06","seq":5,"rule":"每个非零核向量负分量个数大于k → k稀疏集合上测量单射","name":"Atlas.signInj"}
+{"group_id":"07","seq":1,"rule":"非对角元素绝对值≤μ ↔ 二阶二次型误差界","name":"Atlas.pair"}
+{"group_id":"07","seq":2,"rule":"二阶二次型误差界 ↔ 二阶二次函数上下界","name":"Atlas.pairSide"}
+{"group_id":"07","seq":3,"rule":"非对角元素绝对值≤μ → 2k阶误差界 δ=(2k−1)μ","name":"Atlas.many"}
+{"group_id":"08","seq":1,"rule":"2k阶误差界 δ=(2k−1)μ ↔ 2k阶二次函数上下界","name":"Atlas.both"}
+{"group_id":"08","seq":2,"rule":"非对角元素绝对值≤μ → 2k阶误差界 δ=(2k−1)μ","name":"Atlas.many"}
+{"group_id":"08","seq":3,"rule":"2k阶二次函数上下界 → 二次目标的切平面上界","name":"Atlas.up"}
+{"group_id":"08","seq":4,"rule":"2k阶误差界 δ=(2k−1)μ → 不交支撑单位向量的交叉项上界","name":"Atlas.orth"}
+{"group_id":"09","seq":1,"rule":"二次目标的切平面上界 ↔ 同一支撑上的二次型上界","name":"Atlas.spec"}
+{"group_id":"09","seq":2,"rule":"2k阶二次函数上下界 → 二次目标的切平面上界","name":"Atlas.up"}
+{"group_id":"10","seq":1,"rule":"牢固非扩张 ↔ 增量介于零和输入增量之间","name":"Proximal.firm_iff"}
+{"group_id":"10","seq":2,"rule":"映射与残差均单调 ↔ 增量介于零和输入增量之间","name":"Proximal.ordered_iff"}
+{"group_id":"10","seq":3,"rule":"反射映射非扩张 ↔ 牢固非扩张","name":"Proximal.reflect_iff"}
+{"group_id":"10","seq":4,"rule":"牢固非扩张 ↔ 残差映射牢固非扩张","name":"ScalarExt.residual"}
+{"group_id":"10","seq":5,"rule":"牢固非扩张 ↔ 由输出与残差生成的关系单调","name":"ScalarExt.graph"}
+{"group_id":"10","seq":6,"rule":"牢固非扩张 ↔ 输出和残差的距离平方和不超过输入距离平方","name":"ScalarExt.energy"}
+{"group_id":"10","seq":7,"rule":"反射映射非扩张 ↔ 恒等与某非扩张映射的平均","name":"ScalarExt.average"}
+{"group_id":"10","seq":8,"rule":"增量介于零和输入增量之间 ↔ 单调不减且非扩张","name":"ScalarExt.inc"}
+{"group_id":"10","seq":9,"rule":"单调不减且非扩张 → 非扩张","name":"ScalarExt.lip"}
+{"group_id":"10","seq":10,"rule":"输出和残差的距离平方和不超过输入距离平方 → 相对不动点的一步平方下降","name":"ScalarExt.step"}
+{"group_id":"11","seq":1,"rule":"相对不动点的一步平方下降 ↔ 任意有限步长的平方和受初始距离控制（含末项）","name":"ScalarExt.stepOrbit"}
+{"group_id":"11","seq":2,"rule":"输出和残差的距离平方和不超过输入距离平方 → 相对不动点的一步平方下降","name":"ScalarExt.step"}
+{"group_id":"12","seq":1,"rule":"代价在零点最小 ↔ 零是不动点","name":"Zero.a"}
+{"group_id":"12","seq":2,"rule":"代价在零点最小 ↔ 映射值在原点与输入之间","name":"Zero.b"}
+{"group_id":"12","seq":3,"rule":"零属于零点的次微分 ↔ 代价在零点最小","name":"ZeroExt.zeroSlope"}
+{"group_id":"12","seq":4,"rule":"零点残差为零 ↔ 零是不动点","name":"ZeroExt.vanishes"}
+{"group_id":"13","seq":1,"rule":"T 牢固非扩张 ↔ 2T−I 非扩张","name":"RealSpace.reflect"}
+{"group_id":"13","seq":2,"rule":"T 牢固非扩张 ↔ 输出距离平方与残差距离平方之和受控","name":"RealSpace.energy"}
+{"group_id":"13","seq":3,"rule":"T 牢固非扩张 ↔ 输出与残差构成单调图","name":"RealSpace.mono"}
+{"group_id":"13","seq":4,"rule":"T 牢固非扩张 ↔ I−T 牢固非扩张","name":"RealSpace.complement"}
+{"group_id":"13","seq":5,"rule":"2T−I 非扩张 ↔ T 是恒等与非扩张映射的平均","name":"RealSpace.half"}
+{"group_id":"13","seq":6,"rule":"输出与残差构成单调图 ↔ 输出与残差构成极大单调图","name":"RealSpace.maximal"}
+{"group_id":"13","seq":7,"rule":"输出与残差构成极大单调图 ↔ T 是极大单调关系的预解式","name":"RealSpace.resolvent"}
+{"group_id":"13","seq":8,"rule":"输出距离平方与残差距离平方之和受控 → T 非扩张","name":"RealSpace.lip"}
+{"group_id":"13","seq":9,"rule":"对每个牢固非扩张 S，L*SL 牢固非扩张 + T 牢固非扩张 → 固定的 L*TL 牢固非扩张","name":"RealSpace.compose"}
+{"group_id":"14","seq":1,"rule":"L 不放大范数 ↔ L* 不放大范数","name":"RealSpace.adjoint"}
+{"group_id":"14","seq":2,"rule":"L 不放大范数 → 对每个牢固非扩张 S，L*SL 牢固非扩张","name":"RealSpace.preserve"}
+{"group_id":"14","seq":3,"rule":"对每个牢固非扩张 S，L*SL 牢固非扩张 → L*L 牢固非扩张","name":"RealSpace.testIdentity"}
+{"group_id":"14","seq":4,"rule":"L*L 牢固非扩张 → L*L 非扩张","name":"RealSpace.gramBound"}
+{"group_id":"14","seq":5,"rule":"L*L 非扩张 → L 不放大范数","name":"RealSpace.recover"}
+{"group_id":"14","seq":6,"rule":"L 不放大范数 → 对每个非扩张 S，L*SL 非扩张","name":"RealSpace.keepLip"}
+{"group_id":"14","seq":7,"rule":"对每个非扩张 S，L*SL 非扩张 → L*L 非扩张","name":"RealSpace.testLip"}
+{"group_id":"14","seq":8,"rule":"对每个牢固非扩张 S，L*SL 牢固非扩张 + T 牢固非扩张 → 固定的 L*TL 牢固非扩张","name":"RealSpace.compose"}
+{"group_id":"15","seq":1,"rule":"L L* = κ I ↔ L*/κ 是 L 的右逆","name":"Lift.sectionRule"}
+{"group_id":"15","seq":2,"rule":"L L* = κ I ↔ ‖L*y‖² = κ‖y‖²","name":"Lift.adjointRule"}
+{"group_id":"15","seq":3,"rule":"L*/κ 是 L 的右逆 ↔ L*y/κ 是唯一最小范数原像","name":"Lift.leastRule"}
+{"group_id":"15","seq":4,"rule":"L*/κ 是 L 的右逆 → 对每个映射 P，校正后再测量得到 P(Lx)","name":"Lift.recoverRule"}
+{"group_id":"15","seq":5,"rule":"对每个映射 P，校正后再测量得到 P(Lx) → 只用常值映射在零点检验","name":"Lift.constRule"}
+{"group_id":"15","seq":6,"rule":"只用常值映射在零点检验 → L*/κ 是 L 的右逆","name":"Lift.sectionBack"}
+{"group_id":"16","seq":1,"rule":"s 是迭代映射的不动点 ↔ 两个预解式的输出在反射后相同","name":"Split.matchRule"}
+{"group_id":"16","seq":2,"rule":"两个预解式的输出在反射后相同 ↔ Q(s) 处有指定的相反对偶向量","name":"Split.balance"}
+{"group_id":"16","seq":3,"rule":"s 是迭代映射的不动点 ↔ s 是两次反射复合的不动点","name":"Split.reflected"}
+{"group_id":"16","seq":4,"rule":"s 是迭代映射的不动点 ↔ 存在与 s 配对的静止二元状态","name":"Split.pair"}
+{"group_id":"16","seq":5,"rule":"s 是迭代映射的不动点 → Q(s) 解算子和包含问题","name":"Split.atPoint"}
+{"group_id":"17","seq":1,"rule":"Q(s) 解算子和包含问题 ↔ Q(s) 可由某个不动点投影得到","name":"Split.recover"}
+{"group_id":"17","seq":2,"rule":"Q(s) 解算子和包含问题 ↔ Q(s) 有一对相反平移使两预解式都回到该点","name":"Split.inclusion"}
+{"group_id":"17","seq":3,"rule":"s 是迭代映射的不动点 → Q(s) 解算子和包含问题","name":"Split.atPoint"}
+{"group_id":"17","seq":4,"rule":"Q(s) 解算子和包含问题 → 存在原问题的解","name":"Split.fromPoint"}
+{"group_id":"18","seq":1,"rule":"存在原问题的解 ↔ 存在迭代不动点","name":"Split.existence"}
+{"group_id":"18","seq":2,"rule":"存在迭代不动点 ↔ 存在反射复合不动点","name":"Split.existsReflection"}
+{"group_id":"18","seq":3,"rule":"存在迭代不动点 ↔ 存在静止二元状态","name":"Split.existsPair"}
+{"group_id":"18","seq":4,"rule":"Q(s) 解算子和包含问题 → 存在原问题的解","name":"Split.fromPoint"}
+{"group_id":"18","seq":5,"rule":"存在迭代不动点 → 所有轨道均各自有界","name":"Split.allOrbits"}
+{"group_id":"18","seq":6,"rule":"所有轨道均各自有界 → 至少一条轨道有界","name":"Split.oneOrbit"}
+{"group_id":"18","seq":7,"rule":"至少一条轨道有界 → 至少一条轨道的部分平均值有界","name":"Split.means"}
+{"group_id":"18","seq":8,"rule":"至少一条轨道的部分平均值有界 → 存在迭代不动点","name":"Split.averagedConverse"}
+{"group_id":"18","seq":9,"rule":"存在迭代不动点 → 所有轨道均收敛","name":"Split.allConverge"}
+{"group_id":"18","seq":10,"rule":"所有轨道均收敛 → 至少一条轨道收敛","name":"Split.oneConverges"}
+{"group_id":"18","seq":11,"rule":"至少一条轨道收敛 → 存在迭代不动点","name":"Split.fromLimit"}
+{"group_id":"18","seq":12,"rule":"存在迭代不动点 → 所有投影轨道均收敛至某个解","name":"Split.projected"}
+{"group_id":"18","seq":13,"rule":"所有投影轨道均收敛至某个解 → 存在原问题的解","name":"Split.fromProjected"}
+{"group_id":"19","seq":1,"rule":"半径 r 的球含于凸包 ↔ 单位球含于凸包的 1/r 倍放大","name":"Nets.scale"}
+{"group_id":"19","seq":2,"rule":"半径 r 的球含于凸包 ↔ 包含点集的每个闭半空间都包含半径 r 的球","name":"Nets.halfspaces"}
+{"group_id":"19","seq":3,"rule":"包含点集的每个闭半空间都包含半径 r 的球 ↔ 任一线性泛函都能在点集上达到自身范数的 r 倍以上","name":"Nets.sampleRule"}
+{"group_id":"19","seq":4,"rule":"任一线性泛函都能在点集上达到自身范数的 r 倍以上 ↔ 极集包含在半径 1/r 的对偶球中","name":"Nets.polar"}
+{"group_id":"20","seq":1,"rule":"δ 小于修正阈值 ↔ 最坏谱上下界仍留出严格间隔","name":"Orders.scalarRule"}
+{"group_id":"20","seq":2,"rule":"最坏谱上下界仍留出严格间隔 ↔ 最坏情形存在可用步长","name":"Orders.intervalRule"}
+{"group_id":"20","seq":3,"rule":"最坏谱上下界仍留出严格间隔 → 存在统一证书适用于全部矩阵","name":"Orders.uniformRule"}
+{"group_id":"20","seq":4,"rule":"存在统一证书适用于全部矩阵 → 每个矩阵各自存在证书","name":"Orders.specializeRule"}
+{"group_id":"20","seq":5,"rule":"每个矩阵各自存在证书 → 只检验一个具体的秩一扰动例子","name":"Orders.testRule"}
+{"group_id":"20","seq":6,"rule":"只检验一个具体的秩一扰动例子 → 最坏谱上下界仍留出严格间隔","name":"Orders.worstRule"}
+{"group_id":"21","seq":1,"rule":"保留的每一项都不小于被舍弃的任一项（按绝对值） → 在给定个数内使保留的 ℓ₁ 质量最大","name":"Hard.select"}
+{"group_id":"21","seq":2,"rule":"在给定个数内使保留的 ℓ₁ 质量最大 → 保留的每一项都不小于被舍弃的任一项（按绝对值）","name":"Hard.exchange"}
+{"group_id":"21","seq":3,"rule":"在给定个数内使保留的 ℓ₁ 质量最大 ↔ 在给定个数内使尾部 ℓ₁ 质量最小","name":"Hard.tailRule"}
+{"group_id":"21","seq":4,"rule":"在给定个数内使尾部 ℓ₁ 质量最小 → 在所有同等稀疏度的向量中达到最佳 ℓ₁ 逼近","name":"Hard.bestRule"}
+{"group_id":"21","seq":5,"rule":"在所有同等稀疏度的向量中达到最佳 ℓ₁ 逼近 → 在所有同等稀疏度的截断方案中误差最小","name":"Hard.restrictRule"}
+{"group_id":"21","seq":6,"rule":"在所有同等稀疏度的截断方案中误差最小 ↔ 在给定个数内使尾部 ℓ₁ 质量最小","name":"Hard.cutRule"}
+{"group_id":"22","seq":1,"rule":"任意扰动都不会改善代价 → 改动任意单一坐标都不能降低代价","name":"Elastic.restrict"}
+{"group_id":"22","seq":2,"rule":"改动任意单一坐标都不能降低代价 → 各坐标都有指定斜率的支撑直线","name":"Elastic.lineRule"}
+{"group_id":"22","seq":3,"rule":"各坐标都有指定斜率的支撑直线 → 任意扰动都不会改善代价","name":"Elastic.upper"}
+{"group_id":"22","seq":4,"rule":"各坐标都有指定斜率的支撑直线 ↔ 相关量有界且内积逐项饱和","name":"Elastic.boxRule"}
+{"group_id":"22","seq":5,"rule":"相关量有界且内积逐项饱和 ↔ 非零位置符号匹配，零位置在阈值以内","name":"Elastic.coord"}
+{"group_id":"22","seq":6,"rule":"各坐标都有指定斜率的支撑直线 ↔ 加上负梯度后做软阈值，回到原点位","name":"Elastic.fixedRule"}
+{"group_id":"23","seq":1,"rule":"指定 x 唯一最优 ↔ 非增扰动与核只交于零","name":"OnePoint.kernel"}
+{"group_id":"23","seq":2,"rule":"非增扰动与核只交于零 ↔ 加入各项绝对值上界和总预算后仍为单点","name":"OnePoint.epiRule"}
+{"group_id":"23","seq":3,"rule":"加入各项绝对值上界和总预算后仍为单点 ↔ 再加非负松弛量的解唯一","name":"OnePoint.slackRule"}
+{"group_id":"23","seq":4,"rule":"加入各项绝对值上界和总预算后仍为单点 → 拆成正部与负部后仍只有一种可行表示","name":"OnePoint.splitRule"}
+{"group_id":"23","seq":5,"rule":"拆成正部与负部后仍只有一种可行表示 → 指定 x 唯一最优","name":"OnePoint.splitBack"}
+{"group_id":"23","seq":6,"rule":"指定 x 唯一最优 ↔ 全部非零核方向的带符号内侧和的绝对值严格小于外侧质量","name":"FibreTest.strict"}
+{"group_id":"23","seq":7,"rule":"指定 x 唯一最优 → 指定 x 为最优，允许并列","name":"FibreTest.forget"}
+{"group_id":"24","seq":1,"rule":"限制第二项后最小化第一项，指定分解唯一胜出 ↔ 同时不增加两个代价的分解只有一个","name":"Demix.first"}
+{"group_id":"24","seq":2,"rule":"限制第一项后最小化第二项，指定分解唯一胜出 ↔ 同时不增加两个代价的分解只有一个","name":"Demix.second"}
+{"group_id":"24","seq":3,"rule":"同时不增加两个代价的分解只有一个 ↔ 两个可行方向无法抵消，除非都为零","name":"Demix.disjoint"}
+{"group_id":"24","seq":4,"rule":"两个可行方向无法抵消，除非都为零 ↔ 第一个下降锥与经负 Q 变换的第二个下降锥只交于零","name":"Demix.intersection"}
+{"group_id":"25","seq":1,"rule":"指定 x 为最优，允许并列 ↔ 全部核方向的带符号内侧和的绝对值不超过外侧质量","name":"FibreTest.optimal"}
+{"group_id":"25","seq":2,"rule":"指定 x 唯一最优 → 指定 x 为最优，允许并列","name":"FibreTest.forget"}
+{"group_id":"26","seq":1,"rule":"用 p 次幂之和也唯一恢复 ↔ 每个 k 稀疏目标都是拟范数唯一最小点","name":"SmallP.normRule"}
+{"group_id":"26","seq":2,"rule":"用 p 次幂之和也唯一恢复 ↔ 非零核向量在任意至多 k 项上内侧小于外侧","name":"SmallP.nullClassification"}
+{"group_id":"26","seq":3,"rule":"非零核向量在任意至多 k 项上内侧小于外侧 ↔ 非零核向量任取至多 k 项占比不到一半","name":"Capacity.halfRule"}
+{"group_id":"26","seq":4,"rule":"非零核向量任取至多 k 项占比不到一半 ↔ 把核向量的总质量归一后检查一半","name":"Capacity.unitRule"}
+{"group_id":"26","seq":5,"rule":"非零核向量任取至多 k 项占比不到一半 → 存在一个统一的小于一半的占比上限","name":"Capacity.uniform"}
+{"group_id":"26","seq":6,"rule":"存在一个统一的小于一半的占比上限 → 存在某个 C>1 使内侧的 C 倍不超过外侧","name":"Capacity.safeRule"}
+{"group_id":"26","seq":7,"rule":"存在某个 C>1 使内侧的 C 倍不超过外侧 → 存在统一尾项界控制同读数且代价不增的误差","name":"Capacity.robust"}
+{"group_id":"26","seq":8,"rule":"存在统一尾项界控制同读数且代价不增的误差 → 用 p 次幂之和也唯一恢复","name":"Capacity.tailExact"}
+{"group_id":"26","seq":9,"rule":"非零核向量在任意至多 k 项上内侧小于外侧 ↔ 只检查绝对值最大的项，并列任取","name":"Capacity.topRule"}
+{"group_id":"26","seq":10,"rule":"每个 k 稀疏目标都是拟范数唯一最小点 ↔ 所有 0<q≤p 的拟范数都唯一恢复","name":"Capacity.allRule"}
+{"group_id":"26","seq":11,"rule":"每个 k 稀疏目标都是拟范数唯一最小点 ↔ 存在统一尾项界控制同读数且代价不增的误差","name":"Capacity.equivalent"}
+{"group_id":"27","seq":1,"rule":"函数值在切线加二次项之下 ↔ 只给沿位移的梯度增量设上界","name":"SlopeBound.upperAlong"}
+{"group_id":"27","seq":2,"rule":"函数值在切线加二次项之下 ↔ 二次函数减去原函数后有对应的切线下界","name":"SlopeBound.capRule"}
+{"group_id":"27","seq":3,"rule":"梯度变化不超过 L 乘距离 → 只给沿位移的梯度增量设上界","name":"SlopeBound.weak"}
+{"group_id":"27","seq":4,"rule":"原函数是凸函数 + 函数值在切线加二次项之下 → 梯度满足 1/L 余强单调性","name":"SlopeBound.exactCost"}
+{"group_id":"28","seq":1,"rule":"梯度变化不超过 L 乘距离 → 只给沿位移的梯度增量设上界","name":"SlopeBound.weak"}
+{"group_id":"28","seq":2,"rule":"切线误差的绝对值有二次上界 ↔ 梯度变化不超过 L 乘距离","name":"SlopeBound.bothLip"}
+{"group_id":"28","seq":3,"rule":"切线误差的绝对值有二次上界 ↔ 沿位移的梯度增量绝对值受控","name":"SlopeBound.twoAlongRule"}
+{"group_id":"28","seq":4,"rule":"梯度除以 L 后不放大距离 ↔ 梯度变化不超过 L 乘距离","name":"SlopeBound.lipScale"}
+{"group_id":"28","seq":5,"rule":"梯度满足 1/L 余强单调性 → 梯度变化不超过 L 乘距离","name":"SlopeBound.dualBound"}
+{"group_id":"29","seq":1,"rule":"每条切线都在函数下方 → 原函数是凸函数","name":"SlopeBound.tangents"}
+{"group_id":"29","seq":2,"rule":"原函数是凸函数 → 每条切线都在函数下方","name":"SlopeBound.supports"}
+{"group_id":"29","seq":3,"rule":"原函数是凸函数 ↔ 梯度是单调算子","name":"SlopeBound.gradientRule"}
+{"group_id":"29","seq":4,"rule":"梯度满足 1/L 余强单调性 → 原函数是凸函数","name":"SlopeBound.dualConvex"}
+{"group_id":"29","seq":5,"rule":"原函数是凸函数 + 函数值在切线加二次项之下 → 梯度满足 1/L 余强单调性","name":"SlopeBound.exactCost"}
+{"group_id":"30","seq":1,"rule":"梯度满足 1/L 余强单调性 ↔ 梯度除以 L 后牢固非扩张","name":"SlopeBound.dualFirm"}
+{"group_id":"30","seq":2,"rule":"梯度满足 1/L 余强单调性 ↔ 切线的剩余量下界含梯度差的平方","name":"SlopeBound.fullRule"}
+{"group_id":"30","seq":3,"rule":"梯度除以 L 后牢固非扩张 ↔ 梯度除以 L 后的反射不放大距离","name":"RealSpace.reflect"}
+{"group_id":"30","seq":4,"rule":"梯度满足 1/L 余强单调性 → 原函数是凸函数","name":"SlopeBound.dualConvex"}
+{"group_id":"30","seq":5,"rule":"梯度满足 1/L 余强单调性 → 梯度变化不超过 L 乘距离","name":"SlopeBound.dualBound"}
+{"group_id":"30","seq":6,"rule":"原函数是凸函数 + 函数值在切线加二次项之下 → 梯度满足 1/L 余强单调性","name":"SlopeBound.exactCost"}
+{"group_id":"31","seq":1,"rule":"任意两个聚点的读数相同 ↔ 读数序列收敛","name":"TraceValue.main"}
+{"group_id":"31","seq":2,"rule":"任意两个聚点的读数相同 ↔ 存在一个聚点，其读数与每个聚点都相同","name":"TraceValue.common"}
+{"group_id":"31","seq":3,"rule":"读数序列收敛 ↔ 尾部任意两个读数的距离可任意小","name":"TraceValue.criterion"}
+{"group_id":"31","seq":4,"rule":"状态序列收敛 → 读数序列收敛","name":"TraceValue.composeRule"}
+{"group_id":"32","seq":1,"rule":"状态序列收敛 ↔ 状态恰好有一个聚点","name":"TraceValue.singleRule"}
+{"group_id":"32","seq":2,"rule":"状态序列收敛 ↔ 尾部任意两个状态之间的距离可任意小","name":"TraceValue.criterion"}
+{"group_id":"32","seq":3,"rule":"状态序列收敛 → 读数序列收敛","name":"TraceValue.composeRule"}
+{"group_id":"32","seq":4,"rule":"状态恰好有一个聚点 → 只有有限个聚点","name":"TraceValue.finiteRule"}
+{"group_id":"32","seq":5,"rule":"状态序列收敛 → 相邻两步的距离趋于零","name":"TraceValue.smallStep"}
+{"group_id":"32","seq":6,"rule":"相邻两步的距离趋于零 + 有一个孤立聚点 → 状态序列收敛","name":"TraceValue.stay"}
+{"group_id":"33","seq":1,"rule":"候选在所有给定形式的分解中全局最优 → 候选代价不高于逐项收缩解","name":"SpectralFit.compare"}
+{"group_id":"33","seq":2,"rule":"候选代价不高于逐项收缩解 → 奇异值等于收缩值且矩阵内积达到谱上界","name":"SpectralFit.necessary"}
+{"group_id":"33","seq":3,"rule":"奇异值等于收缩值且矩阵内积达到谱上界 → 候选与收缩解代价相等","name":"SpectralFit.sufficient"}
+{"group_id":"33","seq":4,"rule":"候选与收缩解代价相等 → 候选在所有给定形式的分解中全局最优","name":"SpectralFit.recover"}
+{"group_id":"34","seq":1,"rule":"投影 P 不增加长度 ↔ 投影的残差垂直于 A 的像空间","name":"Pullback.equivalent"}
+{"group_id":"34","seq":2,"rule":"投影 P 不增加长度 ↔ P 取到像空间中距离最近的点","name":"Pullback.distance"}
+{"group_id":"34","seq":3,"rule":"投影 P 不增加长度 ↔ 投影本身是坚定非扩张映射","name":"Pullback.contract"}
+{"group_id":"34","seq":4,"rule":"投影 P 不增加长度 ↔ 任意坚定非扩张处理经 S T A 后在加权内积下仍坚定非扩张","name":"Pullback.allFirm"}
+{"group_id":"34","seq":5,"rule":"投影 P 不增加长度 ↔ 任意非扩张处理经 S T A 后在加权距离下仍非扩张","name":"Pullback.allLip"}
+{"group_id":"34","seq":6,"rule":"任意 x 和系数 y 满足 ‖Ax‖‖Sy‖ ≤ ‖x‖‖y‖ → 投影 P 不增加长度","name":"Pullback.boundShort"}
+{"group_id":"34","seq":7,"rule":"投影 P 不增加长度 + 拆分将所有向量的长度放大同一个正倍数 → 每个非扩张处理经 S T A 后在原距离下仍非扩张","name":"Pullback.metric"}
+{"group_id":"35","seq":1,"rule":"拆分将所有向量的长度放大同一个正倍数 ↔ 任意有序向量对满足 ‖Ax‖‖y‖ ≤ ‖x‖‖Ay‖","name":"Pullback.isotropy"}
+{"group_id":"35","seq":2,"rule":"拆分将所有向量的长度放大同一个正倍数 ↔ 只考虑保持像空间的非扩张处理，S T A 在原距离下一律非扩张","name":"Pullback.subsystem"}
+{"group_id":"35","seq":3,"rule":"任意 x 和系数 y 满足 ‖Ax‖‖Sy‖ ≤ ‖x‖‖y‖ → 拆分将所有向量的长度放大同一个正倍数","name":"Pullback.tight"}
+{"group_id":"35","seq":4,"rule":"投影 P 不增加长度 + 拆分将所有向量的长度放大同一个正倍数 → 每个非扩张处理经 S T A 后在原距离下仍非扩张","name":"Pullback.metric"}
+{"group_id":"36","seq":1,"rule":"每个非扩张处理经 S T A 后在原距离下仍非扩张 ↔ 合成乘上某个正数就恰好是拆分的伴随","name":"Pullback.characterization"}
+{"group_id":"36","seq":2,"rule":"每个非扩张处理经 S T A 后在原距离下仍非扩张 ↔ 任意 x 和系数 y 满足 ‖Ax‖‖Sy‖ ≤ ‖x‖‖y‖","name":"Pullback.product"}
+{"group_id":"36","seq":3,"rule":"每个非扩张处理经 S T A 后在原距离下仍非扩张 ↔ 将系数转到任意固定单位方向并保持长度，合成后长度不超过原输入","name":"Pullback.sharp"}
+{"group_id":"36","seq":4,"rule":"每个非扩张处理经 S T A 后在原距离下仍非扩张 ↔ 每个坚定非扩张处理经 S T A 后在原内积下仍坚定非扩张","name":"Pullback.allNative"}
+{"group_id":"36","seq":5,"rule":"任意 x 和系数 y 满足 ‖Ax‖‖Sy‖ ≤ ‖x‖‖y‖ → 投影 P 不增加长度","name":"Pullback.boundShort"}
+{"group_id":"36","seq":6,"rule":"任意 x 和系数 y 满足 ‖Ax‖‖Sy‖ ≤ ‖x‖‖y‖ → 拆分将所有向量的长度放大同一个正倍数","name":"Pullback.tight"}
+{"group_id":"36","seq":7,"rule":"投影 P 不增加长度 + 拆分将所有向量的长度放大同一个正倍数 → 每个非扩张处理经 S T A 后在原距离下仍非扩张","name":"Pullback.metric"}
+{"group_id":"37","seq":1,"rule":"每个核向量在 S 内的绝对值和不超过外部的 r 倍 ↔ S 上任意正负号都能由证书匹配，外部绝对值不超过 r","name":"RangeCert.equivalent"}
+{"group_id":"37","seq":2,"rule":"每个核向量在 S 内的绝对值和不超过外部的 r 倍 ↔ S 上任意介于 −1 和 1 的数都能由证书匹配，外部绝对值不超过 r","name":"RangeCert.box"}
+{"group_id":"37","seq":3,"rule":"每个核向量在 S 内的绝对值和不超过外部的 r 倍 ↔ S 内权重 1、外部权重 r 时，每个支撑在 S 内的目标都是同读数下的加权最优解，允许并列","name":"RangeCert.weighted"}
+{"group_id":"37","seq":4,"rule":"每个核向量在 S 内的绝对值和不超过外部的 r 倍 → 每种允许的 f 对核向量逐项计费，S 内总费用不超过外部的 r 倍","name":"GaugeLaw.universal"}
+{"group_id":"37","seq":5,"rule":"每种允许的 f 对核向量逐项计费，S 内总费用不超过外部的 r 倍 → 任取允许的 f，外部权重 r，所有支撑在 S 内的目标都达到最小费用","name":"GaugeLaw.recover"}
+{"group_id":"37","seq":6,"rule":"任取允许的 f，外部权重 r，所有支撑在 S 内的目标都达到最小费用 → 每个核向量在 S 内的绝对值和不超过外部的 r 倍","name":"GaugeLaw.returnCost"}
+{"group_id":"38","seq":1,"rule":"每个稀疏目标都是同读数下非零项最少的解之一 ↔ 每个非零核向量至少有 2k 项非零","name":"WeakSpark.criterion"}
+{"group_id":"38","seq":2,"rule":"每个稀疏目标都是同读数下非零项最少的解之一 ↔ 至多 k 项的向量与少于 k 项的向量只要同读数就相同","name":"WeakSpark.hamming"}
+{"group_id":"38","seq":3,"rule":"每个稀疏目标都是绝对值总和最小的解之一 → 每个非零核向量至少有 2k 项非零","name":"WeakSpark.minimal"}
+{"group_id":"39","seq":1,"rule":"S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1 → 存在统一的 r<1，S 上任意 [−1,1] 内的赋值都有外部绝对值不超过 r 的证书","name":"WeakSpark.singleton"}
+{"group_id":"39","seq":2,"rule":"存在统一的 r<1，S 上任意 [−1,1] 内的赋值都有外部绝对值不超过 r 的证书 → S 上任意 [−1,1] 内的赋值都有匹配证书，外部绝对值严格小于 1","name":"WeakSpark.anyValue"}
+{"group_id":"39","seq":3,"rule":"S 上任意 [−1,1] 内的赋值都有匹配证书，外部绝对值严格小于 1 → S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1","name":"WeakSpark.recover"}
+{"group_id":"39","seq":4,"rule":"S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1 → 存在同一个非负 r 小于 1，使每种允许的惩罚都满足第 37 组的加权最优性","name":"GaugeLaw.budget"}
+{"group_id":"39","seq":5,"rule":"存在同一个非负 r 小于 1，使每种允许的惩罚都满足第 37 组的加权最优性 → 对每种允许的惩罚，任意稀疏目标都是唯一最优解","name":"GaugeLaw.force"}
+{"group_id":"39","seq":6,"rule":"对每种允许的惩罚，任意稀疏目标都是唯一最优解 → S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1","name":"GaugeLaw.extract"}
+{"group_id":"39","seq":7,"rule":"S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1 → 每个稀疏目标都是绝对值总和最小的解之一","name":"RangeCert.lower"}
+{"group_id":"50","seq":1,"rule":"每个稀疏目标都是绝对值总和最小的解之一 ↔ 对每种允许的惩罚，任意稀疏目标都达到最小费用，允许并列","name":"GaugeLaw.ties"}
+{"group_id":"50","seq":2,"rule":"S 上每个正负号组合都有匹配证书，外部绝对值严格小于 1 → 每个稀疏目标都是绝对值总和最小的解之一","name":"RangeCert.lower"}
+{"group_id":"50","seq":3,"rule":"每个稀疏目标都是绝对值总和最小的解之一 → 每个非零核向量至少有 2k 项非零","name":"WeakSpark.minimal"}
+{"group_id":"40","seq":1,"rule":"单侧尾概率 P(X≥t) ≤ exp(−2t²/V) → 双侧尾概率 P(绝对值 X ≥ t) ≤ 2 exp(−2t²/V)","name":"TensorTail.both"}
+{"group_id":"40","seq":2,"rule":"双侧尾概率 P(绝对值 X ≥ t) ≤ 2 exp(−2t²/V) → 存在全族统一的有限 C≥1 使单侧界放宽到 C exp(−2t²/V)","name":"TensorTail.weaken"}
+{"group_id":"40","seq":3,"rule":"存在全族统一的有限 C≥1 使单侧界放宽到 C exp(−2t²/V) → 所有 u>0 的指数矩 E exp(uX) ≤ exp(Vu²/8)","name":"TensorTail.remove"}
+{"group_id":"40","seq":4,"rule":"所有 u>0 的指数矩 E exp(uX) ≤ exp(Vu²/8) → 单侧尾概率 P(X≥t) ≤ exp(−2t²/V)","name":"TensorTail.chernoff"}
+{"group_id":"41","seq":1,"rule":"前 r 个奇异值的平方和不超过 c² → 对每个测试矩阵 B，矩阵内积的绝对值不超过 c‖B‖","name":"Truncation.lower"}
+{"group_id":"41","seq":2,"rule":"对每个测试矩阵 B，矩阵内积的绝对值不超过 c‖B‖ → 只要求内积本身不超过 c‖B‖，仍测试所有 B","name":"Truncation.weaken"}
+{"group_id":"41","seq":3,"rule":"只要求内积本身不超过 c‖B‖，仍测试所有 B → 前 r 个奇异值的平方和不超过 c²","name":"Truncation.upper"}
+{"group_id":"42","seq":1,"rule":"B 使与 X 的 Frobenius 距离最小 ↔ 误差平方等于 X 的总能量减前 r 项能量","name":"Truncation.optimum"}
+{"group_id":"42","seq":2,"rule":"误差平方等于 X 的总能量减前 r 项能量 → B 的奇异值就是截断谱，且内积达到迹不等式的上限","name":"Truncation.saturation"}
+{"group_id":"42","seq":3,"rule":"B 的奇异值就是截断谱，且内积达到迹不等式的上限 → B 的能量等于 X 前 r 项的能量，并且 B 垂直于残差","name":"Truncation.equality"}
+{"group_id":"42","seq":4,"rule":"B 的能量等于 X 前 r 项的能量，并且 B 垂直于残差 → 误差平方等于 X 的总能量减前 r 项能量","name":"Truncation.distance"}
+{"group_id":"43","seq":1,"rule":"零是一个全局最小点 → 零的代价不大于 ±a² 的代价","name":"HalfZero.necessary"}
+{"group_id":"43","seq":2,"rule":"零的代价不大于 ±a² 的代价 → 输入绝对值不大于 T","name":"HalfZero.condition"}
+{"group_id":"43","seq":3,"rule":"输入绝对值不大于 T → 零是一个全局最小点","name":"HalfZero.sufficient"}
+{"group_id":"43","seq":4,"rule":"零是唯一全局最小点 → 零是一个全局最小点","name":"HalfZero.forget"}
+{"group_id":"44","seq":1,"rule":"零是唯一全局最小点 → 零的代价严格小于 ±a² 的代价","name":"HalfZero.guard"}
+{"group_id":"44","seq":2,"rule":"零的代价严格小于 ±a² 的代价 → 输入绝对值严格小于 T","name":"HalfZero.required"}
+{"group_id":"44","seq":3,"rule":"输入绝对值严格小于 T → 零是唯一全局最小点","name":"HalfZero.smaller"}
+{"group_id":"44","seq":4,"rule":"零是唯一全局最小点 → 零是一个全局最小点","name":"HalfZero.forget"}
+{"group_id":"45","seq":1,"rule":"可取一个最大的 k 项集合，截断 x 恰得到 y → y 为所有至多 k 项向量中与 x 的平方距离最小者之一","name":"HardProjection.optimum"}
+{"group_id":"45","seq":2,"rule":"y 为所有至多 k 项向量中与 x 的平方距离最小者之一 → 可取一个最大的 k 项集合，截断 x 恰得到 y","name":"HardProjection.converse"}
+{"group_id":"45","seq":3,"rule":"可取一个最大的 k 项集合，截断 x 恰得到 y ↔ 存在 k 项，内部原样保留且幅度不小于外部输入，外部输出为零","name":"HardProjection.criterion"}
+{"group_id":"46","seq":1,"rule":"任意线性组合的范数平方控制全部系数的平方和 → 任意线性组合的范数平方控制任一系数平方","name":"Pivot.one"}
+{"group_id":"46","seq":2,"rule":"任意线性组合的范数平方控制任一系数平方 → 任意线性组合的范数平方控制全部系数的平方和","name":"Pivot.allWithoutCap"}
+{"group_id":"46","seq":3,"rule":"任意线性组合的范数平方控制任一系数平方 → 每列到其余所有列所张成空间的距离有统一正下界","name":"Pivot.erase"}
+{"group_id":"46","seq":4,"rule":"每列到其余所有列所张成空间的距离有统一正下界 → 任意线性组合的范数平方控制任一系数平方","name":"Pivot.recover"}
+{"group_id":"46","seq":5,"rule":"每列到其余所有列所张成空间的距离有统一正下界 → 每列到所有前序列所张成空间的距离有统一正下界","name":"Pivot.before"}
+{"group_id":"46","seq":6,"rule":"每列到所有前序列所张成空间的距离有统一正下界 + 每列的范数有统一上界 → 任意线性组合的范数平方控制全部系数的平方和","name":"Pivot.joint"}
+{"group_id":"47","seq":1,"rule":"所有不同的积列都满足相干性上界 → 只检查固定一边、另一边变化的积列对","name":"KroneckerCoh.restrict"}
+{"group_id":"47","seq":2,"rule":"只检查固定一边、另一边变化的积列对 → 两族原始列分别满足同一个上界","name":"KroneckerCoh.separate"}
+{"group_id":"47","seq":3,"rule":"两族原始列分别满足同一个上界 → 所有不同的积列都满足相干性上界","name":"KroneckerCoh.combine"}
+{"group_id":"48","seq":1,"rule":"读数族 y 有唯一的联合稀疏解 → 能解释整个张成空间的至多 k 行集合中存在最小者，且 A 在每个可用集合上单射","name":"JointSupport.necessary"}
+{"group_id":"48","seq":2,"rule":"能解释整个张成空间的至多 k 行集合中存在最小者，且 A 在每个可用集合上单射 → 读数族 y 有唯一的联合稀疏解","name":"JointSupport.sufficient"}
+{"group_id":"48","seq":3,"rule":"读数族 y 有唯一的联合稀疏解 → 两族都恰有一个联合稀疏解且非零行集合相同","name":"JointSupport.together"}
+{"group_id":"48","seq":4,"rule":"两族都恰有一个联合稀疏解且非零行集合相同 → 读数族 v 有唯一的联合稀疏解","name":"JointSupport.extract"}
+{"group_id":"48","seq":5,"rule":"读数族 v 有唯一的联合稀疏解 → 读数族 y 有唯一的联合稀疏解","name":"JointSupport.transfer"}
+{"group_id":"49","seq":1,"rule":"C 不小于 n → 闭单位圆盘上的导数模至多为 C 乘 M","name":"CircleGrid.enough"}
+{"group_id":"49","seq":2,"rule":"闭单位圆盘上的导数模至多为 C 乘 M → 闭单位圆盘内两点的函数值距离不超过 C 乘 M 乘以两点的距离","name":"CircleGrid.along"}
+{"group_id":"49","seq":3,"rule":"闭单位圆盘内两点的函数值距离不超过 C 乘 M 乘以两点的距离 → 只在开单位圆盘内检查同一导数界","name":"CircleGrid.localBound"}
+{"group_id":"49","seq":4,"rule":"只在开单位圆盘内检查同一导数界 → 闭单位圆盘上的导数模至多为 C 乘 M","name":"CircleGrid.close"}
+{"group_id":"49","seq":5,"rule":"闭单位圆盘上的导数模至多为 C 乘 M → C 不小于 n","name":"CircleGrid.sharp"}
+{"group_id":"51","seq":1,"rule":"δ 严格小于 1/√(K+1) → 任意已选真子集上精确最小二乘后，下一步必选中尚未选过的正确列","name":"Greedy.success"}
+{"group_id":"51","seq":2,"rule":"任意已选真子集上精确最小二乘后，下一步必选中尚未选过的正确列 → 第一步选出的列一定来自真支撑","name":"Greedy.start"}
+{"group_id":"51","seq":3,"rule":"第一步选出的列一定来自真支撑 → δ 严格小于 1/√(K+1)","name":"Greedy.boundary"}
+{"group_id":"52","seq":1,"rule":"无噪声时不同的允许信号读数不同（第 01 组的特例） → 存在规则和正的 C，对任意扰动 v，误差不超过 C(‖v‖+1)","name":"Noise.solve"}
+{"group_id":"52","seq":2,"rule":"存在规则和正的 C，对任意扰动 v，误差不超过 C(‖v‖+1) → 一条规则对任意 p<1 都有统一的有限误差半径，使每个允许信号落在半径内的概率都大于 p","name":"Noise.uniform"}
+{"group_id":"52","seq":3,"rule":"一条规则对任意 p<1 都有统一的有限误差半径，使每个允许信号落在半径内的概率都大于 p → 有一条规则和统一的有限半径，使每个允许信号落在半径内的概率都大于一半","name":"Noise.half"}
+{"group_id":"52","seq":4,"rule":"有一条规则和统一的有限半径，使每个允许信号落在半径内的概率都大于一半 → 无噪声时不同的允许信号读数不同（第 01 组的特例）","name":"Noise.identify"}
+{"group_id":"53","seq":1,"rule":"一阶平方等距失真至多 δ ↔ 任意两个不同编号的码字在 d 个位置不同，满足 ∣2d−m∣≤δm","name":"BitSystem.exactRule"}
+{"group_id":"53","seq":2,"rule":"任意两个不同编号的码字在 d 个位置不同，满足 ∣2d−m∣≤δm ↔ 把二进制位换成 ±1，任意不同编号的记录内积的绝对值至多 δm","name":"BitSystem.dual"}
+{"group_id":"54","seq":1,"rule":"压缩后的双线性型对称正定 ↔ X 单射，Y 在 X 的像空间上给出对称正定型","name":"PositivePart.criterion"}
+{"group_id":"54","seq":2,"rule":"X 单射，Y 在 X 的像空间上给出对称正定型 → X 单射，可找到全空间对称正定算子，压缩后与 Y 完全一致","name":"PositivePart.build"}
+{"group_id":"54","seq":3,"rule":"X 单射，可找到全空间对称正定算子，压缩后与 Y 完全一致 → 压缩后的双线性型对称正定","name":"PositivePart.back"}
+{"group_id":"55","seq":1,"rule":"任一非零线性函数作用于权重后几乎必然非零 ↔ 任一真线性子空间的概率为零","name":"Mixing.flat"}
+{"group_id":"55","seq":2,"rule":"任一非零线性函数作用于权重后几乎必然非零 → 对每个给定矩阵，按权重合并各列后几乎必然保留全部非零行","name":"Mixing.preserve"}
+{"group_id":"55","seq":3,"rule":"对每个给定矩阵，按权重合并各列后几乎必然保留全部非零行 → 任一非零线性函数作用于权重后几乎必然非零","name":"Mixing.single"}
+{"group_id":"56","seq":1,"rule":"x 是同读数下绝对值和唯一最小点（第 23 组特例） ↔ 支撑内列独立，存在 e=0、q<1 的证书","name":"LocalCert.fixed"}
+{"group_id":"56","seq":2,"rule":"支撑内列独立，核方向与符号内积的绝对值不超过支撑外绝对值和的固定比例 r<1 ↔ 支撑内列独立，存在 e=0、q<1 的证书","name":"LocalCert.exactRule"}
+{"group_id":"56","seq":3,"rule":"x 是同读数下绝对值和唯一最小点（第 23 组特例） → x 是最小点之一（第 25 组特例）","name":"FibreTest.forget"}
+{"group_id":"56","seq":4,"rule":"支撑内列独立，存在 e=0、q<1 的证书 → 存在满足 q+2e<1 的证书","name":"DualRepair.necessary"}
+{"group_id":"56","seq":5,"rule":"支撑内 Gram 逆的范数至多 2，任一外列与内列的内积向量长度至多 1 + 存在满足 q+2e<1 的证书 → 支撑内列独立，存在 e=0、q<1 的证书","name":"DualRepair.combine"}
+{"group_id":"57","seq":1,"rule":"x 是最小点之一（第 25 组特例） ↔ 存在 e=0、q≤1 的证书","name":"LocalCert.ties"}
+{"group_id":"57","seq":2,"rule":"x 是同读数下绝对值和唯一最小点（第 23 组特例） → x 是最小点之一（第 25 组特例）","name":"FibreTest.forget"}
+{"group_id":"58","seq":1,"rule":"在所有行正交且各行长为 s 的候选中距离最小 ↔ 距离平方等于各个 (dᵢ−s)² 之和","name":"PolarRows.iff_loss"}
+{"group_id":"58","seq":2,"rule":"在所有行正交且各行长为 s 的候选中距离最小 ↔ 在每个非零奇异值处，候选行方向等于原行方向","name":"PolarRows.exactRule"}
+{"group_id":"58","seq":3,"rule":"放宽到每行长度为 s，无需正交，候选仍然最优 ↔ 在每个非零奇异值处，候选行方向等于原行方向","name":"PolarRows.column"}
+{"group_id":"62","seq":1,"rule":"同时乘二后最大值的积分不增加 ↔ 两者最大值的积分为零","name":"MaxGap.tests"}
+{"group_id":"62","seq":2,"rule":"两者最大值的积分为零 ↔ 两者几乎处处相等","name":"MaxGap.equality"}
+{"group_id":"59","seq":1,"rule":"存在 b>0，偏差达到 t‖x‖² 的概率对所有 x、t 都不超过 exp(−bt²) → 每次这样的概率都严格小于 1","name":"ExactAtom.force"}
+{"group_id":"59","seq":2,"rule":"每次这样的概率都严格小于 1 → 每个输入都有至少一个保长结果","name":"ExactAtom.need"}
+{"group_id":"59","seq":3,"rule":"每个输入都有至少一个保长结果 ↔ 至少一个结果同时保持所有输入的长度","name":"ExactAtom.collapse"}
+{"group_id":"59","seq":4,"rule":"至少一个结果同时保持所有输入的长度 → 存在 b>0，偏差达到 t‖x‖² 的概率对所有 x、t 都不超过 exp(−bt²)","name":"ExactAtom.uniform"}
+{"group_id":"60","seq":1,"rule":"在一范数单位球上，输出长度不超过 b → 每个坐标单位向量的输出长度不超过 b","name":"ColumnBound.inspect"}
+{"group_id":"60","seq":2,"rule":"每个坐标单位向量的输出长度不超过 b → 任意输入的输出长度不超过该输入一范数的 b 倍","name":"ColumnBound.radial"}
+{"group_id":"60","seq":3,"rule":"任意输入的输出长度不超过该输入一范数的 b 倍 → 在一范数单位球上，输出长度不超过 b","name":"ColumnBound.scale"}
+{"group_id":"61","seq":1,"rule":"对每个信号 x，T 外的 x 能量都不超过 W 外的 x−a 能量 → T 包含 W 和 a 的全部非零坐标","name":"MergeSupport.necessary"}
+{"group_id":"61","seq":2,"rule":"T 包含 W 和 a 的全部非零坐标 → 对每个信号 x，T 外的 x 能量都不超过 W 外的 x−a 能量","name":"MergeSupport.sufficient"}
+{"group_id":"63","seq":1,"rule":"任何允许的矩阵都没有非零核向量 → 任何允许的矩阵都没有只占至多两个坐标的非零核向量","name":"RowDisk.test"}
+{"group_id":"63","seq":2,"rule":"任何允许的矩阵都没有只占至多两个坐标的非零核向量 → 对角元都非零，任两不同位置的预算之积严格小于对角元模之积","name":"RowDisk.necessary"}
+{"group_id":"63","seq":3,"rule":"对角元都非零，任两不同位置的预算之积严格小于对角元模之积 → 任何允许的矩阵都没有非零核向量","name":"RowDisk.force"}
+{"group_id":"64","seq":1,"rule":"每个非零输入及其像的支撑数之和严格大于维数 → 输入支撑数至多为采样数，所采各项都为零就说明输入为零","name":"SharpSupport.erase"}
+{"group_id":"64","seq":2,"rule":"输入支撑数至多为采样数，所采各项都为零就说明输入为零 → 每个非零输入及其像的支撑数之和严格大于维数","name":"SharpSupport.reverse"}
+{"group_id":"64","seq":3,"rule":"输入支撑数至多为采样数，所采各项都为零就说明输入为零 → 两个输入的支撑数之和至多为采样数，采样相同就说明输入相同","name":"SharpSupport.diff"}
+{"group_id":"64","seq":4,"rule":"两个输入的支撑数之和至多为采样数，采样相同就说明输入相同 → 输入支撑数至多为采样数，所采各项都为零就说明输入为零","name":"SharpSupport.restrict"}
+{"group_id":"65","seq":1,"rule":"后两段平方和乘 q+r 不超过前两段和的平方 → 取 u=1、v=0，首段全一、末段全零，中段 t 个一其余零，对所有 t≤q 有 (q+r)t≤(r+t)²","name":"ShiftPanel.binary"}
+{"group_id":"65","seq":2,"rule":"取 u=1、v=0，首段全一、末段全零，中段 t 个一其余零，对所有 t≤q 有 (q+r)t≤(r+t)² → 中间长度 q 不超过 3r","name":"ShiftPanel.sharp"}
+{"group_id":"65","seq":3,"rule":"中间长度 q 不超过 3r → 只需考虑首段全是 u，末段全是 v","name":"ShiftPanel.mid"}
+{"group_id":"65","seq":4,"rule":"只需考虑首段全是 u，末段全是 v → 后两段平方和乘 q+r 不超过前两段和的平方","name":"ShiftPanel.full"}
+{"group_id":"66","seq":1,"rule":"对每个信号、每个同读数的一范数最小解和每个所选集合，误差至多是尾项的 B 倍 → 只需检验恰好有 s+1 个一的零一向量，并把 k 个坐标都选在一上","name":"MedianBound.focus"}
+{"group_id":"66","seq":2,"rule":"只需检验恰好有 s+1 个一的零一向量，并把 k 个坐标都选在一上 → B 乘以 s+1−k 至少为 2s+1","name":"MedianBound.sharp"}
+{"group_id":"66","seq":3,"rule":"B 乘以 s+1−k 至少为 2s+1 → 对每个信号、每个同读数的一范数最小解和每个所选集合，误差至多是尾项的 B 倍","name":"MedianBound.recover"}
+{"group_id":"67","seq":1,"rule":"任取至多 k 个左点，邻居数至少为所选点数的 b 倍 → 所选至多 k 个左点和全部右点各取非负权重。若每条相连的右端都不轻于所选左端，右侧总量至少是所选左侧总量的 b 倍","name":"NeighborMass.lift"}
+{"group_id":"67","seq":2,"rule":"所选至多 k 个左点和全部右点各取非负权重。若每条相连的右端都不轻于所选左端，右侧总量至少是所选左侧总量的 b 倍 → 任取至多 k 个左点，邻居数至少为所选点数的 b 倍","name":"NeighborMass.count"}
+{"group_id":"68","seq":1,"rule":"减去 V 内任何向量，余下长度平方至少为 m → 精确投影后的残差长度平方至少为 m","name":"ProjectionBound.evaluate"}
+{"group_id":"68","seq":2,"rule":"精确投影后的残差长度平方至少为 m → 存在非零方向 y 正交于 V，满足 y 与 z 内积的平方不小于 m 乘 y 的长度平方","name":"ProjectionBound.exhibit"}
+{"group_id":"68","seq":3,"rule":"存在非零方向 y 正交于 V，满足 y 与 z 内积的平方不小于 m 乘 y 的长度平方 → 减去 V 内任何向量，余下长度平方至少为 m","name":"ProjectionBound.test"}

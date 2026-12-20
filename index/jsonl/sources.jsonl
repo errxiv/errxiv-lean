@@ -1,0 +1,200 @@
+{"kind":"claims","id":"C01","seq":1,"w":"W119997944","ref":"T0001","label":"p4 L10 proposition 1","scope":"命题左半式，不取含最大公因数的上界"}
+{"kind":"claims","id":"C01","seq":2,"w":"W1948737560","ref":"T0519","label":"p6 L8 lemma 2.1","scope":"只取两阶比较"}
+{"kind":"claims","id":"C01","seq":3,"w":"W1966946151","ref":"T0579","label":"p4 L28 lemma 3.1","scope":"只取两阶比较"}
+{"kind":"claims","id":"C01","seq":4,"w":"W1988529089","ref":"T1146","label":"p2 L142 lemma 4","scope":"只取两阶比较"}
+{"kind":"claims","id":"C01","seq":5,"w":"W1998812875","ref":"T1383","label":"p12 L27 lemma 7","scope":"式(39)第一行 σ，第二行受限正交另计"}
+{"kind":"claims","id":"C01","seq":6,"w":"W2065321782","ref":"T3089","label":"p4 L15 lemma 3.1","scope":"只取两阶比较"}
+{"kind":"claims","id":"C01","seq":7,"w":"W2160979406","ref":"T6344","label":"p4 L5 lemma 1","scope":"第1项，第2项另计"}
+{"kind":"claims","id":"C01","seq":8,"w":"W2557873547","ref":"T7089","label":"p6 L123 lemma 2","scope":"原式 s<t"}
+{"kind":"claims","id":"C01","seq":9,"w":"W2963898043","ref":"T7460","label":"p3 L6 lemma 1","scope":"只取两阶比较"}
+{"kind":"claims","id":"C02","seq":1,"w":"W1638511702","ref":"T0263","label":"p5 L55 lemma 2.2","scope":"p=1"}
+{"kind":"claims","id":"C02","seq":2,"w":"W2127455914","ref":"T5059","label":"p4 L45 theorem IV.1","scope":"权重全取 1，对 K 全称化"}
+{"kind":"claims","id":"C02","seq":3,"w":"W2147846067","ref":"T5930","label":"p2 L13 theorem 1.1","scope":"单列、绝对值行代价，对 S 全称化"}
+{"kind":"claims","id":"C02","seq":4,"w":"W2152374199","ref":"T6043","label":"p2 L113 theorem II.1","scope":"对固定 I 的定理再取全称"}
+{"kind":"claims","id":"C02","seq":5,"w":"W2160074925","ref":"T6294","label":"p4 L113 theorem 3.4","scope":"融合子空间都取同一实数轴，结合定义 3.1"}
+{"kind":"claims","id":"C03","seq":1,"w":"W2116148865","ref":"T4645","label":"p5 L36 theorem 2.2","scope":"按至多 m 个原子解读，m 对应 k"}
+{"kind":"claims","id":"C03","seq":2,"w":"W2964026624","ref":"T7489","label":"p1 L59 proposition 1.1","scope":"仅(i)与(iii)"}
+{"kind":"claims","id":"C04","seq":1,"w":"W2126444227","ref":"T4978","label":"p2 L1 proposition 1","scope":"一致可辨识版本"}
+{"kind":"claims","id":"C04","seq":2,"w":"W2136863976","ref":"T5417","label":"p2 L38 proposition 1","scope":"允许异构块"}
+{"kind":"claims","id":"C04","seq":3,"w":"W2135780853","ref":"T5379","label":"p3 L26 proposition 1","scope":"命题 1"}
+{"kind":"claims","id":"C04","seq":4,"w":"W2147276092","ref":"T5867","label":"p5 L36 proposition 1","scope":"命题 1 的统一量化版本"}
+{"kind":"claims","id":"C05","seq":1,"w":"W1630192938","ref":"T0254","label":"p2 L18 lemma I.1","scope":"取共同允许的阶数"}
+{"kind":"claims","id":"C05","seq":2,"w":"W2082633388","ref":"T3490","label":"p2 L33 lemma 1.1","scope":"取共同允许的阶数"}
+{"kind":"claims","id":"C06","seq":1,"w":"W2017761965","ref":"T1859","label":"p6 L164 proposition 2","scope":"实单位向量特例"}
+{"kind":"claims","id":"C06","seq":2,"w":"W2160979406","ref":"T6344","label":"p4 L5 lemma 1","scope":"第2项第一式"}
+{"kind":"claims","id":"C06","seq":3,"w":"W2289917018","ref":"T6901","label":"p9 L62 proposition 3.2","scope":"实单位向量特例"}
+{"kind":"claims","id":"C06","seq":4,"w":"W2015418199","ref":"T1843","label":"p3 L19 lemma 2.1","scope":"单位向量、共同支撑阶数"}
+{"kind":"claims","id":"C06","seq":5,"w":"W2093564504","ref":"T3869","label":"p5 L113 lemma 1","scope":"原式为严格小于，取两支撑大小都严格小于各自上限"}
+{"kind":"claims","id":"C07","seq":1,"w":"W1948737560","ref":"T0520","label":"p6 L11 lemma 2.2","scope":"取固定支撑"}
+{"kind":"claims","id":"C07","seq":2,"w":"W2963898043","ref":"T7461","label":"p3 L8 lemma 2","scope":"取固定支撑"}
+{"kind":"claims","id":"C07","seq":3,"w":"W1966946151","ref":"T0580","label":"p4 L31 lemma 3.2","scope":"式(3)和(4)的来回传递，预设互逆"}
+{"kind":"claims","id":"C08","seq":1,"w":"W2149206122","ref":"T5959","label":"p3 L206 corollary 1","scope":"推论的充分方向"}
+{"kind":"claims","id":"C08","seq":2,"w":"W2157969180","ref":"T6179","label":"p2 L165 theorem 1","scope":"定理的充分方向"}
+{"kind":"claims","id":"C09","seq":1,"w":"W1967357291","ref":"T0654","label":"p3 L82 lemma 3.1","scope":"式(8)至(10)的分配"}
+{"kind":"claims","id":"C09","seq":2,"w":"W2022098235","ref":"T2083","label":"p3 L16 lemma 2.1","scope":"λ=0，去掉额外平方和界"}
+{"kind":"claims","id":"C10","seq":1,"w":"W2030254567","ref":"T2300","label":"p16 L68 lemma 4.7","scope":"第(i)与(ii)项"}
+{"kind":"claims","id":"C10","seq":2,"w":"W2058532290","ref":"T2929","label":"p4 L31 lemma 1","scope":"第(ii)项"}
+{"kind":"claims","id":"C11","seq":1,"w":"W2030254567","ref":"T2300","label":"p16 L68 lemma 4.7","scope":"第(i)与(iv)项"}
+{"kind":"claims","id":"C11","seq":2,"w":"W2058532290","ref":"T2930","label":"p4 L40 theorem 2","scope":"尺度取 1，仅取全域预解式"}
+{"kind":"claims","id":"C12","seq":1,"w":"W1967020502","ref":"T0599","label":"p5 L7 lemma 2.2","scope":"第(iii)项"}
+{"kind":"claims","id":"C12","seq":2,"w":"W2006262045","ref":"T1536","label":"p4 L59 lemma 2.4","scope":"第一项，残差另由 RealSpace.complement 推出"}
+{"kind":"claims","id":"C12","seq":3,"w":"W2018784354","ref":"T1930","label":"p15 L66 lemma A.3","scope":"取尺度 1"}
+{"kind":"claims","id":"C13","seq":1,"w":"W1967020502","ref":"T0599","label":"p5 L7 lemma 2.2","scope":"第(i)项的首尾"}
+{"kind":"claims","id":"C13","seq":2,"w":"W1983579205","ref":"T0989","label":"p4 L54 lemma 2.3","scope":"第(i)项的首尾"}
+{"kind":"claims","id":"C14","seq":1,"w":"W1967020502","ref":"T0602","label":"p5 L38 corollary 2.5","scope":"只取零点为最小点"}
+{"kind":"claims","id":"C14","seq":2,"w":"W1983579205","ref":"T0993","label":"p5 L18 lemma 2.6","scope":"第(ii)项"}
+{"kind":"claims","id":"C15","seq":1,"w":"W1983579205","ref":"T0996","label":"p7 L5 proposition 2.10","scope":"仅有限维情形"}
+{"kind":"claims","id":"C15","seq":2,"w":"W2082473969","ref":"T3478","label":"p6 L42 proposition 2.5","scope":"仅有限维情形"}
+{"kind":"claims","id":"C15","seq":3,"w":"W2142280715","ref":"T5671","label":"p3 L30 lemma 10","scope":"以原页引理10为准，忽略双栏串行"}
+{"kind":"claims","id":"C16","seq":1,"w":"W1983579205","ref":"T0992","label":"p5 L11 lemma 2.5","scope":"前四项"}
+{"kind":"claims","id":"C16","seq":2,"w":"W2006262045","ref":"T1538","label":"p5 L8 lemma 2.6","scope":"前四项，第五项排除"}
+{"kind":"claims","id":"C17","seq":1,"w":"W1998991750","ref":"T1396","label":"p10 L41 lemma 4.5","scope":"κ=b"}
+{"kind":"claims","id":"C17","seq":2,"w":"W2030254567","ref":"T2301","label":"p17 L59 lemma 4.8","scope":"β=b，仅第(i)项"}
+{"kind":"claims","id":"C18","seq":1,"w":"W1967020502","ref":"T0615","label":"p14 L46 proposition 4.2","scope":"Ψ 与 Φ 的复合优化"}
+{"kind":"claims","id":"C18","seq":2,"w":"W1983579205","ref":"T0994","label":"p6 L28 proposition 2.8","scope":"f₁ 与 f₂ 的复合优化"}
+{"kind":"claims","id":"C18","seq":3,"w":"W2006262045","ref":"T1544","label":"p11 L10 proposition 3.1","scope":"仅命题 3.1 (iii) 的 a、b"}
+{"kind":"claims","id":"C18","seq":4,"w":"W2142280715","ref":"T5668","label":"p2 L16 proposition 2","scope":"仅命题 2 (iii) 的 a、b"}
+{"kind":"claims","id":"C19","seq":1,"w":"W2010825468","ref":"T1718","label":"p8 L49 theorem 4.1","scope":"定理 4.1 的有限维部分"}
+{"kind":"claims","id":"C19","seq":2,"w":"W2040167422","ref":"T2517","label":"p5 L3 theorem 3","scope":"定理 3 的有限维部分"}
+{"kind":"claims","id":"C19","seq":3,"w":"W2135660950","ref":"T5377","label":"p17 L36 theorem 3.1","scope":"式 (3.3) 与定理 3.1，取有限维"}
+{"kind":"claims","id":"C20","seq":1,"w":"W2082473969","ref":"T3477","label":"p6 L31 lemma 2.4","scope":"引理 2.4，取实值情形"}
+{"kind":"claims","id":"C20","seq":2,"w":"W2142280715","ref":"T5675","label":"p3 L119 proposition 11","scope":"命题 11 式 (16)，取实值情形"}
+{"kind":"claims","id":"C21","seq":1,"w":"W1675061566","ref":"T0291","label":"p7 L8 proposition 2","scope":"命题 2 与定理 4 (a)，q=1/2"}
+{"kind":"claims","id":"C21","seq":2,"w":"W2037964547","ref":"T2474","label":"p5 L7 proposition 3","scope":"命题 3 与定理 2 式 (15)"}
+{"kind":"claims","id":"C22","seq":1,"w":"W1984305442","ref":"T1007","label":"p5 L33 lemma 2.2","scope":"引理 2.2，补足 ε 上界"}
+{"kind":"claims","id":"C22","seq":2,"w":"W2023982864","ref":"T2128","label":"p10 L102 lemma 20","scope":"引理 20，补足 ε 上界"}
+{"kind":"claims","id":"C23","seq":1,"w":"W2004544971","ref":"T1516","label":"p2 L38 corollary 2","scope":"推论 2，第一页式 (3) 取拟范数"}
+{"kind":"claims","id":"C23","seq":2,"w":"W2025666718","ref":"T2212","label":"p4 L56 corollary 2.3","scope":"推论 2.3，式 (3) 取幂和"}
+{"kind":"claims","id":"C24","seq":1,"w":"W2532988047","ref":"T7045","label":"p4 L85 lemma 6","scope":"引理 6"}
+{"kind":"claims","id":"C24","seq":2,"w":"W2552015277","ref":"T7074","label":"p3 L52 lemma 6","scope":"引理 6"}
+{"kind":"claims","id":"C25","seq":1,"w":"W2164452299","ref":"V02","label":"p4 Theorem 1.2","scope":"原定理 1.2，假设追溯至第 3 页的定理 1.1"}
+{"kind":"claims","id":"C25","seq":2,"w":"W2072327470","ref":"T3213","label":"p2 L95 theorem 1.1","scope":"定理 1.1 式 (7)"}
+{"kind":"claims","id":"C25","seq":3,"w":"W2114748345","ref":"T4575","label":"p1 L63 theorem 2","scope":"定理 2 式 (6)–(7)，严格噪声界包含于闭球"}
+{"kind":"claims","id":"C26","seq":1,"w":"W2056636001","ref":"V03","label":"p25 Lemma A.1","scope":"附录 A.1，取图边权为零，此时原解为观测本身"}
+{"kind":"claims","id":"C26","seq":2,"w":"W1999788007","ref":"T1407","label":"p6 L47 lemma 3.1","scope":"引理 3.1，所有阈值相同"}
+{"kind":"claims","id":"C27","seq":1,"w":"W2098996169","ref":"T4001","label":"p3 L16 theorem 2","scope":"定理 2 式 (4)"}
+{"kind":"claims","id":"C27","seq":2,"w":"W2128007683","ref":"T5086","label":"p3 L10 theorem 1","scope":"定理 1 式 (4)"}
+{"kind":"claims","id":"C28","seq":1,"w":"W2163112044","ref":"T6455","label":"p11 L45 lemma 1","scope":"式 (20)，额外二次惩罚取零"}
+{"kind":"claims","id":"C28","seq":2,"w":"W2149206122","ref":"T5958","label":"p3 L149 theorem 1","scope":"定理 1 分量条件"}
+{"kind":"claims","id":"C28","seq":3,"w":"W2127300249","ref":"T5041","label":"p4 L111 lemma 1","scope":"引理 1(a) 乘回样本数，惩罚取 nλ"}
+{"kind":"claims","id":"C28","seq":4,"w":"W2171534739","ref":"T6759","label":"p2 L10 theorem 1","scope":"只取式 (4)–(5) 的分量条件，按半平方损失对齐"}
+{"kind":"claims","id":"C29","seq":1,"w":"W2083080669","ref":"T3502","label":"p3 L53 lemma 2.2","scope":"引理 2.2 的核条件"}
+{"kind":"claims","id":"C29","seq":2,"w":"W2142971061","ref":"T5719","label":"p7 L16 theorem 3","scope":"取分析算子为恒等，使用真实下降方向"}
+{"kind":"claims","id":"C30","seq":1,"w":"W2025223969","ref":"T2149","label":"p13 Fact 2.12","scope":"视觉校正为第 13 页 Fact 2.12"}
+{"kind":"claims","id":"C30","seq":2,"w":"W2051237969","ref":"W2051237969-p14-y898-x179","label":"p14 Lemma 2.4","scope":"第 14 页引理 2.4"}
+{"kind":"claims","id":"C31","seq":1,"w":"W1638511702","ref":"T0263","label":"p5 L55 lemma 2.2","scope":"引理 2.2 必要性取逆否命题"}
+{"kind":"claims","id":"C31","seq":2,"w":"W2154332973","ref":"T6101","label":"p4 L50 lemma 3","scope":"引理 3 取一个达到阈值的向量"}
+{"kind":"claims","id":"C32","seq":1,"w":"W2100556411","ref":"T4071","label":"p7 L62 lemma 2.1","scope":"式 (2.7)，上界 L 允许放大"}
+{"kind":"claims","id":"C32","seq":2,"w":"W2508393166","ref":"T7003","label":"p6 L153 lemma 12","scope":"式 (24)，不取矩阵版"}
+{"kind":"claims","id":"C33","seq":1,"w":"W1860736741","ref":"T0393","label":"p5 L59 lemma 3","scope":"引理 3 的实数情形，取 λw"}
+{"kind":"claims","id":"C33","seq":2,"w":"W2018990310","ref":"T1935","label":"p13 L74 theorem 2","scope":"定理 2，取 τ=λ>0"}
+{"kind":"claims","id":"C34","seq":1,"w":"W2011359124","ref":"T1753","label":"p10 L58 theorem 3","scope":"第 10–11 页式 (2.13) 与 (2.14)，阈值 ν"}
+{"kind":"claims","id":"C34","seq":2,"w":"W2083138589","ref":"T3524","label":"p4 L26 lemma 2.2","scope":"引理 2.2 式 (2.2)，阈值 μ"}
+{"kind":"claims","id":"C34","seq":3,"w":"W1860736741","ref":"T0393","label":"p5 L59 lemma 3","scope":"引理 3 权重全取 1，阈值 λ"}
+{"kind":"claims","id":"C34","seq":4,"w":"W2018990310","ref":"T1935","label":"p13 L74 theorem 2","scope":"定理 2 权重全取 1，阈值 τ"}
+{"kind":"claims","id":"C35","seq":1,"w":"W1967357291","ref":"T0666","label":"p12 L34 lemma 5.1","scope":"第 12 页引理 5.1"}
+{"kind":"claims","id":"C35","seq":2,"w":"W2011240585","ref":"T1746","label":"p10 L34 lemma 5.6","scope":"第 10 页引理 5.6"}
+{"kind":"claims","id":"C36","seq":1,"w":"W1988828143","ref":"T1164","label":"p14 L40 proposition 5","scope":"把均值偏差改写成和，取 nt=ε"}
+{"kind":"claims","id":"C36","seq":2,"w":"W2127114523","ref":"T5018","label":"p14 L74 theorem D.2","scope":"正负方向各用一次上尾界再相加"}
+{"kind":"claims","id":"C36","seq":3,"w":"W2160396672","ref":"T6321","label":"p26 L47 lemma 8.1","scope":"第 26–27 页取对称区间，V 为 4 倍半宽平方和"}
+{"kind":"claims","id":"C37","seq":1,"w":"W1986184145","ref":"T1079","label":"p6 L44 theorem 3.5","scope":"定理 3.5"}
+{"kind":"claims","id":"C37","seq":2,"w":"W2090778665","ref":"T3794","label":"p7 L64 lemma 3","scope":"引理 3 的第二项"}
+{"kind":"claims","id":"C38","seq":1,"w":"W1976709621","ref":"T0853","label":"p13 L14 theorem 7","scope":"定理 7，在更严范围内满足严格阈值"}
+{"kind":"claims","id":"C38","seq":2,"w":"W2114503967","ref":"T4554","label":"p4 L56 corollary 1","scope":"推论 1 只取最稀疏解的唯一性"}
+{"kind":"claims","id":"C39","seq":1,"w":"W1974335001","ref":"T0720","label":"p22 L1 proposition 7.1","scope":"第 22 页命题 7.1"}
+{"kind":"claims","id":"C39","seq":2,"w":"W1980454827","ref":"V05","label":"p11 before Eq (3.6)","scope":"第 11 页式 (3.6) 前的最小化叙述"}
+{"kind":"claims","id":"C40","seq":1,"w":"W1974499748","ref":"T0742","label":"p6 L51 lemma 2.1","scope":"第 6 页引理 2.1"}
+{"kind":"claims","id":"C40","seq":2,"w":"W2153609494","ref":"T6074","label":"p2 L109 theorem 1","scope":"第 2 页定理 1，σ 是 Kruskal 秩"}
+{"kind":"claims","id":"C40","seq":3,"w":"W1976709621","ref":"T0848","label":"p6 L46 theorem 2","scope":"第 6 页定理 2，只取充分方向，非零项少于 spark 一半"}
+{"kind":"claims","id":"C41","seq":1,"w":"W2044762091","ref":"T2565","label":"p15 L109 theorem 21","scope":"第 15 页定理 21，式 (31) 的充分范围"}
+{"kind":"claims","id":"C41","seq":2,"w":"W2153609494","ref":"T6077","label":"p4 L77 theorem 2","scope":"第 4 页定理 2，第 3 页式 (4) 的充分范围"}
+{"kind":"claims","id":"C41","seq":3,"w":"W2096504426","ref":"T3899","label":"p6 L48 theorem 1","scope":"第 6 页定理 1，取实数且原族已唯一"}
+{"kind":"claims","id":"C42","seq":1,"w":"W2006579621","ref":"T1603","label":"p13 L108 lemma 8","scope":"第 13 页引理 8 式 (56)"}
+{"kind":"claims","id":"C42","seq":2,"w":"W2028191993","ref":"T2270","label":"p11 L77 theorem 3","scope":"第 11 页定理 3，不含后续频率差换算"}
+{"kind":"claims","id":"C42","seq":3,"w":"W2565293665","ref":"T7113","label":"p14 L57 lemma IV.11","scope":"第 14 页引理 IV.11，改记 N 为 n"}
+{"kind":"claims","id":"C43","seq":1,"w":"W1566625883","ref":"T0212","label":"p2 L35 theorem 1","scope":"第 2 页定理 1"}
+{"kind":"claims","id":"C43","seq":2,"w":"W2019741018","ref":"T1936","label":"p3 L5 theorem 1","scope":"第 3 页定理 1 限有限实字典"}
+{"kind":"claims","id":"C43","seq":3,"w":"W2019741018","ref":"T1946","label":"p11 L66 theorem 4","scope":"第 11 页定理 4 的第一项，要求唯一"}
+{"kind":"claims","id":"C44","seq":1,"w":"W1988529089","ref":"T1149","label":"p3 L124 lemma 6","scope":"第 3 页引理 6"}
+{"kind":"claims","id":"C44","seq":2,"w":"W2065321782","ref":"T3098","label":"p7 L49 lemma 3.10","scope":"第 7 页引理 3.10"}
+{"kind":"claims","id":"C45","seq":1,"w":"W2162451874","ref":"T6435","label":"p16 L74 lemma 3.14","scope":"引理 3.14，限非零且非单射"}
+{"kind":"claims","id":"C45","seq":2,"w":"W2962738640","ref":"T7309","label":"p11 L55 lemma 5.2","scope":"引理 5.2，s 改记 n，限非零且非单射"}
+{"kind":"claims","id":"C46","seq":1,"w":"W1774526428","ref":"T0308","label":"p3 L119 theorem 3.1","scope":"第 3 页定理 3.1，取恰 k 行"}
+{"kind":"claims","id":"C46","seq":2,"w":"W2044762091","ref":"T2563","label":"p15 L5 theorem 19","scope":"第 15 页定理 19，K 改记 k，取恰 k 行"}
+{"kind":"claims","id":"C47","seq":1,"w":"W1922757677","ref":"T0505","label":"p10 L214 lemma A.9","scope":"第 10 页引理 A.9，取 S 恰为支撑"}
+{"kind":"claims","id":"C47","seq":2,"w":"W2137198385","ref":"T5439","label":"p9 L15 lemma 3.2","scope":"第 9 页引理 3.2"}
+{"kind":"claims","id":"C48","seq":1,"w":"W1998310695","ref":"T1355","label":"p3 L114 theorem 1","scope":"第 3 页定理 1，α=1"}
+{"kind":"claims","id":"C48","seq":2,"w":"W2132702454","ref":"T5238","label":"p5 L83 theorem 2","scope":"第 5 页定理 2，只取 α=1，此时两个尺度一致"}
+{"kind":"claims","id":"C49","seq":1,"w":"W1993335267","ref":"T1201","label":"p6 L96 lemma 4.1","scope":"第 6 页引理 4.1 第一项"}
+{"kind":"claims","id":"C49","seq":2,"w":"W2164696938","ref":"T6534","label":"p6 L76 lemma 4.2","scope":"第 6 页引理 4.2 第一项"}
+{"kind":"claims","id":"C50","seq":1,"w":"W2017761965","ref":"T1862","label":"p7 L15 lemma 2","scope":"第 7 页引理 2，W 与 Ω 均指新选集合"}
+{"kind":"claims","id":"C50","seq":2,"w":"W2289917018","ref":"T6907","label":"p12 L36 lemma 4.3","scope":"第 12 页引理 4.3，Ω 改记 W"}
+{"kind":"claims","id":"C51","seq":1,"w":"W2044762091","ref":"T2542","label":"p5 L9 theorem 3","scope":"第 5 页定理 3，实数情形也可嵌入复数"}
+{"kind":"claims","id":"C51","seq":2,"w":"W2064436512","ref":"T3041","label":"p5 L42 lemma 2","scope":"第 5 页引理 2"}
+{"kind":"claims","id":"C52","seq":1,"w":"W2119323121","ref":"T4739","label":"p3 L81 lemma 3","scope":"第 3 页引理 3 式 (13)"}
+{"kind":"claims","id":"C52","seq":2,"w":"W2137959902","ref":"T5469","label":"p3 L127 lemma 1","scope":"第 3 页引理 1 式 (18)"}
+{"kind":"claims","id":"C53","seq":1,"w":"W2115139597","ref":"T4584","label":"p2 L73 theorem 1","scope":"第 2 页定理 1，反向另有反例"}
+{"kind":"claims","id":"C53","seq":2,"w":"W2164094257","ref":"T6496","label":"p3 L81 theorem 2","scope":"第 3 页定理 2 式 (5)–(6)，反向另有存在量词"}
+{"kind":"claims","id":"C54","seq":1,"w":"W2112405755","ref":"T4489","label":"p3 L91 lemma II.4","scope":"第 3 页引理 II.4，两侧按列度数缩放"}
+{"kind":"claims","id":"C54","seq":2,"w":"W2140466267","ref":"T5511","label":"p3 L74 lemma 1","scope":"第 3 页引理 1，把扩张比例记为 1−ε"}
+{"kind":"claims","id":"C54","seq":3,"w":"W2166207339","ref":"T6584","label":"p12 L33 lemma E.1","scope":"第 12 页引理 E.1，只取 ε<1/2 的实信号情形"}
+{"kind":"claims","id":"C55","seq":1,"w":"W1978885364","ref":"T0894","label":"p4 L56 lemma 1","scope":"第 4 页引理 1，取干扰支撑外稀疏向量"}
+{"kind":"claims","id":"C55","seq":2,"w":"W2120961178","ref":"T4786","label":"p13 L65 corollary 4","scope":"第 13 页推论 4 取标准正交坐标基，支撑避开干扰坐标"}
+{"kind":"claims","id":"C55","seq":3,"w":"W2087445541","ref":"T3751","label":"p24 L23 lemma A.2","scope":"第 24 页引理 A.2 公式 (11)，取 W 为干扰子空间"}
+{"kind":"issues","id":"T4584","seq":1,"w":"W2115139597","ref":"T4584","label":"p2 L73 theorem 1","scope":"第 2 页（印刷页 563）定理 1 式 (4) 及必要性证明，参照 T6496"}
+{"kind":"issues","id":"T2854","seq":1,"w":"W2056201402","ref":"T2854","label":"p5 L177 theorem 2","scope":"第 2 页式 (4)，第 3 页定义 1 前后，第 5 页定理 2 式 (32)、(33) 和 (39)"}
+{"kind":"issues","id":"T0499","seq":1,"w":"W1922757677","ref":"T0499","label":"p8 L140 theorem A.3","scope":"第 8 页定理 A.3，第 10 页式 (E4)"}
+{"kind":"issues","id":"T3519","seq":1,"w":"W2083080669","ref":"T3519","label":"p9 L110 lemma 4.4","scope":"第 9 页引理 4.4(i)，第 11 页附录证明"}
+{"kind":"issues","id":"T4782","seq":1,"w":"W2120961178","ref":"T4782","label":"p10 L77 theorem 4","scope":"第 10 页定理 4 式 (31)，同页证明与推论 2"}
+{"kind":"issues","id":"T6939","seq":1,"w":"W2315647581","ref":"T6939","label":"p3 L32 theorem 2","scope":"第 3 页定理 2 式 (5) 和 (6)，对照 T4775 第 4 页式 (8) 与第 5 页引理 3"}
+{"kind":"issues","id":"T1929","seq":1,"w":"W2018784354","ref":"T1929","label":"p15 L36 lemma A.4","scope":"第 15 页引理 A.4，第 16 页式 (49)"}
+{"kind":"issues","id":"T7102","seq":1,"w":"W2565293665","ref":"T7102","label":"p12 L37 lemma IV.3","scope":"第 12 页引理 IV.3，第 21 页的使用"}
+{"kind":"issues","id":"T1007","seq":1,"w":"W1984305442","ref":"T1007","label":"p5 L33 lemma 2.2","scope":"第 5 页引理 2.2"}
+{"kind":"issues","id":"T2128","seq":1,"w":"W2023982864","ref":"T2128","label":"p10 L102 lemma 20","scope":"第 10 页引理 20"}
+{"kind":"issues","id":"T0291","seq":1,"w":"W1675061566","ref":"T0291","label":"p7 L8 proposition 2","scope":"第 7 页命题 2，第 6 页定理 4(a)"}
+{"kind":"issues","id":"T2474","seq":1,"w":"W2037964547","ref":"T2474","label":"p5 L7 proposition 3","scope":"第 5 页命题 3，第 4 页式 (15)"}
+{"kind":"issues","id":"T4574","seq":1,"w":"W2114748345","ref":"T4574","label":"p1 L53 theorem 1","scope":"第 1 页定理 1，对照 W2164452299 第 3 页定理 1.1"}
+{"kind":"issues","id":"T3757","seq":1,"w":"W2088213824","ref":"T3757","label":"p3 L51 theorem 1","scope":"第 3 页定理 1、式 (10)"}
+{"kind":"issues","id":"T3370","seq":1,"w":"W2076684473","ref":"T3370","label":"p2 L63 proposition 3","scope":"第 2 页命题 3"}
+{"kind":"issues","id":"T2890","seq":1,"w":"W2057690238","ref":"T2890","label":"p21 L99 lemma 14","scope":"第 21 至 22 页引理 14 后的式 (64)、(65)，第 18 页引用"}
+{"kind":"issues","id":"T3521","seq":1,"w":"W2083080669","ref":"T3521","label":"p9 L135 proposition 4.5","scope":"第 9 页命题 4.5"}
+{"kind":"issues","id":"T5434","seq":1,"w":"W2137198385","ref":"T5434","label":"p7 L64 theorem 2.4","scope":"第 7 页定理 2.4 和引理 2.3"}
+{"kind":"issues","id":"T6554","seq":1,"w":"W2166163936","ref":"T6554","label":"p13 L12 lemma 13","scope":"第 13 页引理 13，第 5 页式 (11)，第 6 页 κ，第 12 至 13 页定理 12"}
+{"kind":"issues","id":"T0881","seq":1,"w":"W1977905043","ref":"T0881","label":"p20 L33 lemma 4","scope":"第 20 页引理 4，式 (A.12) 至 (A.16)"}
+{"kind":"issues","id":"T5324","seq":1,"w":"W2134474909","ref":"T5324","label":"p4 L144 lemma 3.4","scope":"第 4 页引理 3.4 和定理 3.1 的归纳步骤"}
+{"kind":"issues","id":"T2852","seq":1,"w":"W2056201402","ref":"T2852","label":"p4 L109 lemma 1","scope":"第 4 页引理 1，式 (18) 至 (23)，第 5 页引理 2"}
+{"kind":"issues","id":"V04","seq":1,"w":"W2037843111","ref":"V04","label":"p3 Eq (2.5)–(2.7) / p5 Eq (2.20)–(2.21)","scope":"第 3 页式 (2.4) 至 (2.7) 引用 [24]，第 5 页式 (2.20) 和 (2.21)"}
+{"kind":"issues","id":"T0908","seq":1,"w":"W1980454827","ref":"T0908","label":"p11 L49 lemma 6","scope":"第 10 页式 (3.2) 和 (3.3)，第 11 至 12 页引理 6"}
+{"kind":"issues","id":"T6177","seq":1,"w":"W2157715872","ref":"T6177","label":"p5 L34 theorem 10","scope":"第 1 页式 (4) 和第 5 页定理 10，参考文献 [19] 见 W1620362451 第 3 至 5 页"}
+{"kind":"issues","id":"T7252","seq":1,"w":"W2610971674","ref":"T7252","label":"p10 L16 lemma 8","scope":"第 10 页引理 8，第 13 页式 (3.37) 附近与推论 2，第 21 页附录 D"}
+{"kind":"issues","id":"T5510","seq":1,"w":"W2140466267","ref":"T5510","label":"p2 L138 theorem 4","scope":"第 2 页定义 2、定理 4 及其上一段"}
+{"kind":"issues","id":"T6586","seq":1,"w":"W2166221887","ref":"T6586","label":"p4 L94 theorem 1","scope":"第 4 页第 IV 节的定义和定理 1"}
+{"kind":"issues","id":"T5521","seq":1,"w":"W2140466267","ref":"T5521","label":"p7 L26 lemma 7","scope":"第 3 页定义 4、第 7 页引理 7 及脚注 4"}
+{"kind":"issues","id":"T2562","seq":1,"w":"W2044762091","ref":"T2562","label":"p14 L44 theorem 18","scope":"第 14 页定理 18 与式 (31)，第 15 页定理 21"}
+{"kind":"issues","id":"T2270","seq":1,"w":"W2028191993","ref":"T2270","label":"p11 L77 theorem 3","scope":"第 11 页定理 3 之后、式 (32) 之前的圆周距离换算"}
+{"kind":"issues","id":"T3943","seq":1,"w":"W2097476744","ref":"T3943","label":"p5 L32 theorem 4.2","scope":"第 5 页定理 4.2，及第 6 页式 (19) 后的应用"}
+{"kind":"issues","id":"T5087","seq":1,"w":"W2128007683","ref":"T5087","label":"p3 L54 theorem 2","scope":"第 3 页定理 2、式 (6) 和式 (7) 后的应用"}
+{"kind":"issues","id":"T6435","seq":1,"w":"W2162451874","ref":"T6435","label":"p16 L74 lemma 3.14","scope":"第 15 页式 (III.28)，第 16 页引理 3.14 与式 (III.30)"}
+{"kind":"issues","id":"T7309","seq":1,"w":"W2962738640","ref":"T7309","label":"p11 L55 lemma 5.2","scope":"第 10 页式 (5.7)，第 11 页引理 5.2"}
+{"kind":"issues","id":"T7453","seq":1,"w":"W2963862882","ref":"T7453","label":"p21 L51 proposition 5.1","scope":"第 21 页命题 5.1，式 (31)；同页定理 5.2 与第 26 页定理 6.1"}
+{"kind":"issues","id":"T7022","seq":1,"w":"W2531491639","ref":"T7022","label":"p6 L89 lemma 1","scope":"第 6 页引理 1，第 34 页式 (100)–(101)，第 35 页式 (103)–(104)"}
+{"kind":"issues","id":"T1053","seq":1,"w":"W1985694088","ref":"T1053","label":"p12 L100 theorem 3.4","scope":"第 1–3 页定义 1.1、式 (1.5)、(1.7)，第 12 页定理 3.4 式 (3.7)–(3.8)"}
+{"kind":"issues","id":"T5238","seq":1,"w":"W2132702454","ref":"T5238","label":"p5 L83 theorem 2","scope":"第 3 页命题 1 与式 (5)，第 5 页定理 2，第 6 页第四节 A"}
+{"kind":"issues","id":"T5240","seq":1,"w":"W2132702454","ref":"T5240","label":"p6 L88 proposition 5","scope":"第 6 页第四节 A 的结构约束集与命题 5"}
+{"kind":"issues","id":"T1011","seq":1,"w":"W1984305442","ref":"T1011","label":"p8 L5 theorem 3.1","scope":"第 7 页式 (3.2) 及下方的例子，第 8 页定理 3.1 的假设"}
+{"kind":"issues","id":"T1709","seq":1,"w":"W2010669260","ref":"T1709","label":"p31 L55 lemma A.4","scope":"第 31 页引理 A.4 与第 34 页证明"}
+{"kind":"issues","id":"T6504","seq":1,"w":"W2164094257","ref":"T6504","label":"p10 L51 lemma 9","scope":"第 10 页引理 9，直接引用 [14]"}
+{"kind":"issues","id":"T1776","seq":1,"w":"W2011710850","ref":"T1776","label":"p3 L50 proposition 2.1","scope":"第 3 页命题 2.1 与算法 3，另看同页算法 2 和命题下方的用法"}
+{"kind":"issues","id":"T7515","seq":1,"w":"W4250955649","ref":"T7515","label":"p4 L13 theorem 4","scope":"第 3 页定义 1.2 和式 (I.6)，第 4 页定理 4，第 2 页定理 1 的维数条件"}
+{"kind":"issues","id":"T1999","seq":1,"w":"W2020503492","ref":"T1999","label":"p12 L8 theorem 3.1","scope":"第 11–12 页均匀随机子空间与定理 3.1，式 (3.2) 和 (3.3)"}
+{"kind":"issues","id":"T2001","seq":1,"w":"W2020503492","ref":"T2001","label":"p13 L17 theorem 3.2","scope":"第 11 页式 (3.1)，第 13 页定理 3.2 和式 (3.4)"}
+{"kind":"issues","id":"T1642","seq":1,"w":"W2009006054","ref":"T1642","label":"p17 L19 theorem 8","scope":"第 16 页第 2.4 节，第 17 页定理 8，另见同页定理 7"}
+{"kind":"issues","id":"T6655","seq":1,"w":"W2168458522","ref":"T6655","label":"p5 L17 theorem 3.3","scope":"第 5 页定理 3.3，比较同页定理 3.2"}
+{"kind":"issues","id":"T6656","seq":1,"w":"W2168458522","ref":"T6656","label":"p5 L59 theorem 3.4","scope":"第 5 页定理 3.4"}
+{"kind":"issues","id":"T5356","seq":1,"w":"W2135269774","ref":"T5356","label":"p3 L91 theorem 2.2","scope":"第 3 页式 (6)–(7)、定理 2.2(i)"}
+{"kind":"issues","id":"T6309","seq":1,"w":"W2160396672","ref":"T6309","label":"p13 L51 lemma 4.1","scope":"第 13 页引理 4.1 及第 14 页紧接的证明"}
+{"kind":"issues","id":"T4917","seq":1,"w":"W2123202508","ref":"T4917","label":"p20 L9 theorem F.2","scope":"第 20 页附录 F 定理 F.2 式 (F.1)"}
+{"kind":"issues","id":"T1927","seq":1,"w":"W2018784354","ref":"T1927","label":"p15 L5 lemma A.1","scope":"第 15 页附录引理 A.1，另查 T2300、T2929"}
+{"kind":"issues","id":"T6938","seq":1,"w":"W2315647581","ref":"T6938","label":"p3 L26 theorem 1","scope":"第 3 页定理 1 式 (4)，对照 T4782"}
+{"kind":"issues","id":"T4781","seq":1,"w":"W2120961178","ref":"T4781","label":"p10 L41 corollary 2","scope":"第 10 页推论 2，式 (32) 借用同页式 (31)"}
+{"kind":"issues","id":"T1710","seq":1,"w":"W2010669260","ref":"T1710","label":"p32 L39 lemma A.5","scope":"第 12 页 (4.1)、第 17 页 (5.3)、第 32 页引理 A.5 的 (A.17) 与 (A.18)，第 33 页证明，参照 T6506"}

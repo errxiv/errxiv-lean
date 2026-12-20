@@ -1,0 +1,2022 @@
+{"name":"Controls.basis_pursuit","path":"Controls.lean","line":9,"axioms":null}
+{"name":"Controls.pointwise","path":"Controls.lean","line":21,"axioms":null}
+{"name":"Controls.zero_fails","path":"Controls.lean","line":33,"axioms":null}
+{"name":"Orbit.halfEdge","path":"Orbit.lean","line":16,"axioms":null}
+{"name":"Orbit.weightedEdge","path":"Orbit.lean","line":20,"axioms":null}
+{"name":"Orbit.objectiveEdge","path":"Orbit.lean","line":22,"axioms":null}
+{"name":"Orbit.kernelEdge","path":"Orbit.lean","line":24,"axioms":null}
+{"name":"Recovery.split","path":"Recovery.lean","line":27,"axioms":null}
+{"name":"Recovery.nsp_iff_belowHalf","path":"Recovery.lean","line":31,"axioms":null}
+{"name":"Recovery.necessary","path":"Recovery.lean","line":39,"axioms":null}
+{"name":"Recovery.sufficient","path":"Recovery.lean","line":67,"axioms":null}
+{"name":"Recovery.recovery_iff","path":"Recovery.lean","line":88,"axioms":null}
+{"name":"Recovery.weighted","path":"Recovery.lean","line":94,"axioms":null}
+{"name":"Recovery.multiple","path":"Recovery.lean","line":108,"axioms":null}
+{"name":"ReverseTV.initial","path":"ReverseTV.lean","line":26,"axioms":null}
+{"name":"ReverseTV.gradient","path":"ReverseTV.lean","line":28,"axioms":null}
+{"name":"ReverseTV.unpack_pack","path":"ReverseTV.lean","line":35,"axioms":null}
+{"name":"ReverseTV.pack_unpack","path":"ReverseTV.lean","line":40,"axioms":null}
+{"name":"ReverseTV.same_initial","path":"ReverseTV.lean","line":49,"axioms":null}
+{"name":"ReverseTV.preserve","path":"ReverseTV.lean","line":61,"axioms":null}
+{"name":"ReverseTV.supports","path":"ReverseTV.lean","line":68,"axioms":null}
+{"name":"ReverseTV.objective","path":"ReverseTV.lean","line":72,"axioms":null}
+{"name":"ReverseTV.kernel","path":"ReverseTV.lean","line":90,"axioms":null}
+{"name":"ReverseTV.fromTV","path":"ReverseTV.lean","line":107,"axioms":null}
+{"name":"ReverseTV.matched","path":"ReverseTV.lean","line":113,"axioms":null}
+{"name":"Variation.decode_encode","path":"Variation.lean","line":19,"axioms":null}
+{"name":"Variation.encode_decode","path":"Variation.lean","line":28,"axioms":null}
+{"name":"Variation.lift_all","path":"Variation.lean","line":53,"axioms":null}
+{"name":"Variation.convert_support","path":"Variation.lean","line":59,"axioms":null}
+{"name":"Variation.convert_mass","path":"Variation.lean","line":69,"axioms":null}
+{"name":"Variation.convert_total","path":"Variation.lean","line":77,"axioms":null}
+{"name":"Variation.transformed_apply","path":"Variation.lean","line":84,"axioms":null}
+{"name":"Variation.exact_iff_gap","path":"Variation.lean","line":96,"axioms":null}
+{"name":"Variation.uniform","path":"Variation.lean","line":122,"axioms":null}
+{"name":"Variation.lemma_3_1","path":"Variation.lean","line":130,"axioms":null}
+{"name":"Variation.constants_matter","path":"Variation.lean","line":158,"axioms":null}
+{"name":"CalcProx.change","path":"atlas2/Calculus.lean","line":9,"axioms":null}
+{"name":"CalcProx.quadratic","path":"atlas2/Calculus.lean","line":38,"axioms":null}
+{"name":"CalcProx.shift","path":"atlas2/Calculus.lean","line":43,"axioms":null}
+{"name":"CalcProx.scale","path":"atlas2/Calculus.lean","line":47,"axioms":null}
+{"name":"CalcProx.reflect","path":"atlas2/Calculus.lean","line":52,"axioms":null}
+{"name":"ScalarExt.residual","path":"atlas2/Calculus.lean","line":67,"axioms":null}
+{"name":"ScalarExt.graph","path":"atlas2/Calculus.lean","line":71,"axioms":null}
+{"name":"ScalarExt.energy","path":"atlas2/Calculus.lean","line":73,"axioms":null}
+{"name":"ScalarExt.average","path":"atlas2/Calculus.lean","line":75,"axioms":null}
+{"name":"ScalarExt.inc","path":"atlas2/Calculus.lean","line":83,"axioms":null}
+{"name":"ScalarExt.lip","path":"atlas2/Calculus.lean","line":98,"axioms":null}
+{"name":"ScalarExt.step","path":"atlas2/Calculus.lean","line":99,"axioms":null}
+{"name":"ScalarExt.reflection_counter","path":"atlas2/Calculus.lean","line":102,"axioms":null}
+{"name":"Atlas.pair","path":"atlas2/Connect.lean","line":54,"axioms":null}
+{"name":"Atlas.pairSide","path":"atlas2/Connect.lean","line":55,"axioms":null}
+{"name":"Atlas.many","path":"atlas2/Connect.lean","line":56,"axioms":null}
+{"name":"Atlas.both","path":"atlas2/Connect.lean","line":57,"axioms":null}
+{"name":"Atlas.up","path":"atlas2/Connect.lean","line":58,"axioms":null}
+{"name":"Atlas.spec","path":"atlas2/Connect.lean","line":59,"axioms":null}
+{"name":"Atlas.orth","path":"atlas2/Connect.lean","line":60,"axioms":null}
+{"name":"Atlas.stability","path":"atlas2/Connect.lean","line":61,"axioms":null}
+{"name":"Atlas.weak","path":"atlas2/Connect.lean","line":63,"axioms":null}
+{"name":"Atlas.recovery","path":"atlas2/Connect.lean","line":64,"axioms":null}
+{"name":"Atlas.mass","path":"atlas2/Connect.lean","line":66,"axioms":null}
+{"name":"Atlas.tv","path":"atlas2/Connect.lean","line":68,"axioms":null}
+{"name":"Atlas.gap","path":"atlas2/Connect.lean","line":70,"axioms":null}
+{"name":"Atlas.trunc","path":"atlas2/Connect.lean","line":72,"axioms":null}
+{"name":"Atlas.restrict","path":"atlas2/Connect.lean","line":80,"axioms":null}
+{"name":"Atlas.posCost","path":"atlas2/Connect.lean","line":81,"axioms":null}
+{"name":"Atlas.posUnique","path":"atlas2/Connect.lean","line":83,"axioms":null}
+{"name":"Atlas.detFree","path":"atlas2/Connect.lean","line":85,"axioms":null}
+{"name":"Atlas.count","path":"atlas2/Connect.lean","line":88,"axioms":null}
+{"name":"Atlas.outside","path":"atlas2/Connect.lean","line":89,"axioms":null}
+{"name":"Atlas.signed","path":"atlas2/Connect.lean","line":91,"axioms":null}
+{"name":"Atlas.signInj","path":"atlas2/Connect.lean","line":93,"axioms":null}
+{"name":"Atlas.kernel","path":"atlas2/Connect.lean","line":94,"axioms":null}
+{"name":"Atlas.decode","path":"atlas2/Connect.lean","line":95,"axioms":null}
+{"name":"Atlas.scalarBlock","path":"atlas2/Connect.lean","line":96,"axioms":null}
+{"name":"Atlas.bKernel","path":"atlas2/Connect.lean","line":97,"axioms":null}
+{"name":"Atlas.bDecode","path":"atlas2/Connect.lean","line":98,"axioms":null}
+{"name":"Atlas.positiveTarget","path":"atlas2/Connect.lean","line":99,"axioms":null}
+{"name":"Atlas.exactInj","path":"atlas2/Connect.lean","line":102,"axioms":null}
+{"name":"Atlas.stableGap","path":"atlas2/Connect.lean","line":109,"axioms":null}
+{"name":"Atlas.coordinate","path":"atlas2/Connect.lean","line":126,"axioms":null}
+{"name":"Atlas.gramStable","path":"atlas2/Connect.lean","line":142,"axioms":null}
+{"name":"Atlas.sparseMin","path":"atlas2/Connect.lean","line":170,"axioms":null}
+{"name":"Atlas.fibre","path":"atlas2/Connect.lean","line":177,"axioms":null}
+{"name":"Atlas.diff","path":"atlas2/Connect.lean","line":180,"axioms":null}
+{"name":"Atlas.collide","path":"atlas2/Connect.lean","line":187,"axioms":null}
+{"name":"Atlas.lowerEquiv","path":"atlas2/Connect.lean","line":193,"axioms":null}
+{"name":"Atlas.gramLower","path":"atlas2/Connect.lean","line":201,"axioms":null}
+{"name":"Atlas.lowerSpark","path":"atlas2/Connect.lean","line":217,"axioms":null}
+{"name":"Atlas.gramHalf","path":"atlas2/Connect.lean","line":223,"axioms":null}
+{"name":"Atlas.thresholdForm","path":"atlas2/Connect.lean","line":239,"axioms":null}
+{"name":"Atlas.endpoint","path":"atlas2/Connect.lean","line":250,"axioms":null}
+{"name":"Atlas.ripSpark","path":"atlas2/Connect.lean","line":268,"axioms":null}
+{"name":"TwoAtoms.separation","path":"atlas2/Constants.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Atlas.perturb","path":"atlas2/Directions.lean","line":13,"axioms":null}
+{"name":"Atlas.descent","path":"atlas2/Directions.lean","line":24,"axioms":null}
+{"name":"Atlas.ray","path":"atlas2/Directions.lean","line":30,"axioms":null}
+{"name":"ScalarExt.stepOrbit","path":"atlas2/Extend.lean","line":10,"axioms":null}
+{"name":"ZeroExt.zeroSlope","path":"atlas2/Extend.lean","line":26,"axioms":null}
+{"name":"ZeroExt.vanishes","path":"atlas2/Extend.lean","line":27,"axioms":null}
+{"name":"Atlas.independent","path":"atlas2/Extend.lean","line":40,"axioms":null}
+{"name":"Atlas.restriction","path":"atlas2/Extend.lean","line":50,"axioms":null}
+{"name":"Atlas.fixedOptimal","path":"atlas2/Extend.lean","line":65,"axioms":null}
+{"name":"Atlas.fibres","path":"atlas2/Extend.lean","line":85,"axioms":null}
+{"name":"Atlas.uniquelyBest","path":"atlas2/Extend.lean","line":87,"axioms":null}
+{"name":"Atlas.ratio","path":"atlas2/Extend.lean","line":112,"axioms":null}
+{"name":"Atlas.robustMargin","path":"atlas2/Extend.lean","line":114,"axioms":null}
+{"name":"Atlas.escaping","path":"atlas2/Extend.lean","line":120,"axioms":null}
+{"name":"RealSpace.reflect","path":"atlas2/Hilbert.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RealSpace.energy","path":"atlas2/Hilbert.lean","line":32,"axioms":null}
+{"name":"RealSpace.mono","path":"atlas2/Hilbert.lean","line":40,"axioms":null}
+{"name":"RealSpace.complement","path":"atlas2/Hilbert.lean","line":47,"axioms":null}
+{"name":"RealSpace.half","path":"atlas2/Hilbert.lean","line":53,"axioms":null}
+{"name":"RealSpace.maximal","path":"atlas2/Hilbert.lean","line":61,"axioms":null}
+{"name":"RealSpace.lip","path":"atlas2/Hilbert.lean","line":71,"axioms":null}
+{"name":"RealSpace.cancel","path":"atlas2/Hilbert.lean","line":90,"axioms":null}
+{"name":"RealSpace.adjoint","path":"atlas2/Hilbert.lean","line":93,"axioms":null}
+{"name":"RealSpace.preserve","path":"atlas2/Hilbert.lean","line":103,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RealSpace.testIdentity","path":"atlas2/Hilbert.lean","line":108,"axioms":null}
+{"name":"RealSpace.gramBound","path":"atlas2/Hilbert.lean","line":111,"axioms":null}
+{"name":"RealSpace.recover","path":"atlas2/Hilbert.lean","line":112,"axioms":null}
+{"name":"RealSpace.keepLip","path":"atlas2/Hilbert.lean","line":119,"axioms":null}
+{"name":"RealSpace.testLip","path":"atlas2/Hilbert.lean","line":126,"axioms":null}
+{"name":"RealSpace.failure","path":"atlas2/Hilbert.lean","line":130,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RealSpace.resolvent","path":"atlas2/Hilbert.lean","line":145,"axioms":null}
+{"name":"RealSpace.compose","path":"atlas2/Hilbert.lean","line":165,"axioms":null}
+{"name":"Bridge.lower","path":"atlas2/Links.lean","line":11,"axioms":null}
+{"name":"Bridge.gradient","path":"atlas2/Links.lean","line":24,"axioms":null}
+{"name":"Bridge.scale","path":"atlas2/Links.lean","line":33,"axioms":null}
+{"name":"Bridge.prox","path":"atlas2/Links.lean","line":44,"axioms":null}
+{"name":"Bridge.fixed","path":"atlas2/Links.lean","line":54,"axioms":null}
+{"name":"Bridge.nesting","path":"atlas2/Links.lean","line":66,"axioms":null}
+{"name":"Bridge.forwardBackward","path":"atlas2/Links.lean","line":72,"axioms":null}
+{"name":"Allocation.total","path":"atlas2/Shared.lean","line":10,"axioms":null}
+{"name":"Allocation.division","path":"atlas2/Shared.lean","line":34,"axioms":null}
+{"name":"SparseQP.strict","path":"atlas2/Shared.lean","line":54,"axioms":null}
+{"name":"SparseQP.objective","path":"atlas2/Shared.lean","line":81,"axioms":null}
+{"name":"SparseQP.basisPursuit","path":"atlas2/Shared.lean","line":108,"axioms":null}
+{"name":"RestrictedGram.transport","path":"atlas2/Shared.lean","line":133,"axioms":null}
+{"name":"Sources.unevenKer","path":"atlas3/Alternative.lean","line":9,"axioms":null}
+{"name":"Sources.unevenNe","path":"atlas3/Alternative.lean","line":11,"axioms":null}
+{"name":"Sources.unevenNeg","path":"atlas3/Alternative.lean","line":15,"axioms":null}
+{"name":"Sources.alternativeStrong","path":"atlas3/Alternative.lean","line":45,"axioms":null}
+{"name":"Fibres.zeroLoss","path":"atlas3/Attain.lean","line":10,"axioms":null}
+{"name":"Fibres.minimizerRule","path":"atlas3/Attain.lean","line":19,"axioms":null}
+{"name":"Fibres.minimizerExact","path":"atlas3/Attain.lean","line":34,"axioms":null}
+{"name":"Fibres.existsOpt","path":"atlas3/Attain.lean","line":40,"axioms":null}
+{"name":"Fibres.continuousRule","path":"atlas3/Attain.lean","line":64,"axioms":null}
+{"name":"Averages.centerBound","path":"atlas3/Bounded.lean","line":10,"axioms":null}
+{"name":"Averages.defect","path":"atlas3/Bounded.lean","line":23,"axioms":null}
+{"name":"Averages.clusterFixed","path":"atlas3/Bounded.lean","line":45,"axioms":null}
+{"name":"Averages.fixed","path":"atlas3/Bounded.lean","line":55,"axioms":null}
+{"name":"Noisy.algebra","path":"atlas3/CRT.lean","line":10,"axioms":null}
+{"name":"Noisy.stability","path":"atlas3/CRT.lean","line":31,"axioms":null}
+{"name":"Noisy.threshold","path":"atlas3/CRT.lean","line":72,"axioms":null}
+{"name":"Noisy.theorem12","path":"atlas3/CRT.lean","line":78,"axioms":null}
+{"name":"Orders.centeredError","path":"atlas3/Compare.lean","line":11,"axioms":null}
+{"name":"Orders.centeredRule","path":"atlas3/Compare.lean","line":27,"axioms":null}
+{"name":"Orders.quadraticRule","path":"atlas3/Compare.lean","line":31,"axioms":null}
+{"name":"Orders.extend","path":"atlas3/Compare.lean","line":36,"axioms":null}
+{"name":"Orders.restrict","path":"atlas3/Compare.lean","line":41,"axioms":null}
+{"name":"Orders.doubled","path":"atlas3/Compare.lean","line":44,"axioms":null}
+{"name":"Orders.foucart","path":"atlas3/Compare.lean","line":51,"axioms":null}
+{"name":"Complete.reduceAtom","path":"atlas3/Complete.lean","line":66,"axioms":null}
+{"name":"Complete.decidePair","path":"atlas3/Complete.lean","line":262,"axioms":null}
+{"name":"Complete.sound","path":"atlas3/Complete.lean","line":1040,"axioms":null}
+{"name":"Complete.special","path":"atlas3/Complete.lean","line":1046,"axioms":null}
+{"name":"Complete.complete","path":"atlas3/Complete.lean","line":1049,"axioms":null}
+{"name":"Complete.classification","path":"atlas3/Complete.lean","line":1056,"axioms":null}
+{"name":"Complete.linearClassification","path":"atlas3/Complete.lean","line":1059,"axioms":null}
+{"name":"Orders.crossBlock","path":"atlas3/Compression.lean","line":15,"axioms":null}
+{"name":"Orders.mixedRule","path":"atlas3/Compression.lean","line":25,"axioms":null}
+{"name":"Orders.normRule","path":"atlas3/Compression.lean","line":52,"axioms":null}
+{"name":"Orders.fromNorm","path":"atlas3/Compression.lean","line":72,"axioms":null}
+{"name":"Orders.windowsRule","path":"atlas3/Compression.lean","line":84,"axioms":null}
+{"name":"Confirm.dr0","path":"atlas3/Confirm.lean","line":65,"axioms":null}
+{"name":"Confirm.dr1","path":"atlas3/Confirm.lean","line":66,"axioms":null}
+{"name":"Confirm.dr2","path":"atlas3/Confirm.lean","line":67,"axioms":null}
+{"name":"Confirm.dr3","path":"atlas3/Confirm.lean","line":68,"axioms":null}
+{"name":"Confirm.dr4","path":"atlas3/Confirm.lean","line":69,"axioms":null}
+{"name":"Confirm.dr5","path":"atlas3/Confirm.lean","line":70,"axioms":null}
+{"name":"Confirm.dr6","path":"atlas3/Confirm.lean","line":71,"axioms":null}
+{"name":"Confirm.dr7","path":"atlas3/Confirm.lean","line":72,"axioms":null}
+{"name":"Confirm.dr8","path":"atlas3/Confirm.lean","line":73,"axioms":null}
+{"name":"Confirm.dr9","path":"atlas3/Confirm.lean","line":74,"axioms":null}
+{"name":"Confirm.dr10","path":"atlas3/Confirm.lean","line":75,"axioms":null}
+{"name":"Confirm.dr11","path":"atlas3/Confirm.lean","line":76,"axioms":null}
+{"name":"Confirm.dr12","path":"atlas3/Confirm.lean","line":77,"axioms":null}
+{"name":"Confirm.dr13","path":"atlas3/Confirm.lean","line":78,"axioms":null}
+{"name":"Confirm.dr14","path":"atlas3/Confirm.lean","line":79,"axioms":null}
+{"name":"Confirm.dr15","path":"atlas3/Confirm.lean","line":80,"axioms":null}
+{"name":"Confirm.dr16","path":"atlas3/Confirm.lean","line":81,"axioms":null}
+{"name":"Confirm.dr17","path":"atlas3/Confirm.lean","line":82,"axioms":null}
+{"name":"Confirm.dr18","path":"atlas3/Confirm.lean","line":83,"axioms":null}
+{"name":"Confirm.dr19","path":"atlas3/Confirm.lean","line":84,"axioms":null}
+{"name":"Confirm.smooth0","path":"atlas3/Confirm.lean","line":85,"axioms":null}
+{"name":"Confirm.smooth1","path":"atlas3/Confirm.lean","line":86,"axioms":null}
+{"name":"Confirm.smooth2","path":"atlas3/Confirm.lean","line":87,"axioms":null}
+{"name":"Confirm.smooth3","path":"atlas3/Confirm.lean","line":88,"axioms":null}
+{"name":"Confirm.smooth4","path":"atlas3/Confirm.lean","line":89,"axioms":null}
+{"name":"Confirm.smooth5","path":"atlas3/Confirm.lean","line":90,"axioms":null}
+{"name":"Confirm.smooth6","path":"atlas3/Confirm.lean","line":91,"axioms":null}
+{"name":"Confirm.smooth7","path":"atlas3/Confirm.lean","line":92,"axioms":null}
+{"name":"Confirm.smooth8","path":"atlas3/Confirm.lean","line":93,"axioms":null}
+{"name":"Confirm.smooth9","path":"atlas3/Confirm.lean","line":94,"axioms":null}
+{"name":"Confirm.smooth10","path":"atlas3/Confirm.lean","line":95,"axioms":null}
+{"name":"Confirm.smooth11","path":"atlas3/Confirm.lean","line":96,"axioms":null}
+{"name":"Confirm.smooth12","path":"atlas3/Confirm.lean","line":97,"axioms":null}
+{"name":"Confirm.smooth13","path":"atlas3/Confirm.lean","line":98,"axioms":null}
+{"name":"Confirm.smooth14","path":"atlas3/Confirm.lean","line":99,"axioms":null}
+{"name":"Confirm.smooth15","path":"atlas3/Confirm.lean","line":100,"axioms":null}
+{"name":"Confirm.smooth16","path":"atlas3/Confirm.lean","line":101,"axioms":null}
+{"name":"Confirm.smooth17","path":"atlas3/Confirm.lean","line":102,"axioms":null}
+{"name":"Confirm.smooth18","path":"atlas3/Confirm.lean","line":103,"axioms":null}
+{"name":"Confirm.smooth19","path":"atlas3/Confirm.lean","line":104,"axioms":null}
+{"name":"Confirm.smooth20","path":"atlas3/Confirm.lean","line":105,"axioms":null}
+{"name":"Confirm.smooth21","path":"atlas3/Confirm.lean","line":106,"axioms":null}
+{"name":"Confirm.smooth22","path":"atlas3/Confirm.lean","line":107,"axioms":null}
+{"name":"Confirm.smooth23","path":"atlas3/Confirm.lean","line":108,"axioms":null}
+{"name":"Confirm.smooth24","path":"atlas3/Confirm.lean","line":109,"axioms":null}
+{"name":"Confirm.lift0","path":"atlas3/Confirm.lean","line":110,"axioms":null}
+{"name":"Confirm.lift1","path":"atlas3/Confirm.lean","line":111,"axioms":null}
+{"name":"Confirm.lift2","path":"atlas3/Confirm.lean","line":112,"axioms":null}
+{"name":"Confirm.lift3","path":"atlas3/Confirm.lean","line":113,"axioms":null}
+{"name":"Confirm.lift4","path":"atlas3/Confirm.lean","line":114,"axioms":null}
+{"name":"Confirm.lift5","path":"atlas3/Confirm.lean","line":115,"axioms":null}
+{"name":"Confirm.spectral0","path":"atlas3/Confirm.lean","line":116,"axioms":null}
+{"name":"Confirm.spectral1","path":"atlas3/Confirm.lean","line":117,"axioms":null}
+{"name":"Confirm.spectral2","path":"atlas3/Confirm.lean","line":118,"axioms":null}
+{"name":"Confirm.spectral3","path":"atlas3/Confirm.lean","line":119,"axioms":null}
+{"name":"Confirm.spectral4","path":"atlas3/Confirm.lean","line":120,"axioms":null}
+{"name":"Confirm.spectral5","path":"atlas3/Confirm.lean","line":121,"axioms":null}
+{"name":"Confirm.nets0","path":"atlas3/Confirm.lean","line":122,"axioms":null}
+{"name":"Confirm.nets1","path":"atlas3/Confirm.lean","line":123,"axioms":null}
+{"name":"Confirm.nets2","path":"atlas3/Confirm.lean","line":124,"axioms":null}
+{"name":"Confirm.nets3","path":"atlas3/Confirm.lean","line":125,"axioms":null}
+{"name":"Confirm.blocks0","path":"atlas3/Confirm.lean","line":126,"axioms":null}
+{"name":"Confirm.blocks1","path":"atlas3/Confirm.lean","line":127,"axioms":null}
+{"name":"Confirm.blocks2","path":"atlas3/Confirm.lean","line":128,"axioms":null}
+{"name":"Confirm.blocks3","path":"atlas3/Confirm.lean","line":129,"axioms":null}
+{"name":"Confirm.blocks4","path":"atlas3/Confirm.lean","line":130,"axioms":null}
+{"name":"Confirm.blocks5","path":"atlas3/Confirm.lean","line":131,"axioms":null}
+{"name":"Confirm.power0","path":"atlas3/Confirm.lean","line":132,"axioms":null}
+{"name":"Confirm.power1","path":"atlas3/Confirm.lean","line":133,"axioms":null}
+{"name":"Confirm.power2","path":"atlas3/Confirm.lean","line":134,"axioms":null}
+{"name":"Confirm.power3","path":"atlas3/Confirm.lean","line":135,"axioms":null}
+{"name":"Confirm.power4","path":"atlas3/Confirm.lean","line":136,"axioms":null}
+{"name":"Confirm.power5","path":"atlas3/Confirm.lean","line":137,"axioms":null}
+{"name":"Confirm.power6","path":"atlas3/Confirm.lean","line":138,"axioms":null}
+{"name":"Confirm.power7","path":"atlas3/Confirm.lean","line":139,"axioms":null}
+{"name":"Confirm.power8","path":"atlas3/Confirm.lean","line":140,"axioms":null}
+{"name":"Confirm.power9","path":"atlas3/Confirm.lean","line":141,"axioms":null}
+{"name":"Confirm.power10","path":"atlas3/Confirm.lean","line":142,"axioms":null}
+{"name":"Confirm.power11","path":"atlas3/Confirm.lean","line":143,"axioms":null}
+{"name":"Confirm.power12","path":"atlas3/Confirm.lean","line":144,"axioms":null}
+{"name":"Confirm.power13","path":"atlas3/Confirm.lean","line":145,"axioms":null}
+{"name":"Confirm.hard0","path":"atlas3/Confirm.lean","line":146,"axioms":null}
+{"name":"Confirm.hard1","path":"atlas3/Confirm.lean","line":147,"axioms":null}
+{"name":"Confirm.hard2","path":"atlas3/Confirm.lean","line":148,"axioms":null}
+{"name":"Confirm.hard3","path":"atlas3/Confirm.lean","line":149,"axioms":null}
+{"name":"Confirm.hard4","path":"atlas3/Confirm.lean","line":150,"axioms":null}
+{"name":"Confirm.hard5","path":"atlas3/Confirm.lean","line":151,"axioms":null}
+{"name":"Confirm.fused0","path":"atlas3/Confirm.lean","line":152,"axioms":null}
+{"name":"Confirm.fused1","path":"atlas3/Confirm.lean","line":153,"axioms":null}
+{"name":"Confirm.fused2","path":"atlas3/Confirm.lean","line":154,"axioms":null}
+{"name":"Confirm.fused3","path":"atlas3/Confirm.lean","line":155,"axioms":null}
+{"name":"Confirm.elastic0","path":"atlas3/Confirm.lean","line":156,"axioms":null}
+{"name":"Confirm.elastic1","path":"atlas3/Confirm.lean","line":157,"axioms":null}
+{"name":"Confirm.elastic2","path":"atlas3/Confirm.lean","line":158,"axioms":null}
+{"name":"Confirm.elastic3","path":"atlas3/Confirm.lean","line":159,"axioms":null}
+{"name":"Confirm.elastic4","path":"atlas3/Confirm.lean","line":160,"axioms":null}
+{"name":"Confirm.elastic5","path":"atlas3/Confirm.lean","line":161,"axioms":null}
+{"name":"Confirm.point0","path":"atlas3/Confirm.lean","line":162,"axioms":null}
+{"name":"Confirm.point1","path":"atlas3/Confirm.lean","line":163,"axioms":null}
+{"name":"Confirm.point2","path":"atlas3/Confirm.lean","line":164,"axioms":null}
+{"name":"Confirm.point3","path":"atlas3/Confirm.lean","line":165,"axioms":null}
+{"name":"Confirm.point4","path":"atlas3/Confirm.lean","line":166,"axioms":null}
+{"name":"Confirm.point5","path":"atlas3/Confirm.lean","line":167,"axioms":null}
+{"name":"Confirm.point6","path":"atlas3/Confirm.lean","line":168,"axioms":null}
+{"name":"Confirm.point7","path":"atlas3/Confirm.lean","line":169,"axioms":null}
+{"name":"Confirm.moments0","path":"atlas3/Confirm.lean","line":170,"axioms":null}
+{"name":"Confirm.moments1","path":"atlas3/Confirm.lean","line":171,"axioms":null}
+{"name":"Confirm.moments2","path":"atlas3/Confirm.lean","line":172,"axioms":null}
+{"name":"Confirm.moments3","path":"atlas3/Confirm.lean","line":173,"axioms":null}
+{"name":"Confirm.moments4","path":"atlas3/Confirm.lean","line":174,"axioms":null}
+{"name":"Confirm.faces0","path":"atlas3/Confirm.lean","line":175,"axioms":null}
+{"name":"Confirm.faces1","path":"atlas3/Confirm.lean","line":176,"axioms":null}
+{"name":"Confirm.faces2","path":"atlas3/Confirm.lean","line":177,"axioms":null}
+{"name":"Confirm.faces3","path":"atlas3/Confirm.lean","line":178,"axioms":null}
+{"name":"Confirm.demix0","path":"atlas3/Confirm.lean","line":179,"axioms":null}
+{"name":"Confirm.demix1","path":"atlas3/Confirm.lean","line":180,"axioms":null}
+{"name":"Confirm.demix2","path":"atlas3/Confirm.lean","line":181,"axioms":null}
+{"name":"Confirm.demix3","path":"atlas3/Confirm.lean","line":182,"axioms":null}
+{"name":"Noisy.estimate","path":"atlas3/ConstantsCRT.lean","line":5,"axioms":null}
+{"name":"Noisy.numeric","path":"atlas3/ConstantsCRT.lean","line":31,"axioms":null}
+{"name":"Noisy.theorem11","path":"atlas3/ConstantsCRT.lean","line":42,"axioms":null}
+{"name":"Cost.derive","path":"atlas3/Cost.lean","line":156,"axioms":null}
+{"name":"Cost.apart","path":"atlas3/Cost.lean","line":226,"axioms":null}
+{"name":"Cost.other","path":"atlas3/Cost.lean","line":233,"axioms":null}
+{"name":"Cost.passes","path":"atlas3/Cost.lean","line":240,"axioms":null}
+{"name":"Cost.hits","path":"atlas3/Cost.lean","line":259,"axioms":null}
+{"name":"Cost.lowerBound","path":"atlas3/Cost.lean","line":267,"axioms":null}
+{"name":"Cost.plainOK","path":"atlas3/Cost.lean","line":276,"axioms":null}
+{"name":"Cost.paidOK","path":"atlas3/Cost.lean","line":285,"axioms":null}
+{"name":"Cost.optimum","path":"atlas3/Cost.lean","line":299,"axioms":null}
+{"name":"Reading.packing","path":"atlas3/Cover.lean","line":10,"axioms":null}
+{"name":"SignedFace.unitMass","path":"atlas3/Crosswalk.lean","line":7,"axioms":null}
+{"name":"SignedFace.common","path":"atlas3/Crosswalk.lean","line":10,"axioms":null}
+{"name":"SignedFace.bridge","path":"atlas3/Crosswalk.lean","line":12,"axioms":null}
+{"name":"SignedFace.fixedTarget","path":"atlas3/Crosswalk.lean","line":15,"axioms":null}
+{"name":"Moments.oneRow","path":"atlas3/Crosswalk.lean","line":22,"axioms":null}
+{"name":"Demix.segment","path":"atlas3/Demix.lean","line":9,"axioms":null}
+{"name":"Demix.first","path":"atlas3/Demix.lean","line":45,"axioms":null}
+{"name":"Demix.second","path":"atlas3/Demix.lean","line":53,"axioms":null}
+{"name":"Demix.disjoint","path":"atlas3/Demix.lean","line":61,"axioms":null}
+{"name":"Demix.intersection","path":"atlas3/Demix.lean","line":79,"axioms":null}
+{"name":"Fused.strong","path":"atlas3/Diagonal.lean","line":7,"axioms":null}
+{"name":"Fused.unique","path":"atlas3/Diagonal.lean","line":18,"axioms":null}
+{"name":"Split.recurrence","path":"atlas3/Dynamics.lean","line":12,"axioms":null}
+{"name":"Split.allOrbits","path":"atlas3/Dynamics.lean","line":20,"axioms":null}
+{"name":"Split.oneOrbit","path":"atlas3/Dynamics.lean","line":28,"axioms":null}
+{"name":"Split.means","path":"atlas3/Dynamics.lean","line":29,"axioms":null}
+{"name":"Split.averagedConverse","path":"atlas3/Dynamics.lean","line":32,"axioms":null}
+{"name":"Split.allConverge","path":"atlas3/Dynamics.lean","line":36,"axioms":null}
+{"name":"Split.oneConverges","path":"atlas3/Dynamics.lean","line":40,"axioms":null}
+{"name":"Split.fromLimit","path":"atlas3/Dynamics.lean","line":41,"axioms":null}
+{"name":"Split.projected","path":"atlas3/Dynamics.lean","line":47,"axioms":null}
+{"name":"Split.fromProjected","path":"atlas3/Dynamics.lean","line":52,"axioms":null}
+{"name":"Split.atPoint","path":"atlas3/Dynamics.lean","line":56,"axioms":null}
+{"name":"Split.fromPoint","path":"atlas3/Dynamics.lean","line":58,"axioms":null}
+{"name":"Split.pointReverseFails","path":"atlas3/Dynamics.lean","line":70,"axioms":null}
+{"name":"Split.existenceReverseFails","path":"atlas3/Dynamics.lean","line":73,"axioms":null}
+{"name":"Split.projectedReverseFails","path":"atlas3/Dynamics.lean","line":88,"axioms":null}
+{"name":"Elastic.slopes","path":"atlas3/Elastic.lean","line":29,"axioms":null}
+{"name":"Elastic.boxRule","path":"atlas3/Elastic.lean","line":43,"axioms":null}
+{"name":"Elastic.fixedRule","path":"atlas3/Elastic.lean","line":51,"axioms":null}
+{"name":"Elastic.coord","path":"atlas3/Elastic.lean","line":66,"axioms":null}
+{"name":"Elastic.upper","path":"atlas3/Elastic.lean","line":83,"axioms":null}
+{"name":"Elastic.restrict","path":"atlas3/Elastic.lean","line":91,"axioms":null}
+{"name":"Elastic.lineRule","path":"atlas3/Elastic.lean","line":93,"axioms":null}
+{"name":"Separate.parts","path":"atlas3/Enumeration.lean","line":5,"axioms":null}
+{"name":"Separate.apart","path":"atlas3/Enumeration.lean","line":14,"axioms":null}
+{"name":"Separate.four","path":"atlas3/Enumeration.lean","line":24,"axioms":null}
+{"name":"Separate.unique","path":"atlas3/Enumeration.lean","line":29,"axioms":null}
+{"name":"Separate.count","path":"atlas3/Enumeration.lean","line":44,"axioms":null}
+{"name":"Separate.minimum","path":"atlas3/Enumeration.lean","line":50,"axioms":null}
+{"name":"Separate.allMinimal","path":"atlas3/Enumeration.lean","line":60,"axioms":null}
+{"name":"Orders.gram","path":"atlas3/Extremal.lean","line":11,"axioms":null}
+{"name":"Orders.quadratic","path":"atlas3/Extremal.lean","line":19,"axioms":null}
+{"name":"Orders.sumEstimate","path":"atlas3/Extremal.lean","line":35,"axioms":null}
+{"name":"Orders.template","path":"atlas3/Extremal.lean","line":39,"axioms":null}
+{"name":"Orders.necessaryUpper","path":"atlas3/Extremal.lean","line":50,"axioms":null}
+{"name":"Orders.necessaryLower","path":"atlas3/Extremal.lean","line":57,"axioms":null}
+{"name":"Orders.admissible","path":"atlas3/Extremal.lean","line":71,"axioms":null}
+{"name":"Orders.sharp","path":"atlas3/Extremal.lean","line":77,"axioms":null}
+{"name":"SignedFace.normalAt","path":"atlas3/Faces.lean","line":23,"axioms":null}
+{"name":"SignedFace.bounded","path":"atlas3/Faces.lean","line":38,"axioms":null}
+{"name":"SignedFace.faceFits","path":"atlas3/Faces.lean","line":43,"axioms":null}
+{"name":"SignedFace.scaled","path":"atlas3/Faces.lean","line":55,"axioms":null}
+{"name":"SignedFace.sphere","path":"atlas3/Faces.lean","line":58,"axioms":null}
+{"name":"SignedFace.faceRule","path":"atlas3/Faces.lean","line":81,"axioms":null}
+{"name":"SignedFace.pull","path":"atlas3/Faces.lean","line":107,"axioms":null}
+{"name":"SignedFace.back","path":"atlas3/Faces.lean","line":109,"axioms":null}
+{"name":"Descent3.continuous","path":"atlas3/Fejer.lean","line":9,"axioms":null}
+{"name":"Descent3.distances","path":"atlas3/Fejer.lean","line":16,"axioms":null}
+{"name":"Descent3.drop","path":"atlas3/Fejer.lean","line":22,"axioms":null}
+{"name":"Descent3.budget","path":"atlas3/Fejer.lean","line":27,"axioms":null}
+{"name":"Descent3.residual","path":"atlas3/Fejer.lean","line":35,"axioms":null}
+{"name":"Descent3.cluster","path":"atlas3/Fejer.lean","line":49,"axioms":null}
+{"name":"Descent3.convergence","path":"atlas3/Fejer.lean","line":72,"axioms":null}
+{"name":"Split.finite","path":"atlas3/Fejer.lean","line":85,"axioms":null}
+{"name":"Fused.point","path":"atlas3/FuseRule.lean","line":13,"axioms":null}
+{"name":"Fused.transfer","path":"atlas3/FuseRule.lean","line":17,"axioms":null}
+{"name":"Fused.compose","path":"atlas3/FuseRule.lean","line":30,"axioms":null}
+{"name":"Fused.lemmaA1","path":"atlas3/FuseRule.lean","line":35,"axioms":null}
+{"name":"Fused.translate","path":"atlas3/FuseRule.lean","line":42,"axioms":null}
+{"name":"Fused.shifted","path":"atlas3/FuseRule.lean","line":46,"axioms":null}
+{"name":"Fused.formula","path":"atlas3/Fused.lean","line":7,"axioms":null}
+{"name":"Fused.threshold","path":"atlas3/Fused.lean","line":21,"axioms":null}
+{"name":"Fused.scalar","path":"atlas3/Fused.lean","line":48,"axioms":null}
+{"name":"Fused.lift","path":"atlas3/Fused.lean","line":64,"axioms":null}
+{"name":"Fused.bridge","path":"atlas3/Fused.lean","line":78,"axioms":null}
+{"name":"Fused.subadd","path":"atlas3/Fused.lean","line":80,"axioms":null}
+{"name":"Separate.basis","path":"atlas3/Generator.lean","line":6,"axioms":null}
+{"name":"Separate.plainMem","path":"atlas3/Generator.lean","line":34,"axioms":null}
+{"name":"Separate.split","path":"atlas3/Generator.lean","line":42,"axioms":null}
+{"name":"Separate.memo","path":"atlas3/Generator.lean","line":64,"axioms":null}
+{"name":"Separate.mixed","path":"atlas3/Generator.lean","line":68,"axioms":null}
+{"name":"Tables.rank","path":"atlas3/GramCases.lean","line":19,"axioms":null}
+{"name":"Tables.pos","path":"atlas3/GramCases.lean","line":20,"axioms":null}
+{"name":"Tables.strong","path":"atlas3/GramCases.lean","line":21,"axioms":null}
+{"name":"Tables.product","path":"atlas3/GramCases.lean","line":26,"axioms":null}
+{"name":"Tables.quadratic","path":"atlas3/GramCases.lean","line":35,"axioms":null}
+{"name":"Tables.badCoherence","path":"atlas3/GramCases.lean","line":42,"axioms":null}
+{"name":"Tables.goodRip","path":"atlas3/GramCases.lean","line":47,"axioms":null}
+{"name":"Tables.upperGood","path":"atlas3/GramCases.lean","line":61,"axioms":null}
+{"name":"Tables.upperFails","path":"atlas3/GramCases.lean","line":69,"axioms":null}
+{"name":"Tables.orthGood","path":"atlas3/GramCases.lean","line":76,"axioms":null}
+{"name":"Tables.orthFails","path":"atlas3/GramCases.lean","line":96,"axioms":null}
+{"name":"Orders.inductionBound","path":"atlas3/Growth.lean","line":6,"axioms":null}
+{"name":"Orders.extrapolate","path":"atlas3/Growth.lean","line":40,"axioms":null}
+{"name":"Orders.global","path":"atlas3/Growth.lean","line":59,"axioms":null}
+{"name":"Separate.tinyFails","path":"atlas3/Isolate.lean","line":8,"axioms":null}
+{"name":"Separate.tinyRip","path":"atlas3/Isolate.lean","line":12,"axioms":null}
+{"name":"Separate.tinyGiven","path":"atlas3/Isolate.lean","line":22,"axioms":null}
+{"name":"Separate.fill","path":"atlas3/Isolate.lean","line":38,"axioms":null}
+{"name":"Separate.noTail","path":"atlas3/Isolate.lean","line":61,"axioms":null}
+{"name":"Separate.withTail","path":"atlas3/Isolate.lean","line":64,"axioms":null}
+{"name":"Separate.isolate","path":"atlas3/Isolate.lean","line":71,"axioms":null}
+{"name":"Lift.sectionRule","path":"atlas3/Lifting.lean","line":18,"axioms":null}
+{"name":"Lift.recoverRule","path":"atlas3/Lifting.lean","line":25,"axioms":null}
+{"name":"Lift.constRule","path":"atlas3/Lifting.lean","line":29,"axioms":null}
+{"name":"Lift.sectionBack","path":"atlas3/Lifting.lean","line":30,"axioms":null}
+{"name":"Lift.adjointRule","path":"atlas3/Lifting.lean","line":34,"axioms":null}
+{"name":"Lift.leastRule","path":"atlas3/Lifting.lean","line":49,"axioms":null}
+{"name":"Lift.formula","path":"atlas3/Lifting.lean","line":65,"axioms":null}
+{"name":"Lift.identity","path":"atlas3/Lifting.lean","line":81,"axioms":null}
+{"name":"Lines.continuousMap","path":"atlas3/Lines.lean","line":24,"axioms":null}
+{"name":"Lines.scale","path":"atlas3/Lines.lean","line":27,"axioms":null}
+{"name":"Lines.gramGood","path":"atlas3/Lines.lean","line":32,"axioms":null}
+{"name":"Lines.kernel","path":"atlas3/Lines.lean","line":34,"axioms":null}
+{"name":"Lines.inKer","path":"atlas3/Lines.lean","line":38,"axioms":null}
+{"name":"Lines.positive","path":"atlas3/Lines.lean","line":39,"axioms":null}
+{"name":"Lines.suppKer","path":"atlas3/Lines.lean","line":45,"axioms":null}
+{"name":"Lines.badRank","path":"atlas3/Lines.lean","line":50,"axioms":null}
+{"name":"Lines.smallSet","path":"atlas3/Lines.lean","line":56,"axioms":null}
+{"name":"Lines.full","path":"atlas3/Lines.lean","line":64,"axioms":null}
+{"name":"Lines.rankGood","path":"atlas3/Lines.lean","line":69,"axioms":null}
+{"name":"Lines.rankCollision","path":"atlas3/Lines.lean","line":74,"axioms":null}
+{"name":"Lines.rankFails","path":"atlas3/Lines.lean","line":79,"axioms":null}
+{"name":"Lines.uniqueGood","path":"atlas3/Lines.lean","line":88,"axioms":null}
+{"name":"Lines.uniqueFails","path":"atlas3/Lines.lean","line":93,"axioms":null}
+{"name":"SmallP.compactDirections","path":"atlas3/Margin.lean","line":18,"axioms":null}
+{"name":"SmallP.uniformMargin","path":"atlas3/Margin.lean","line":25,"axioms":null}
+{"name":"SmallP.marginBack","path":"atlas3/Margin.lean","line":56,"axioms":null}
+{"name":"SmallP.sparkRule","path":"atlas3/Margin.lean","line":72,"axioms":null}
+{"name":"Lines.strongGood","path":"atlas3/MedianCases.lean","line":10,"axioms":null}
+{"name":"Lines.noD","path":"atlas3/MedianCases.lean","line":27,"axioms":null}
+{"name":"Lines.moderateFails","path":"atlas3/MedianCases.lean","line":33,"axioms":null}
+{"name":"Lines.exactGood","path":"atlas3/MedianCases.lean","line":38,"axioms":null}
+{"name":"Lines.fibre3","path":"atlas3/MedianCases.lean","line":41,"axioms":null}
+{"name":"Lines.three","path":"atlas3/MedianCases.lean","line":56,"axioms":null}
+{"name":"Lines.moderateGood","path":"atlas3/MedianCases.lean","line":59,"axioms":null}
+{"name":"Lines.demandFails","path":"atlas3/MedianCases.lean","line":86,"axioms":null}
+{"name":"Moments.cancel","path":"atlas3/Moments.lean","line":7,"axioms":null}
+{"name":"Moments.rankRule","path":"atlas3/Moments.lean","line":50,"axioms":null}
+{"name":"Moments.recoverRule","path":"atlas3/Moments.lean","line":68,"axioms":null}
+{"name":"Moments.columnRule","path":"atlas3/Moments.lean","line":75,"axioms":null}
+{"name":"Moments.distinctRule","path":"atlas3/Moments.lean","line":95,"axioms":null}
+{"name":"Moments.decoderRule","path":"atlas3/Moments.lean","line":100,"axioms":null}
+{"name":"Nets.both","path":"atlas3/NetBoth.lean","line":10,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Nets.large","path":"atlas3/NetBoth.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Nets.noCoverConverse","path":"atlas3/NetBoth.lean","line":32,"axioms":null}
+{"name":"SmallP.partialPower","path":"atlas3/Nonconvex.lean","line":8,"axioms":null}
+{"name":"SmallP.subadd","path":"atlas3/Nonconvex.lean","line":16,"axioms":null}
+{"name":"SmallP.uniqueRule","path":"atlas3/Nonconvex.lean","line":26,"axioms":null}
+{"name":"SmallP.returnRule","path":"atlas3/Nonconvex.lean","line":52,"axioms":null}
+{"name":"SmallP.earlyRule","path":"atlas3/Nonconvex.lean","line":57,"axioms":null}
+{"name":"SmallP.pickNull","path":"atlas3/Nonconvex.lean","line":60,"axioms":null}
+{"name":"SmallP.pickExact","path":"atlas3/Nonconvex.lean","line":64,"axioms":null}
+{"name":"SmallP.chooseRule","path":"atlas3/Nonconvex.lean","line":67,"axioms":null}
+{"name":"SmallP.closeRule","path":"atlas3/Nonconvex.lean","line":71,"axioms":null}
+{"name":"SmallP.classification","path":"atlas3/Nonconvex.lean","line":75,"axioms":null}
+{"name":"Orders.unitGain","path":"atlas3/Normalized.lean","line":6,"axioms":null}
+{"name":"Orders.sharpUnit","path":"atlas3/Normalized.lean","line":31,"axioms":null}
+{"name":"OnePoint.kernel","path":"atlas3/OnePoint.lean","line":18,"axioms":null}
+{"name":"OnePoint.epiRule","path":"atlas3/OnePoint.lean","line":27,"axioms":null}
+{"name":"OnePoint.slackRule","path":"atlas3/OnePoint.lean","line":41,"axioms":null}
+{"name":"OnePoint.splitRule","path":"atlas3/OnePoint.lean","line":58,"axioms":null}
+{"name":"OnePoint.splitBack","path":"atlas3/OnePoint.lean","line":70,"axioms":null}
+{"name":"Orders.eraseSum","path":"atlas3/Orders.lean","line":13,"axioms":null}
+{"name":"Orders.eraseGap","path":"atlas3/Orders.lean","line":21,"axioms":null}
+{"name":"Orders.pairDiff","path":"atlas3/Orders.lean","line":37,"axioms":null}
+{"name":"Orders.pairBound","path":"atlas3/Orders.lean","line":45,"axioms":null}
+{"name":"SmallP.reverseRule","path":"atlas3/PLink.lean","line":8,"axioms":null}
+{"name":"SmallP.nullClassification","path":"atlas3/PLink.lean","line":31,"axioms":null}
+{"name":"SmallP.supportSum","path":"atlas3/PLink.lean","line":38,"axioms":null}
+{"name":"SmallP.fromRip","path":"atlas3/PLink.lean","line":49,"axioms":null}
+{"name":"SmallP.corollary","path":"atlas3/PLink.lean","line":62,"axioms":null}
+{"name":"SmallP.normRule","path":"atlas3/PNorm.lean","line":11,"axioms":null}
+{"name":"SmallP.normAll","path":"atlas3/PNorm.lean","line":21,"axioms":null}
+{"name":"Nets.volume","path":"atlas3/Packing.lean","line":9,"axioms":null}
+{"name":"Nets.enlarge","path":"atlas3/Packing.lean","line":39,"axioms":null}
+{"name":"Nets.net","path":"atlas3/Packing.lean","line":54,"axioms":null}
+{"name":"Reading.upper","path":"atlas3/PaperProof.lean","line":110,"axioms":null}
+{"name":"Reading.sums","path":"atlas3/PaperProof.lean","line":114,"axioms":null}
+{"name":"Reading.perPaper","path":"atlas3/PaperProof.lean","line":115,"axioms":null}
+{"name":"Reading.lower","path":"atlas3/PaperProof.lean","line":119,"axioms":null}
+{"name":"Reading.essential","path":"atlas3/PaperProof.lean","line":124,"axioms":null}
+{"name":"Nets.scale","path":"atlas3/Polytope.lean","line":16,"axioms":null}
+{"name":"Nets.halfspaces","path":"atlas3/Polytope.lean","line":31,"axioms":null}
+{"name":"Nets.dominates","path":"atlas3/Polytope.lean","line":42,"axioms":null}
+{"name":"Nets.sampleRule","path":"atlas3/Polytope.lean","line":45,"axioms":null}
+{"name":"Nets.polar","path":"atlas3/Polytope.lean","line":70,"axioms":null}
+{"name":"Nets.coverSample","path":"atlas3/Polytope.lean","line":95,"axioms":null}
+{"name":"SmallP.rangeP","path":"atlas3/Power.lean","line":18,"axioms":null}
+{"name":"SmallP.normalNull","path":"atlas3/Power.lean","line":30,"axioms":null}
+{"name":"SmallP.homogeneous","path":"atlas3/Power.lean","line":55,"axioms":null}
+{"name":"SmallP.powers","path":"atlas3/Power.lean","line":59,"axioms":null}
+{"name":"Cost.failure","path":"atlas3/Profiles.lean","line":24,"axioms":null}
+{"name":"Cost.passesAtom","path":"atlas3/Profiles.lean","line":32,"axioms":null}
+{"name":"Cost.admissible","path":"atlas3/Profiles.lean","line":44,"axioms":null}
+{"name":"Cost.minSize","path":"atlas3/Profiles.lean","line":78,"axioms":null}
+{"name":"Cost.achievesStarters","path":"atlas3/Profiles.lean","line":91,"axioms":null}
+{"name":"Cost.allProfiles","path":"atlas3/Profiles.lean","line":113,"axioms":null}
+{"name":"Noisy.dominate","path":"atlas3/Rearrange.lean","line":8,"axioms":null}
+{"name":"Noisy.sumMass","path":"atlas3/Rearrange.lean","line":29,"axioms":null}
+{"name":"Noisy.dualMass","path":"atlas3/Rearrange.lean","line":35,"axioms":null}
+{"name":"Noisy.transfer","path":"atlas3/Rearrange.lean","line":57,"axioms":null}
+{"name":"Separate.srcSpec","path":"atlas3/Recipes.lean","line":21,"axioms":null}
+{"name":"Separate.srcReverse","path":"atlas3/Recipes.lean","line":23,"axioms":null}
+{"name":"Separate.srcHit","path":"atlas3/Recipes.lean","line":28,"axioms":null}
+{"name":"Separate.formula","path":"atlas3/Recipes.lean","line":37,"axioms":null}
+{"name":"Elastic.identity","path":"atlas3/Regression.lean","line":39,"axioms":null}
+{"name":"Elastic.reduction","path":"atlas3/Regression.lean","line":71,"axioms":null}
+{"name":"Elastic.kkt","path":"atlas3/Regression.lean","line":82,"axioms":null}
+{"name":"Scaling.choose","path":"atlas3/ScaleLink.lean","line":8,"axioms":null}
+{"name":"Scaling.necessary","path":"atlas3/ScaleLink.lean","line":23,"axioms":null}
+{"name":"Scaling.criterion","path":"atlas3/ScaleLink.lean","line":31,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Scaling.sufficient","path":"atlas3/ScaleLink.lean","line":36,"axioms":null}
+{"name":"Scaling.exampleKernel","path":"atlas3/ScaleLink.lean","line":48,"axioms":null}
+{"name":"Scaling.unscaledFails","path":"atlas3/ScaleLink.lean","line":62,"axioms":null}
+{"name":"Scaling.lostScale","path":"atlas3/ScaleLink.lean","line":75,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Scaling.oneEntry","path":"atlas3/Scaling.lean","line":11,"axioms":null}
+{"name":"Scaling.scaling","path":"atlas3/Scaling.lean","line":17,"axioms":null}
+{"name":"Scaling.zero","path":"atlas3/Scaling.lean","line":23,"axioms":null}
+{"name":"Scaling.positive","path":"atlas3/Scaling.lean","line":25,"axioms":null}
+{"name":"Scaling.closed","path":"atlas3/Scaling.lean","line":29,"axioms":null}
+{"name":"Scaling.compact","path":"atlas3/Scaling.lean","line":51,"axioms":null}
+{"name":"Scaling.fromKernel","path":"atlas3/Scaling.lean","line":70,"axioms":null}
+{"name":"Noisy.cone","path":"atlas3/Shell.lean","line":6,"axioms":null}
+{"name":"Noisy.energy","path":"atlas3/Shell.lean","line":20,"axioms":null}
+{"name":"Noisy.square","path":"atlas3/Shell.lean","line":23,"axioms":null}
+{"name":"Noisy.nonneg","path":"atlas3/Shell.lean","line":25,"axioms":null}
+{"name":"Noisy.inside","path":"atlas3/Shell.lean","line":28,"axioms":null}
+{"name":"Noisy.select","path":"atlas3/Shell.lean","line":35,"axioms":null}
+{"name":"Noisy.residual","path":"atlas3/Shell.lean","line":65,"axioms":null}
+{"name":"Lines.four","path":"atlas3/SignCases.lean","line":5,"axioms":null}
+{"name":"Lines.goodC","path":"atlas3/SignCases.lean","line":8,"axioms":null}
+{"name":"Lines.badF","path":"atlas3/SignCases.lean","line":34,"axioms":null}
+{"name":"Lines.goodD","path":"atlas3/SignCases.lean","line":42,"axioms":null}
+{"name":"Lines.badDF","path":"atlas3/SignCases.lean","line":58,"axioms":null}
+{"name":"Lines.noID","path":"atlas3/SignCases.lean","line":69,"axioms":null}
+{"name":"Lines.goodF","path":"atlas3/SignCases.lean","line":75,"axioms":null}
+{"name":"FibreTest.sizePos","path":"atlas3/SignedTest.lean","line":15,"axioms":null}
+{"name":"FibreTest.exactStep","path":"atlas3/SignedTest.lean","line":17,"axioms":null}
+{"name":"FibreTest.special","path":"atlas3/SignedTest.lean","line":38,"axioms":null}
+{"name":"FibreTest.lower","path":"atlas3/SignedTest.lean","line":52,"axioms":null}
+{"name":"FibreTest.neg","path":"atlas3/SignedTest.lean","line":65,"axioms":null}
+{"name":"FibreTest.strict","path":"atlas3/SignedTest.lean","line":69,"axioms":null}
+{"name":"FibreTest.optimal","path":"atlas3/SignedTest.lean","line":89,"axioms":null}
+{"name":"FibreTest.forget","path":"atlas3/SignedTest.lean","line":113,"axioms":null}
+{"name":"FibreTest.tie","path":"atlas3/SignedTest.lean","line":124,"axioms":null}
+{"name":"Simplex.delta","path":"atlas3/Simplex.lean","line":12,"axioms":null}
+{"name":"Simplex.cross","path":"atlas3/Simplex.lean","line":16,"axioms":null}
+{"name":"Simplex.length","path":"atlas3/Simplex.lean","line":18,"axioms":null}
+{"name":"Simplex.gram","path":"atlas3/Simplex.lean","line":21,"axioms":null}
+{"name":"Simplex.normalized","path":"atlas3/Simplex.lean","line":27,"axioms":null}
+{"name":"Simplex.fourth","path":"atlas3/Simplex.lean","line":32,"axioms":null}
+{"name":"Simplex.vanishes","path":"atlas3/Simplex.lean","line":42,"axioms":null}
+{"name":"Simplex.zeroOptimal","path":"atlas3/Simplex.lean","line":53,"axioms":null}
+{"name":"Simplex.contradiction","path":"atlas3/Simplex.lean","line":65,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Six.ci","path":"atlas3/Six.lean","line":12,"axioms":null}
+{"name":"Six.raw","path":"atlas3/Six.lean","line":14,"axioms":null}
+{"name":"Six.kernel","path":"atlas3/Six.lean","line":18,"axioms":null}
+{"name":"Six.scale","path":"atlas3/Six.lean","line":23,"axioms":null}
+{"name":"Six.size","path":"atlas3/Six.lean","line":28,"axioms":null}
+{"name":"Six.six","path":"atlas3/Six.lean","line":30,"axioms":null}
+{"name":"Six.totals","path":"atlas3/Six.lean","line":32,"axioms":null}
+{"name":"Six.preserves","path":"atlas3/Six.lean","line":37,"axioms":null}
+{"name":"Six.mass","path":"atlas3/Six.lean","line":41,"axioms":null}
+{"name":"Six.gap","path":"atlas3/Six.lean","line":45,"axioms":null}
+{"name":"Six.enough","path":"atlas3/Six.lean","line":56,"axioms":null}
+{"name":"Six.notEnough","path":"atlas3/Six.lean","line":75,"axioms":null}
+{"name":"Smooth.monotone","path":"atlas3/Smooth.lean","line":7,"axioms":null}
+{"name":"Smooth.identifies","path":"atlas3/Smooth.lean","line":14,"axioms":null}
+{"name":"Smooth.slope","path":"atlas3/Smooth.lean","line":45,"axioms":null}
+{"name":"Smooth.stationarity","path":"atlas3/Smooth.lean","line":57,"axioms":null}
+{"name":"Smooth.fixed","path":"atlas3/Smooth.lean","line":73,"axioms":null}
+{"name":"Smooth.inequality","path":"atlas3/Smooth.lean","line":76,"axioms":null}
+{"name":"Smooth.common","path":"atlas3/Smooth.lean","line":103,"axioms":null}
+{"name":"Smooth.link","path":"atlas3/Smooth.lean","line":109,"axioms":null}
+{"name":"Sources.smallRoom","path":"atlas3/Sources.lean","line":7,"axioms":null}
+{"name":"Sources.consequence","path":"atlas3/Sources.lean","line":21,"axioms":null}
+{"name":"Sources.ker","path":"atlas3/Sources.lean","line":31,"axioms":null}
+{"name":"Sources.frameMu","path":"atlas3/Sources.lean","line":48,"axioms":null}
+{"name":"Sources.frameKer","path":"atlas3/Sources.lean","line":55,"axioms":null}
+{"name":"Sources.preservesMixed","path":"atlas3/Sources.lean","line":78,"axioms":null}
+{"name":"Sources.baseSmall","path":"atlas3/Sources.lean","line":85,"axioms":null}
+{"name":"Sources.baseStrong","path":"atlas3/Sources.lean","line":86,"axioms":null}
+{"name":"Sources.baseDet","path":"atlas3/Sources.lean","line":88,"axioms":null}
+{"name":"Sources.indispensableMu","path":"atlas3/Sources.lean","line":102,"axioms":null}
+{"name":"Sources.indispensableLower","path":"atlas3/Sources.lean","line":128,"axioms":null}
+{"name":"Sources.indispensableStrong","path":"atlas3/Sources.lean","line":139,"axioms":null}
+{"name":"Sources.indispensableDet","path":"atlas3/Sources.lean","line":151,"axioms":null}
+{"name":"Orders.repair","path":"atlas3/Spectral.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Orders.printed","path":"atlas3/Spectral.lean","line":33,"axioms":null}
+{"name":"Orders.halfFirst","path":"atlas3/Spectral.lean","line":43,"axioms":null}
+{"name":"Orders.halfSecond","path":"atlas3/Spectral.lean","line":47,"axioms":null}
+{"name":"Orders.spectralInterval","path":"atlas3/Spectral.lean","line":52,"axioms":null}
+{"name":"Orders.single","path":"atlas3/Spectral.lean","line":59,"axioms":null}
+{"name":"Orders.exactOne","path":"atlas3/Spectral.lean","line":66,"axioms":null}
+{"name":"Orders.exactFive","path":"atlas3/Spectral.lean","line":69,"axioms":null}
+{"name":"Orders.exactRestricted","path":"atlas3/Spectral.lean","line":90,"axioms":null}
+{"name":"Orders.failureOne","path":"atlas3/Spectral.lean","line":97,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Split.matchRule","path":"atlas3/Splitting.lean","line":34,"axioms":null}
+{"name":"Split.balance","path":"atlas3/Splitting.lean","line":42,"axioms":null}
+{"name":"Split.twice","path":"atlas3/Splitting.lean","line":45,"axioms":null}
+{"name":"Split.reflected","path":"atlas3/Splitting.lean","line":48,"axioms":null}
+{"name":"Split.pair","path":"atlas3/Splitting.lean","line":59,"axioms":null}
+{"name":"Split.inclusion","path":"atlas3/Splitting.lean","line":67,"axioms":null}
+{"name":"Split.recover","path":"atlas3/Splitting.lean","line":69,"axioms":null}
+{"name":"Split.existence","path":"atlas3/Splitting.lean","line":79,"axioms":null}
+{"name":"Split.existsReflection","path":"atlas3/Splitting.lean","line":86,"axioms":null}
+{"name":"Split.existsPair","path":"atlas3/Splitting.lean","line":87,"axioms":null}
+{"name":"Split.ofMonotone","path":"atlas3/Splitting.lean","line":88,"axioms":null}
+{"name":"Split.reflectLip","path":"atlas3/Splitting.lean","line":93,"axioms":null}
+{"name":"Split.firm","path":"atlas3/Splitting.lean","line":95,"axioms":null}
+{"name":"Split.energyStep","path":"atlas3/Splitting.lean","line":101,"axioms":null}
+{"name":"Split.shift","path":"atlas3/Splitting.lean","line":105,"axioms":null}
+{"name":"Shrink.coordinate","path":"atlas3/TailBound.lean","line":6,"axioms":null}
+{"name":"Shrink.descent","path":"atlas3/TailBound.lean","line":20,"axioms":null}
+{"name":"Shrink.tail","path":"atlas3/TailBound.lean","line":40,"axioms":null}
+{"name":"Six.symmetric","path":"atlas3/TailCases.lean","line":10,"axioms":null}
+{"name":"Six.maxG","path":"atlas3/TailCases.lean","line":14,"axioms":null}
+{"name":"Six.relation","path":"atlas3/TailCases.lean","line":18,"axioms":null}
+{"name":"Six.comp","path":"atlas3/TailCases.lean","line":42,"axioms":null}
+{"name":"Six.compMu","path":"atlas3/TailCases.lean","line":54,"axioms":null}
+{"name":"Six.sizeRoom","path":"atlas3/TailCases.lean","line":55,"axioms":null}
+{"name":"Six.sizeSmall","path":"atlas3/TailCases.lean","line":56,"axioms":null}
+{"name":"Six.smallMu","path":"atlas3/TailCases.lean","line":57,"axioms":null}
+{"name":"Six.smallLower","path":"atlas3/TailCases.lean","line":58,"axioms":null}
+{"name":"Six.exact","path":"atlas3/TailCases.lean","line":68,"axioms":null}
+{"name":"Six.det","path":"atlas3/TailCases.lean","line":70,"axioms":null}
+{"name":"Hard.triangle","path":"atlas3/Threshold.lean","line":18,"axioms":null}
+{"name":"Hard.sparseCut","path":"atlas3/Threshold.lean","line":26,"axioms":null}
+{"name":"Hard.error","path":"atlas3/Threshold.lean","line":29,"axioms":null}
+{"name":"Hard.slack","path":"atlas3/Threshold.lean","line":36,"axioms":null}
+{"name":"Hard.tailRule","path":"atlas3/Threshold.lean","line":43,"axioms":null}
+{"name":"Hard.cutRule","path":"atlas3/Threshold.lean","line":45,"axioms":null}
+{"name":"Hard.bestRule","path":"atlas3/Threshold.lean","line":46,"axioms":null}
+{"name":"Hard.restrictRule","path":"atlas3/Threshold.lean","line":50,"axioms":null}
+{"name":"Hard.exchange","path":"atlas3/Threshold.lean","line":54,"axioms":null}
+{"name":"Hard.select","path":"atlas3/Threshold.lean","line":64,"axioms":null}
+{"name":"Hard.recovery","path":"atlas3/Threshold.lean","line":92,"axioms":null}
+{"name":"Hard.existsLargest","path":"atlas3/Threshold.lean","line":99,"axioms":null}
+{"name":"Hard.optimalFactor","path":"atlas3/Threshold.lean","line":113,"axioms":null}
+{"name":"Fused.two","path":"atlas3/TwoNodes.lean","line":7,"axioms":null}
+{"name":"Fused.wrongOrder","path":"atlas3/TwoNodes.lean","line":14,"axioms":null}
+{"name":"Cost.splitCost","path":"atlas3/Weighted.lean","line":31,"axioms":null}
+{"name":"Cost.entryBound","path":"atlas3/Weighted.lean","line":40,"axioms":null}
+{"name":"Cost.bound","path":"atlas3/Weighted.lean","line":52,"axioms":null}
+{"name":"Cost.priceOpt","path":"atlas3/Weighted.lean","line":70,"axioms":null}
+{"name":"Cost.weightedMinimum","path":"atlas3/Weighted.lean","line":87,"axioms":null}
+{"name":"Orders.scalarRule","path":"atlas3/WorstCase.lean","line":29,"axioms":null}
+{"name":"Orders.intervalRule","path":"atlas3/WorstCase.lean","line":37,"axioms":null}
+{"name":"Orders.worstRule","path":"atlas3/WorstCase.lean","line":45,"axioms":null}
+{"name":"Orders.uniformRule","path":"atlas3/WorstCase.lean","line":58,"axioms":null}
+{"name":"Orders.specializeRule","path":"atlas3/WorstCase.lean","line":74,"axioms":null}
+{"name":"Orders.testRule","path":"atlas3/WorstCase.lean","line":78,"axioms":null}
+{"name":"Orders.iffUniform","path":"atlas3/WorstCase.lean","line":82,"axioms":null}
+{"name":"BlockLink.enough","path":"atlas4/BlockLink.lean","line":12,"axioms":null}
+{"name":"BlockLink.axis","path":"atlas4/BlockLink.lean","line":25,"axioms":null}
+{"name":"BlockLink.singleton","path":"atlas4/BlockLink.lean","line":36,"axioms":null}
+{"name":"BlockLink.restriction","path":"atlas4/BlockLink.lean","line":40,"axioms":null}
+{"name":"BlockLink.strictBridge","path":"atlas4/BlockLink.lean","line":44,"axioms":null}
+{"name":"BlockProof.pos","path":"atlas4/BlockProof.lean","line":11,"axioms":null}
+{"name":"BlockProof.scale","path":"atlas4/BlockProof.lean","line":16,"axioms":null}
+{"name":"BlockProof.sparkRule","path":"atlas4/BlockProof.lean","line":28,"axioms":null}
+{"name":"BlockProof.decRule","path":"atlas4/BlockProof.lean","line":30,"axioms":null}
+{"name":"BlockProof.lowerRule","path":"atlas4/BlockProof.lean","line":32,"axioms":null}
+{"name":"BlockProof.fromLower","path":"atlas4/BlockProof.lean","line":36,"axioms":null}
+{"name":"BlockProof.difference","path":"atlas4/BlockProof.lean","line":44,"axioms":null}
+{"name":"BlockProof.gapRule","path":"atlas4/BlockProof.lean","line":69,"axioms":null}
+{"name":"BlockProof.halfRule","path":"atlas4/BlockProof.lean","line":73,"axioms":null}
+{"name":"BlockProof.identify","path":"atlas4/BlockProof.lean","line":76,"axioms":null}
+{"name":"BlockProof.closed","path":"atlas4/BlockProof.lean","line":82,"axioms":null}
+{"name":"BlockProof.compactRule","path":"atlas4/BlockProof.lean","line":105,"axioms":null}
+{"name":"Capacity.nonnegative","path":"atlas4/Capacity.lean","line":19,"axioms":null}
+{"name":"Capacity.positive","path":"atlas4/Capacity.lean","line":22,"axioms":null}
+{"name":"Capacity.split","path":"atlas4/Capacity.lean","line":27,"axioms":null}
+{"name":"Capacity.halfRule","path":"atlas4/Capacity.lean","line":30,"axioms":null}
+{"name":"Capacity.unitRule","path":"atlas4/Capacity.lean","line":35,"axioms":null}
+{"name":"Capacity.cont","path":"atlas4/Capacity.lean","line":59,"axioms":null}
+{"name":"Capacity.oneSet","path":"atlas4/Capacity.lean","line":64,"axioms":null}
+{"name":"Capacity.uniform","path":"atlas4/Capacity.lean","line":93,"axioms":null}
+{"name":"Capacity.safeRule","path":"atlas4/Capacity.lean","line":113,"axioms":null}
+{"name":"Confirm4.powerFixed0","path":"atlas4/Confirm4.lean","line":23,"axioms":null}
+{"name":"Confirm4.powerFixed1","path":"atlas4/Confirm4.lean","line":24,"axioms":null}
+{"name":"Confirm4.powerFixed2","path":"atlas4/Confirm4.lean","line":25,"axioms":null}
+{"name":"Confirm4.powerFixed3","path":"atlas4/Confirm4.lean","line":26,"axioms":null}
+{"name":"Confirm4.powerFixed4","path":"atlas4/Confirm4.lean","line":27,"axioms":null}
+{"name":"Confirm4.powerFixed5","path":"atlas4/Confirm4.lean","line":28,"axioms":null}
+{"name":"Confirm4.powerFixed6","path":"atlas4/Confirm4.lean","line":29,"axioms":null}
+{"name":"Confirm4.powerFixed7","path":"atlas4/Confirm4.lean","line":30,"axioms":null}
+{"name":"Confirm4.powerFixed8","path":"atlas4/Confirm4.lean","line":31,"axioms":null}
+{"name":"Confirm4.powerFixed9","path":"atlas4/Confirm4.lean","line":32,"axioms":null}
+{"name":"Confirm4.powerFixed10","path":"atlas4/Confirm4.lean","line":33,"axioms":null}
+{"name":"Confirm4.gradient0","path":"atlas4/Confirm4.lean","line":34,"axioms":null}
+{"name":"Confirm4.gradient1","path":"atlas4/Confirm4.lean","line":35,"axioms":null}
+{"name":"Confirm4.gradient2","path":"atlas4/Confirm4.lean","line":36,"axioms":null}
+{"name":"Confirm4.gradient3","path":"atlas4/Confirm4.lean","line":37,"axioms":null}
+{"name":"Confirm4.gradient4","path":"atlas4/Confirm4.lean","line":38,"axioms":null}
+{"name":"Confirm4.gradient5","path":"atlas4/Confirm4.lean","line":39,"axioms":null}
+{"name":"Confirm4.gradient6","path":"atlas4/Confirm4.lean","line":40,"axioms":null}
+{"name":"Confirm4.gradient7","path":"atlas4/Confirm4.lean","line":41,"axioms":null}
+{"name":"Confirm4.gradient8","path":"atlas4/Confirm4.lean","line":42,"axioms":null}
+{"name":"Confirm4.gradient9","path":"atlas4/Confirm4.lean","line":43,"axioms":null}
+{"name":"Confirm4.gradient10","path":"atlas4/Confirm4.lean","line":44,"axioms":null}
+{"name":"Confirm4.gradient11","path":"atlas4/Confirm4.lean","line":45,"axioms":null}
+{"name":"Confirm4.gradient12","path":"atlas4/Confirm4.lean","line":46,"axioms":null}
+{"name":"Confirm4.gradient13","path":"atlas4/Confirm4.lean","line":47,"axioms":null}
+{"name":"Confirm4.gradient14","path":"atlas4/Confirm4.lean","line":48,"axioms":null}
+{"name":"Confirm4.blockModel0","path":"atlas4/Confirm4.lean","line":49,"axioms":null}
+{"name":"Confirm4.blockModel1","path":"atlas4/Confirm4.lean","line":50,"axioms":null}
+{"name":"Confirm4.blockModel2","path":"atlas4/Confirm4.lean","line":51,"axioms":null}
+{"name":"Confirm4.blockModel3","path":"atlas4/Confirm4.lean","line":52,"axioms":null}
+{"name":"Confirm4.blockModel4","path":"atlas4/Confirm4.lean","line":53,"axioms":null}
+{"name":"Confirm4.blockModel5","path":"atlas4/Confirm4.lean","line":54,"axioms":null}
+{"name":"Confirm4.blockModel6","path":"atlas4/Confirm4.lean","line":55,"axioms":null}
+{"name":"Confirm4.blockModel7","path":"atlas4/Confirm4.lean","line":56,"axioms":null}
+{"name":"Confirm4.blockModel8","path":"atlas4/Confirm4.lean","line":57,"axioms":null}
+{"name":"Confirm4.trace0","path":"atlas4/Confirm4.lean","line":58,"axioms":null}
+{"name":"Confirm4.trace1","path":"atlas4/Confirm4.lean","line":59,"axioms":null}
+{"name":"Confirm4.trace2","path":"atlas4/Confirm4.lean","line":60,"axioms":null}
+{"name":"Confirm4.trace3","path":"atlas4/Confirm4.lean","line":61,"axioms":null}
+{"name":"Confirm4.trace4","path":"atlas4/Confirm4.lean","line":62,"axioms":null}
+{"name":"Confirm4.trace5","path":"atlas4/Confirm4.lean","line":63,"axioms":null}
+{"name":"Confirm4.trace6","path":"atlas4/Confirm4.lean","line":64,"axioms":null}
+{"name":"Confirm4.trace7","path":"atlas4/Confirm4.lean","line":65,"axioms":null}
+{"name":"Confirm4.trace8","path":"atlas4/Confirm4.lean","line":66,"axioms":null}
+{"name":"Confirm4.trace9","path":"atlas4/Confirm4.lean","line":67,"axioms":null}
+{"name":"Confirm4.svd0","path":"atlas4/Confirm4.lean","line":68,"axioms":null}
+{"name":"Confirm4.svd1","path":"atlas4/Confirm4.lean","line":69,"axioms":null}
+{"name":"Confirm4.svd2","path":"atlas4/Confirm4.lean","line":70,"axioms":null}
+{"name":"Confirm4.svd3","path":"atlas4/Confirm4.lean","line":71,"axioms":null}
+{"name":"SlopeBound.tangents","path":"atlas4/ConvexLink.lean","line":12,"axioms":null}
+{"name":"SlopeBound.increasingRule","path":"atlas4/ConvexLink.lean","line":27,"axioms":null}
+{"name":"SlopeBound.lowerRule","path":"atlas4/ConvexLink.lean","line":34,"axioms":null}
+{"name":"SlopeBound.gradientRule","path":"atlas4/ConvexLink.lean","line":44,"axioms":null}
+{"name":"SlopeBound.dualConvex","path":"atlas4/ConvexLink.lean","line":47,"axioms":null}
+{"name":"SlopeBound.exactCost","path":"atlas4/ConvexLink.lean","line":54,"axioms":null}
+{"name":"SlopeBound.fullRule","path":"atlas4/ConvexLink.lean","line":63,"axioms":null}
+{"name":"SlopeBound.dualBound","path":"atlas4/ConvexLink.lean","line":68,"axioms":null}
+{"name":"Capacity.vanishes","path":"atlas4/Exponent.lean","line":13,"axioms":null}
+{"name":"Capacity.form","path":"atlas4/Exponent.lean","line":16,"axioms":null}
+{"name":"Capacity.powerCut","path":"atlas4/Exponent.lean","line":22,"axioms":null}
+{"name":"Capacity.exponent","path":"atlas4/Exponent.lean","line":46,"axioms":null}
+{"name":"Capacity.separation","path":"atlas4/Exponent.lean","line":53,"axioms":null}
+{"name":"GradCases.deriv","path":"atlas4/GradCases.lean","line":8,"axioms":null}
+{"name":"GradCases.cn","path":"atlas4/GradCases.lean","line":15,"axioms":null}
+{"name":"GradCases.up","path":"atlas4/GradCases.lean","line":24,"axioms":null}
+{"name":"GradCases.bd","path":"atlas4/GradCases.lean","line":34,"axioms":null}
+{"name":"GradCases.cubic","path":"atlas4/GradCases.lean","line":45,"axioms":null}
+{"name":"GradCases.profile","path":"atlas4/GradCases.lean","line":63,"axioms":null}
+{"name":"GradCases.exactly","path":"atlas4/GradCases.lean","line":69,"axioms":null}
+{"name":"TraceValue.trapping","path":"atlas4/Isolated.lean","line":12,"axioms":null}
+{"name":"TraceValue.singleRule","path":"atlas4/Isolated.lean","line":22,"axioms":null}
+{"name":"TraceValue.finiteRule","path":"atlas4/Isolated.lean","line":32,"axioms":null}
+{"name":"TraceValue.pointRule","path":"atlas4/Isolated.lean","line":36,"axioms":null}
+{"name":"TraceValue.smallStep","path":"atlas4/Isolated.lean","line":46,"axioms":null}
+{"name":"TraceValue.stay","path":"atlas4/Isolated.lean","line":52,"axioms":null}
+{"name":"SpectralFit.sameData","path":"atlas4/MatrixTie.lean","line":17,"axioms":null}
+{"name":"SpectralFit.tieExample","path":"atlas4/MatrixTie.lean","line":20,"axioms":null}
+{"name":"Paper4.upper","path":"atlas4/Paper4.lean","line":82,"axioms":null}
+{"name":"Paper4.total0","path":"atlas4/Paper4.lean","line":110,"axioms":null}
+{"name":"Paper4.perPaper0","path":"atlas4/Paper4.lean","line":111,"axioms":null}
+{"name":"Paper4.lower0","path":"atlas4/Paper4.lean","line":112,"axioms":null}
+{"name":"Paper4.total1","path":"atlas4/Paper4.lean","line":144,"axioms":null}
+{"name":"Paper4.perPaper1","path":"atlas4/Paper4.lean","line":145,"axioms":null}
+{"name":"Paper4.lower1","path":"atlas4/Paper4.lean","line":146,"axioms":null}
+{"name":"Paper4.total2","path":"atlas4/Paper4.lean","line":178,"axioms":null}
+{"name":"Paper4.perPaper2","path":"atlas4/Paper4.lean","line":179,"axioms":null}
+{"name":"Paper4.lower2","path":"atlas4/Paper4.lean","line":180,"axioms":null}
+{"name":"Paper4.total3","path":"atlas4/Paper4.lean","line":212,"axioms":null}
+{"name":"Paper4.perPaper3","path":"atlas4/Paper4.lean","line":213,"axioms":null}
+{"name":"Paper4.lower3","path":"atlas4/Paper4.lean","line":214,"axioms":null}
+{"name":"Paper4.essential","path":"atlas4/Paper4.lean","line":218,"axioms":null}
+{"name":"SpectralFit.product","path":"atlas4/RankOne.lean","line":10,"axioms":null}
+{"name":"SpectralFit.ortho","path":"atlas4/RankOne.lean","line":32,"axioms":null}
+{"name":"SpectralFit.norm","path":"atlas4/RankOne.lean","line":39,"axioms":null}
+{"name":"SpectralFit.col","path":"atlas4/RankOne.lean","line":47,"axioms":null}
+{"name":"SpectralFit.row","path":"atlas4/RankOne.lean","line":55,"axioms":null}
+{"name":"SpectralFit.traceBound","path":"atlas4/RankOne.lean","line":59,"axioms":null}
+{"name":"Rearrange.weighted","path":"atlas4/Rearrange.lean","line":9,"axioms":null}
+{"name":"Rearrange.mass","path":"atlas4/Rearrange.lean","line":36,"axioms":null}
+{"name":"Rearrange.rearrange","path":"atlas4/Rearrange.lean","line":73,"axioms":null}
+{"name":"SpectralFit.expand","path":"atlas4/ShrinkMatrix.lean","line":14,"axioms":null}
+{"name":"SpectralFit.aligned","path":"atlas4/ShrinkMatrix.lean","line":19,"axioms":null}
+{"name":"SpectralFit.ordered","path":"atlas4/ShrinkMatrix.lean","line":25,"axioms":null}
+{"name":"SpectralFit.scalar","path":"atlas4/ShrinkMatrix.lean","line":28,"axioms":null}
+{"name":"SpectralFit.distance","path":"atlas4/ShrinkMatrix.lean","line":37,"axioms":null}
+{"name":"SpectralFit.sharp","path":"atlas4/ShrinkMatrix.lean","line":43,"axioms":null}
+{"name":"SpectralFit.optimum","path":"atlas4/ShrinkMatrix.lean","line":55,"axioms":null}
+{"name":"SpectralFit.compare","path":"atlas4/ShrinkMatrix.lean","line":60,"axioms":null}
+{"name":"SpectralFit.necessary","path":"atlas4/ShrinkMatrix.lean","line":62,"axioms":null}
+{"name":"SpectralFit.sufficient","path":"atlas4/ShrinkMatrix.lean","line":73,"axioms":null}
+{"name":"SpectralFit.recover","path":"atlas4/ShrinkMatrix.lean","line":77,"axioms":null}
+{"name":"SlopeBound.restrict","path":"atlas4/SlopeBound.lean","line":18,"axioms":null}
+{"name":"SlopeBound.weak","path":"atlas4/SlopeBound.lean","line":24,"axioms":null}
+{"name":"SlopeBound.descent","path":"atlas4/SlopeBound.lean","line":30,"axioms":null}
+{"name":"SlopeBound.supports","path":"atlas4/SlopeBound.lean","line":61,"axioms":null}
+{"name":"SlopeBound.upperAlong","path":"atlas4/SmoothLink.lean","line":15,"axioms":null}
+{"name":"SlopeBound.strengthened","path":"atlas4/SmoothLink.lean","line":24,"axioms":null}
+{"name":"SlopeBound.addIneq","path":"atlas4/SmoothLink.lean","line":52,"axioms":null}
+{"name":"SlopeBound.dualFirm","path":"atlas4/SmoothLink.lean","line":60,"axioms":null}
+{"name":"SlopeBound.lipScale","path":"atlas4/SmoothLink.lean","line":65,"axioms":null}
+{"name":"SlopeBound.coco","path":"atlas4/SmoothLink.lean","line":73,"axioms":null}
+{"name":"SlopeBound.negative","path":"atlas4/SmoothLink.lean","line":79,"axioms":null}
+{"name":"SlopeBound.bothRule","path":"atlas4/SmoothLink.lean","line":83,"axioms":null}
+{"name":"SlopeBound.twoAlongRule","path":"atlas4/SmoothLink.lean","line":90,"axioms":null}
+{"name":"TailEvents.normalized","path":"atlas4/TailEvents.lean","line":4,"axioms":null}
+{"name":"TailEvents.squareRule","path":"atlas4/TailEvents.lean","line":11,"axioms":null}
+{"name":"TailEvents.bound","path":"atlas4/TailEvents.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TailEvents.exactPrice","path":"atlas4/TailEvents.lean","line":24,"axioms":null}
+{"name":"TailEvents.disjoint","path":"atlas4/TailEvents.lean","line":27,"axioms":null}
+{"name":"Capacity.triangle","path":"atlas4/TailP.lean","line":9,"axioms":null}
+{"name":"Capacity.robust","path":"atlas4/TailP.lean","line":19,"axioms":null}
+{"name":"Capacity.tailExact","path":"atlas4/TailP.lean","line":34,"axioms":null}
+{"name":"Capacity.equivalent","path":"atlas4/TailP.lean","line":47,"axioms":null}
+{"name":"Capacity.denominatorTest","path":"atlas4/TailP.lean","line":57,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SlopeBound.normId","path":"atlas4/Tilted.lean","line":13,"axioms":null}
+{"name":"SlopeBound.capRule","path":"atlas4/Tilted.lean","line":17,"axioms":null}
+{"name":"SlopeBound.tiltRule","path":"atlas4/Tilted.lean","line":26,"axioms":null}
+{"name":"SlopeBound.tiltLip","path":"atlas4/Tilted.lean","line":38,"axioms":null}
+{"name":"SlopeBound.bothLip","path":"atlas4/Tilted.lean","line":49,"axioms":null}
+{"name":"SlopeBound.signedExample","path":"atlas4/Tilted.lean","line":60,"axioms":null}
+{"name":"Capacity.selection","path":"atlas4/TopP.lean","line":11,"axioms":null}
+{"name":"Capacity.topRule","path":"atlas4/TopP.lean","line":21,"axioms":null}
+{"name":"Capacity.upPower","path":"atlas4/TopP.lean","line":31,"axioms":null}
+{"name":"Capacity.monotone","path":"atlas4/TopP.lean","line":40,"axioms":null}
+{"name":"Capacity.allRule","path":"atlas4/TopP.lean","line":75,"axioms":null}
+{"name":"TraceValue.agree","path":"atlas4/TraceValue.lean","line":15,"axioms":null}
+{"name":"TraceValue.pick","path":"atlas4/TraceValue.lean","line":17,"axioms":null}
+{"name":"TraceValue.common","path":"atlas4/TraceValue.lean","line":22,"axioms":null}
+{"name":"TraceValue.forward","path":"atlas4/TraceValue.lean","line":30,"axioms":null}
+{"name":"TraceValue.backward","path":"atlas4/TraceValue.lean","line":35,"axioms":null}
+{"name":"TraceValue.main","path":"atlas4/TraceValue.lean","line":52,"axioms":null}
+{"name":"TraceValue.criterion","path":"atlas4/TraceValue.lean","line":55,"axioms":null}
+{"name":"TraceValue.composeRule","path":"atlas4/TraceValue.lean","line":63,"axioms":null}
+{"name":"TraceValue.separating","path":"atlas4/TraceValue.lean","line":66,"axioms":null}
+{"name":"Wander.span","path":"atlas4/Wander.lean","line":9,"axioms":null}
+{"name":"Wander.small","path":"atlas4/Wander.lean","line":19,"axioms":null}
+{"name":"Wander.zeros","path":"atlas4/Wander.lean","line":39,"axioms":null}
+{"name":"Wander.ones","path":"atlas4/Wander.lean","line":45,"axioms":null}
+{"name":"Wander.unstable","path":"atlas4/Wander.lean","line":62,"axioms":null}
+{"name":"Wander.counter","path":"atlas4/Wander.lean","line":75,"axioms":null}
+{"name":"ExactAtom.force","path":"atlas5/AtomTail.lean","line":13,"axioms":null}
+{"name":"ExactAtom.zero","path":"atlas5/AtomTail.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExactAtom.need","path":"atlas5/AtomTail.lean","line":21,"axioms":null}
+{"name":"ExactAtom.uniform","path":"atlas5/AtomTail.lean","line":37,"axioms":null}
+{"name":"ExactAtom.iff_common","path":"atlas5/AtomTail.lean","line":52,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExactAtom.impossible","path":"atlas5/AtomTail.lean","line":54,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExactAtom.signPair","path":"atlas5/AtomTail.lean","line":57,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExactAtom.repair","path":"atlas5/AtomTail.lean","line":70,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DualRepair.energySum","path":"atlas5/AugCert.lean","line":8,"axioms":null}
+{"name":"DualRepair.energyPositive","path":"atlas5/AugCert.lean","line":15,"axioms":null}
+{"name":"DualRepair.signed","path":"atlas5/AugCert.lean","line":20,"axioms":null}
+{"name":"DualRepair.augmented","path":"atlas5/AugCert.lean","line":41,"axioms":null}
+{"name":"DualRepair.paperAug","path":"atlas5/AugCert.lean","line":60,"axioms":null}
+{"name":"BellMass.quotient","path":"atlas5/BellDeriv.lean","line":10,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.firstD","path":"atlas5/BellDeriv.lean","line":17,"axioms":null}
+{"name":"BellMass.secondD","path":"atlas5/BellDeriv.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.thirdD","path":"atlas5/BellDeriv.lean","line":34,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.mismatch","path":"atlas5/BellDeriv.lean","line":49,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.corrected","path":"atlas5/BellDeriv.lean","line":69,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.continuous_g","path":"atlas5/BellMass.lean","line":18,"axioms":null}
+{"name":"BellMass.integ","path":"atlas5/BellMass.lean","line":19,"axioms":null}
+{"name":"BellMass.dg","path":"atlas5/BellMass.lean","line":21,"axioms":null}
+{"name":"BellMass.dG","path":"atlas5/BellMass.lean","line":25,"axioms":null}
+{"name":"BellMass.pos","path":"atlas5/BellMass.lean","line":28,"axioms":null}
+{"name":"BellMass.decreasing","path":"atlas5/BellMass.lean","line":33,"axioms":null}
+{"name":"BellMass.tangent","path":"atlas5/BellMass.lean","line":36,"axioms":null}
+{"name":"BellMass.root","path":"atlas5/BellMass.lean","line":49,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BellMass.minimum","path":"atlas5/BellMass.lean","line":62,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CircleGrid.derivative","path":"atlas5/BernsteinDisk.lean","line":10,"axioms":null}
+{"name":"CircleGrid.analytic","path":"atlas5/BernsteinDisk.lean","line":13,"axioms":null}
+{"name":"CircleGrid.sample","path":"atlas5/BernsteinDisk.lean","line":18,"axioms":null}
+{"name":"CircleGrid.boundary","path":"atlas5/BernsteinDisk.lean","line":42,"axioms":null}
+{"name":"CircleGrid.disk","path":"atlas5/BernsteinDisk.lean","line":63,"axioms":null}
+{"name":"Biregular.regular","path":"atlas5/Biregular.lean","line":7,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Biregular.collision","path":"atlas5/Biregular.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Biregular.expansion","path":"atlas5/Biregular.lean","line":29,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Biregular.edges","path":"atlas5/Biregular.lean","line":48,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Biregular.impossible","path":"atlas5/Biregular.lean","line":72,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.column","path":"atlas5/BitBalance.lean","line":12,"axioms":null}
+{"name":"BitSystem.exactRule","path":"atlas5/BitBalance.lean","line":24,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.correlation","path":"atlas5/BitBalance.lean","line":32,"axioms":null}
+{"name":"BitSystem.dual","path":"atlas5/BitBalance.lean","line":42,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.defeat","path":"atlas5/BitBalance.lean","line":47,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.visible","path":"atlas5/BitCode.lean","line":11,"axioms":null}
+{"name":"BitSystem.capacity","path":"atlas5/BitCode.lean","line":31,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.ripTest","path":"atlas5/BitCode.lean","line":44,"axioms":null}
+{"name":"BitSystem.blind","path":"atlas5/BitCode.lean","line":59,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.frame","path":"atlas5/BitFrame.lean","line":7,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.impossible","path":"atlas5/BitFrame.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.shared","path":"atlas5/BitFrame.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Sampling.series","path":"atlas5/BitRepair.lean","line":8,"axioms":null}
+{"name":"Sampling.mgf","path":"atlas5/BitRepair.lean","line":16,"axioms":null}
+{"name":"Sampling.joint","path":"atlas5/BitRepair.lean","line":34,"axioms":null}
+{"name":"Sampling.mass","path":"atlas5/BitRepair.lean","line":46,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Sampling.length","path":"atlas5/BitSuccess.lean","line":15,"axioms":null}
+{"name":"Sampling.missed","path":"atlas5/BitSuccess.lean","line":26,"axioms":null}
+{"name":"Sampling.bound","path":"atlas5/BitSuccess.lean","line":38,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Sampling.repair","path":"atlas5/BitSuccess.lean","line":63,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.twice","path":"atlas5/BitSystem.lean","line":13,"axioms":null}
+{"name":"BitSystem.bounded","path":"atlas5/BitSystem.lean","line":35,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"BitSystem.power","path":"atlas5/BitSystem.lean","line":41,"axioms":null}
+{"name":"BitSystem.diagonal","path":"atlas5/BitSystem.lean","line":48,"axioms":null}
+{"name":"BitSystem.orth","path":"atlas5/BitSystem.lean","line":60,"axioms":null}
+{"name":"BitSystem.system","path":"atlas5/BitSystem.lean","line":74,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Sampling.pay","path":"atlas5/BitTail.lean","line":12,"axioms":null}
+{"name":"Sampling.rate","path":"atlas5/BitTail.lean","line":26,"axioms":null}
+{"name":"Sampling.price","path":"atlas5/BitTail.lean","line":52,"axioms":null}
+{"name":"CheckProfiles.check0_0000","path":"atlas5/CheckProfiles.lean","line":6,"axioms":null}
+{"name":"CheckProfiles.check0_0001","path":"atlas5/CheckProfiles.lean","line":10,"axioms":null}
+{"name":"CheckProfiles.check0_0010","path":"atlas5/CheckProfiles.lean","line":14,"axioms":null}
+{"name":"CheckProfiles.check0_0011","path":"atlas5/CheckProfiles.lean","line":18,"axioms":null}
+{"name":"CheckProfiles.check0_0100","path":"atlas5/CheckProfiles.lean","line":22,"axioms":null}
+{"name":"CheckProfiles.check0_0101","path":"atlas5/CheckProfiles.lean","line":26,"axioms":null}
+{"name":"CheckProfiles.check0_0110","path":"atlas5/CheckProfiles.lean","line":30,"axioms":null}
+{"name":"CheckProfiles.check0_0111","path":"atlas5/CheckProfiles.lean","line":34,"axioms":null}
+{"name":"CheckProfiles.check0_1000","path":"atlas5/CheckProfiles.lean","line":38,"axioms":null}
+{"name":"CheckProfiles.check0_1001","path":"atlas5/CheckProfiles.lean","line":42,"axioms":null}
+{"name":"CheckProfiles.check0_1010","path":"atlas5/CheckProfiles.lean","line":46,"axioms":null}
+{"name":"CheckProfiles.check0_1011","path":"atlas5/CheckProfiles.lean","line":50,"axioms":null}
+{"name":"CheckProfiles.check0_1100","path":"atlas5/CheckProfiles.lean","line":54,"axioms":null}
+{"name":"CheckProfiles.check0_1101","path":"atlas5/CheckProfiles.lean","line":58,"axioms":null}
+{"name":"CheckProfiles.check0_1110","path":"atlas5/CheckProfiles.lean","line":62,"axioms":null}
+{"name":"CheckProfiles.check0_1111","path":"atlas5/CheckProfiles.lean","line":66,"axioms":null}
+{"name":"CheckProfiles.check1_000","path":"atlas5/CheckProfiles.lean","line":70,"axioms":null}
+{"name":"CheckProfiles.check1_001","path":"atlas5/CheckProfiles.lean","line":73,"axioms":null}
+{"name":"CheckProfiles.check1_010","path":"atlas5/CheckProfiles.lean","line":76,"axioms":null}
+{"name":"CheckProfiles.check1_011","path":"atlas5/CheckProfiles.lean","line":79,"axioms":null}
+{"name":"CheckProfiles.check1_100","path":"atlas5/CheckProfiles.lean","line":82,"axioms":null}
+{"name":"CheckProfiles.check1_101","path":"atlas5/CheckProfiles.lean","line":85,"axioms":null}
+{"name":"CheckProfiles.check1_110","path":"atlas5/CheckProfiles.lean","line":88,"axioms":null}
+{"name":"CheckProfiles.check1_111","path":"atlas5/CheckProfiles.lean","line":91,"axioms":null}
+{"name":"CheckProfiles.check2_000","path":"atlas5/CheckProfiles.lean","line":94,"axioms":null}
+{"name":"CheckProfiles.check2_001","path":"atlas5/CheckProfiles.lean","line":97,"axioms":null}
+{"name":"CheckProfiles.check2_010","path":"atlas5/CheckProfiles.lean","line":100,"axioms":null}
+{"name":"CheckProfiles.check2_011","path":"atlas5/CheckProfiles.lean","line":103,"axioms":null}
+{"name":"CheckProfiles.check2_100","path":"atlas5/CheckProfiles.lean","line":106,"axioms":null}
+{"name":"CheckProfiles.check2_101","path":"atlas5/CheckProfiles.lean","line":109,"axioms":null}
+{"name":"CheckProfiles.check2_110","path":"atlas5/CheckProfiles.lean","line":112,"axioms":null}
+{"name":"CheckProfiles.check2_111","path":"atlas5/CheckProfiles.lean","line":115,"axioms":null}
+{"name":"CheckProfiles.check3_0000","path":"atlas5/CheckProfiles.lean","line":118,"axioms":null}
+{"name":"CheckProfiles.check3_0001","path":"atlas5/CheckProfiles.lean","line":121,"axioms":null}
+{"name":"CheckProfiles.check3_0010","path":"atlas5/CheckProfiles.lean","line":124,"axioms":null}
+{"name":"CheckProfiles.check3_0011","path":"atlas5/CheckProfiles.lean","line":127,"axioms":null}
+{"name":"CheckProfiles.check3_0100","path":"atlas5/CheckProfiles.lean","line":130,"axioms":null}
+{"name":"CheckProfiles.check3_0101","path":"atlas5/CheckProfiles.lean","line":133,"axioms":null}
+{"name":"CheckProfiles.check3_0110","path":"atlas5/CheckProfiles.lean","line":136,"axioms":null}
+{"name":"CheckProfiles.check3_0111","path":"atlas5/CheckProfiles.lean","line":139,"axioms":null}
+{"name":"CheckProfiles.check3_1000","path":"atlas5/CheckProfiles.lean","line":142,"axioms":null}
+{"name":"CheckProfiles.check3_1001","path":"atlas5/CheckProfiles.lean","line":145,"axioms":null}
+{"name":"CheckProfiles.check3_1010","path":"atlas5/CheckProfiles.lean","line":148,"axioms":null}
+{"name":"CheckProfiles.check3_1011","path":"atlas5/CheckProfiles.lean","line":151,"axioms":null}
+{"name":"CheckProfiles.check3_1100","path":"atlas5/CheckProfiles.lean","line":154,"axioms":null}
+{"name":"CheckProfiles.check3_1101","path":"atlas5/CheckProfiles.lean","line":157,"axioms":null}
+{"name":"CheckProfiles.check3_1110","path":"atlas5/CheckProfiles.lean","line":160,"axioms":null}
+{"name":"CheckProfiles.check3_1111","path":"atlas5/CheckProfiles.lean","line":163,"axioms":null}
+{"name":"CircleGrid.unit","path":"atlas5/CircleGrid.lean","line":13,"axioms":null}
+{"name":"CircleGrid.period","path":"atlas5/CircleGrid.lean","line":21,"axioms":null}
+{"name":"CircleGrid.diff","path":"atlas5/CircleGrid.lean","line":25,"axioms":null}
+{"name":"CircleGrid.ortho","path":"atlas5/CircleGrid.lean","line":45,"axioms":null}
+{"name":"CircleGrid.expand","path":"atlas5/CircleMoment.lean","line":10,"axioms":null}
+{"name":"CircleGrid.tally","path":"atlas5/CircleMoment.lean","line":22,"axioms":null}
+{"name":"CircleGrid.moment","path":"atlas5/CircleMoment.lean","line":42,"axioms":null}
+{"name":"CircleGrid.mass","path":"atlas5/CircleMoment.lean","line":55,"axioms":null}
+{"name":"CircleGrid.derivativeMoment","path":"atlas5/CircleMoment.lean","line":61,"axioms":null}
+{"name":"CircleGrid.supremum","path":"atlas5/CircleSharp.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CircleGrid.enough","path":"atlas5/CircleSharp.lean","line":26,"axioms":null}
+{"name":"CircleGrid.along","path":"atlas5/CircleSharp.lean","line":31,"axioms":null}
+{"name":"CircleGrid.localBound","path":"atlas5/CircleSharp.lean","line":39,"axioms":null}
+{"name":"CircleGrid.close","path":"atlas5/CircleSharp.lean","line":51,"axioms":null}
+{"name":"CircleGrid.mono","path":"atlas5/CircleSharp.lean","line":64,"axioms":null}
+{"name":"CircleGrid.sharp","path":"atlas5/CircleSharp.lean","line":68,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Pullback.born","path":"atlas5/CodecLink.lean","line":21,"axioms":null}
+{"name":"Pullback.lengthSq","path":"atlas5/CodecLink.lean","line":33,"axioms":null}
+{"name":"Pullback.back","path":"atlas5/CodecLink.lean","line":36,"axioms":null}
+{"name":"Pullback.characterization","path":"atlas5/CodecLink.lean","line":48,"axioms":null}
+{"name":"Pullback.fixedScale","path":"atlas5/CodecLink.lean","line":50,"axioms":null}
+{"name":"Pullback.available","path":"atlas5/CodecLink.lean","line":55,"axioms":null}
+{"name":"Pullback.rebuilt","path":"atlas5/CodecLink.lean","line":74,"axioms":null}
+{"name":"Pullback.transfer","path":"atlas5/CodecLink.lean","line":81,"axioms":null}
+{"name":"Pullback.noScale","path":"atlas5/CodecLink.lean","line":85,"axioms":null}
+{"name":"CohEdge.one","path":"atlas5/CoherenceEdge.lean","line":12,"axioms":null}
+{"name":"CohEdge.share","path":"atlas5/CoherenceEdge.lean","line":35,"axioms":null}
+{"name":"CohEdge.threshold","path":"atlas5/CoherenceEdge.lean","line":42,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CohEdge.endpoint","path":"atlas5/CoherenceEdge.lean","line":55,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CohEdge.table","path":"atlas5/CoherenceEdge.lean","line":74,"axioms":null}
+{"name":"CohEdge.exampleEdge","path":"atlas5/CoherenceEdge.lean","line":81,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ColumnBound.unit","path":"atlas5/ColumnBound.lean","line":11,"axioms":null}
+{"name":"ColumnBound.radial","path":"atlas5/ColumnBound.lean","line":17,"axioms":null}
+{"name":"ColumnBound.bound","path":"atlas5/ColumnBound.lean","line":35,"axioms":null}
+{"name":"ColumnBound.scale","path":"atlas5/ColumnBound.lean","line":39,"axioms":null}
+{"name":"ColumnBound.inspect","path":"atlas5/ColumnBound.lean","line":42,"axioms":null}
+{"name":"ColumnBound.common","path":"atlas5/ColumnBound.lean","line":43,"axioms":null}
+{"name":"PolarRows.wrongRadius","path":"atlas5/ColumnRadius.lean","line":7,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.target","path":"atlas5/ColumnRadius.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.scalarFailure","path":"atlas5/ColumnRadius.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.colGap","path":"atlas5/ColumnRadius.lean","line":32,"axioms":null}
+{"name":"PolarRows.column","path":"atlas5/ColumnRadius.lean","line":36,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Confirm5.codec0","path":"atlas5/Confirm5.lean","line":140,"axioms":null}
+{"name":"Confirm5.codec1","path":"atlas5/Confirm5.lean","line":141,"axioms":null}
+{"name":"Confirm5.codec2","path":"atlas5/Confirm5.lean","line":142,"axioms":null}
+{"name":"Confirm5.codec3","path":"atlas5/Confirm5.lean","line":143,"axioms":null}
+{"name":"Confirm5.codec4","path":"atlas5/Confirm5.lean","line":144,"axioms":null}
+{"name":"Confirm5.codec5","path":"atlas5/Confirm5.lean","line":145,"axioms":null}
+{"name":"Confirm5.codec6","path":"atlas5/Confirm5.lean","line":146,"axioms":null}
+{"name":"Confirm5.codec7","path":"atlas5/Confirm5.lean","line":147,"axioms":null}
+{"name":"Confirm5.codec8","path":"atlas5/Confirm5.lean","line":148,"axioms":null}
+{"name":"Confirm5.codec9","path":"atlas5/Confirm5.lean","line":149,"axioms":null}
+{"name":"Confirm5.codec10","path":"atlas5/Confirm5.lean","line":150,"axioms":null}
+{"name":"Confirm5.codec11","path":"atlas5/Confirm5.lean","line":151,"axioms":null}
+{"name":"Confirm5.codec12","path":"atlas5/Confirm5.lean","line":152,"axioms":null}
+{"name":"Confirm5.codec13","path":"atlas5/Confirm5.lean","line":153,"axioms":null}
+{"name":"Confirm5.dualBudget0","path":"atlas5/Confirm5.lean","line":154,"axioms":null}
+{"name":"Confirm5.dualBudget1","path":"atlas5/Confirm5.lean","line":155,"axioms":null}
+{"name":"Confirm5.dualBudget2","path":"atlas5/Confirm5.lean","line":156,"axioms":null}
+{"name":"Confirm5.dualBudget3","path":"atlas5/Confirm5.lean","line":157,"axioms":null}
+{"name":"Confirm5.dualBudget4","path":"atlas5/Confirm5.lean","line":158,"axioms":null}
+{"name":"Confirm5.dualBudget5","path":"atlas5/Confirm5.lean","line":159,"axioms":null}
+{"name":"Confirm5.ties0","path":"atlas5/Confirm5.lean","line":160,"axioms":null}
+{"name":"Confirm5.ties1","path":"atlas5/Confirm5.lean","line":161,"axioms":null}
+{"name":"Confirm5.ties2","path":"atlas5/Confirm5.lean","line":162,"axioms":null}
+{"name":"Confirm5.ties3","path":"atlas5/Confirm5.lean","line":163,"axioms":null}
+{"name":"Confirm5.ties4","path":"atlas5/Confirm5.lean","line":164,"axioms":null}
+{"name":"Confirm5.ties5","path":"atlas5/Confirm5.lean","line":165,"axioms":null}
+{"name":"Confirm5.ties6","path":"atlas5/Confirm5.lean","line":166,"axioms":null}
+{"name":"Confirm5.ties7","path":"atlas5/Confirm5.lean","line":167,"axioms":null}
+{"name":"Confirm5.ties8","path":"atlas5/Confirm5.lean","line":168,"axioms":null}
+{"name":"Confirm5.ties9","path":"atlas5/Confirm5.lean","line":169,"axioms":null}
+{"name":"Confirm5.ties10","path":"atlas5/Confirm5.lean","line":170,"axioms":null}
+{"name":"Confirm5.tailLaw0","path":"atlas5/Confirm5.lean","line":171,"axioms":null}
+{"name":"Confirm5.tailLaw1","path":"atlas5/Confirm5.lean","line":172,"axioms":null}
+{"name":"Confirm5.tailLaw2","path":"atlas5/Confirm5.lean","line":173,"axioms":null}
+{"name":"Confirm5.tailLaw3","path":"atlas5/Confirm5.lean","line":174,"axioms":null}
+{"name":"Confirm5.traceDual0","path":"atlas5/Confirm5.lean","line":175,"axioms":null}
+{"name":"Confirm5.traceDual1","path":"atlas5/Confirm5.lean","line":176,"axioms":null}
+{"name":"Confirm5.traceDual2","path":"atlas5/Confirm5.lean","line":177,"axioms":null}
+{"name":"Confirm5.truncate0","path":"atlas5/Confirm5.lean","line":178,"axioms":null}
+{"name":"Confirm5.truncate1","path":"atlas5/Confirm5.lean","line":179,"axioms":null}
+{"name":"Confirm5.truncate2","path":"atlas5/Confirm5.lean","line":180,"axioms":null}
+{"name":"Confirm5.truncate3","path":"atlas5/Confirm5.lean","line":181,"axioms":null}
+{"name":"Confirm5.halfTest0","path":"atlas5/Confirm5.lean","line":182,"axioms":null}
+{"name":"Confirm5.halfTest1","path":"atlas5/Confirm5.lean","line":183,"axioms":null}
+{"name":"Confirm5.halfTest2","path":"atlas5/Confirm5.lean","line":184,"axioms":null}
+{"name":"Confirm5.halfTest3","path":"atlas5/Confirm5.lean","line":185,"axioms":null}
+{"name":"Confirm5.halfTest4","path":"atlas5/Confirm5.lean","line":186,"axioms":null}
+{"name":"Confirm5.halfTest5","path":"atlas5/Confirm5.lean","line":187,"axioms":null}
+{"name":"Confirm5.halfTest6","path":"atlas5/Confirm5.lean","line":188,"axioms":null}
+{"name":"Confirm5.hardFit0","path":"atlas5/Confirm5.lean","line":189,"axioms":null}
+{"name":"Confirm5.hardFit1","path":"atlas5/Confirm5.lean","line":190,"axioms":null}
+{"name":"Confirm5.hardFit2","path":"atlas5/Confirm5.lean","line":191,"axioms":null}
+{"name":"Confirm5.pivots0","path":"atlas5/Confirm5.lean","line":192,"axioms":null}
+{"name":"Confirm5.pivots1","path":"atlas5/Confirm5.lean","line":193,"axioms":null}
+{"name":"Confirm5.pivots2","path":"atlas5/Confirm5.lean","line":194,"axioms":null}
+{"name":"Confirm5.pivots3","path":"atlas5/Confirm5.lean","line":195,"axioms":null}
+{"name":"Confirm5.pivots4","path":"atlas5/Confirm5.lean","line":196,"axioms":null}
+{"name":"Confirm5.pivots5","path":"atlas5/Confirm5.lean","line":197,"axioms":null}
+{"name":"Confirm5.kron0","path":"atlas5/Confirm5.lean","line":198,"axioms":null}
+{"name":"Confirm5.kron1","path":"atlas5/Confirm5.lean","line":199,"axioms":null}
+{"name":"Confirm5.kron2","path":"atlas5/Confirm5.lean","line":200,"axioms":null}
+{"name":"Confirm5.joint0","path":"atlas5/Confirm5.lean","line":201,"axioms":null}
+{"name":"Confirm5.joint1","path":"atlas5/Confirm5.lean","line":202,"axioms":null}
+{"name":"Confirm5.joint2","path":"atlas5/Confirm5.lean","line":203,"axioms":null}
+{"name":"Confirm5.joint3","path":"atlas5/Confirm5.lean","line":204,"axioms":null}
+{"name":"Confirm5.joint4","path":"atlas5/Confirm5.lean","line":205,"axioms":null}
+{"name":"Confirm5.bernstein0","path":"atlas5/Confirm5.lean","line":206,"axioms":null}
+{"name":"Confirm5.bernstein1","path":"atlas5/Confirm5.lean","line":207,"axioms":null}
+{"name":"Confirm5.bernstein2","path":"atlas5/Confirm5.lean","line":208,"axioms":null}
+{"name":"Confirm5.bernstein3","path":"atlas5/Confirm5.lean","line":209,"axioms":null}
+{"name":"Confirm5.bernstein4","path":"atlas5/Confirm5.lean","line":210,"axioms":null}
+{"name":"Confirm5.greedy0","path":"atlas5/Confirm5.lean","line":211,"axioms":null}
+{"name":"Confirm5.greedy1","path":"atlas5/Confirm5.lean","line":212,"axioms":null}
+{"name":"Confirm5.greedy2","path":"atlas5/Confirm5.lean","line":213,"axioms":null}
+{"name":"Confirm5.probability0","path":"atlas5/Confirm5.lean","line":214,"axioms":null}
+{"name":"Confirm5.probability1","path":"atlas5/Confirm5.lean","line":215,"axioms":null}
+{"name":"Confirm5.probability2","path":"atlas5/Confirm5.lean","line":216,"axioms":null}
+{"name":"Confirm5.probability3","path":"atlas5/Confirm5.lean","line":217,"axioms":null}
+{"name":"Confirm5.bits0","path":"atlas5/Confirm5.lean","line":218,"axioms":null}
+{"name":"Confirm5.bits1","path":"atlas5/Confirm5.lean","line":219,"axioms":null}
+{"name":"Confirm5.positive0","path":"atlas5/Confirm5.lean","line":220,"axioms":null}
+{"name":"Confirm5.positive1","path":"atlas5/Confirm5.lean","line":221,"axioms":null}
+{"name":"Confirm5.positive2","path":"atlas5/Confirm5.lean","line":222,"axioms":null}
+{"name":"Confirm5.mix0","path":"atlas5/Confirm5.lean","line":223,"axioms":null}
+{"name":"Confirm5.mix1","path":"atlas5/Confirm5.lean","line":224,"axioms":null}
+{"name":"Confirm5.mix2","path":"atlas5/Confirm5.lean","line":225,"axioms":null}
+{"name":"Confirm5.localDual0","path":"atlas5/Confirm5.lean","line":226,"axioms":null}
+{"name":"Confirm5.localDual1","path":"atlas5/Confirm5.lean","line":227,"axioms":null}
+{"name":"Confirm5.localDual2","path":"atlas5/Confirm5.lean","line":228,"axioms":null}
+{"name":"Confirm5.localDual3","path":"atlas5/Confirm5.lean","line":229,"axioms":null}
+{"name":"Confirm5.localDual4","path":"atlas5/Confirm5.lean","line":230,"axioms":null}
+{"name":"Confirm5.localDual5","path":"atlas5/Confirm5.lean","line":231,"axioms":null}
+{"name":"Confirm5.polar0","path":"atlas5/Confirm5.lean","line":232,"axioms":null}
+{"name":"Confirm5.polar1","path":"atlas5/Confirm5.lean","line":233,"axioms":null}
+{"name":"Confirm5.polar2","path":"atlas5/Confirm5.lean","line":234,"axioms":null}
+{"name":"Confirm5.maxGap0","path":"atlas5/Confirm5.lean","line":235,"axioms":null}
+{"name":"Confirm5.maxGap1","path":"atlas5/Confirm5.lean","line":236,"axioms":null}
+{"name":"Confirm5.atoms0","path":"atlas5/Confirm5.lean","line":237,"axioms":null}
+{"name":"Confirm5.atoms1","path":"atlas5/Confirm5.lean","line":238,"axioms":null}
+{"name":"Confirm5.atoms2","path":"atlas5/Confirm5.lean","line":239,"axioms":null}
+{"name":"Confirm5.atoms3","path":"atlas5/Confirm5.lean","line":240,"axioms":null}
+{"name":"Confirm5.columns0","path":"atlas5/Confirm5.lean","line":241,"axioms":null}
+{"name":"Confirm5.columns1","path":"atlas5/Confirm5.lean","line":242,"axioms":null}
+{"name":"Confirm5.columns2","path":"atlas5/Confirm5.lean","line":243,"axioms":null}
+{"name":"Confirm5.merge0","path":"atlas5/Confirm5.lean","line":244,"axioms":null}
+{"name":"Confirm5.merge1","path":"atlas5/Confirm5.lean","line":245,"axioms":null}
+{"name":"Confirm5.rows0","path":"atlas5/Confirm5.lean","line":246,"axioms":null}
+{"name":"Confirm5.rows1","path":"atlas5/Confirm5.lean","line":247,"axioms":null}
+{"name":"Confirm5.rows2","path":"atlas5/Confirm5.lean","line":248,"axioms":null}
+{"name":"Confirm5.sharp0","path":"atlas5/Confirm5.lean","line":249,"axioms":null}
+{"name":"Confirm5.sharp1","path":"atlas5/Confirm5.lean","line":250,"axioms":null}
+{"name":"Confirm5.sharp2","path":"atlas5/Confirm5.lean","line":251,"axioms":null}
+{"name":"Confirm5.sharp3","path":"atlas5/Confirm5.lean","line":252,"axioms":null}
+{"name":"Confirm5.shifting0","path":"atlas5/Confirm5.lean","line":253,"axioms":null}
+{"name":"Confirm5.shifting1","path":"atlas5/Confirm5.lean","line":254,"axioms":null}
+{"name":"Confirm5.shifting2","path":"atlas5/Confirm5.lean","line":255,"axioms":null}
+{"name":"Confirm5.shifting3","path":"atlas5/Confirm5.lean","line":256,"axioms":null}
+{"name":"Confirm5.median0","path":"atlas5/Confirm5.lean","line":257,"axioms":null}
+{"name":"Confirm5.median1","path":"atlas5/Confirm5.lean","line":258,"axioms":null}
+{"name":"Confirm5.median2","path":"atlas5/Confirm5.lean","line":259,"axioms":null}
+{"name":"Confirm5.neighborhood0","path":"atlas5/Confirm5.lean","line":260,"axioms":null}
+{"name":"Confirm5.neighborhood1","path":"atlas5/Confirm5.lean","line":261,"axioms":null}
+{"name":"Confirm5.residual0","path":"atlas5/Confirm5.lean","line":262,"axioms":null}
+{"name":"Confirm5.residual1","path":"atlas5/Confirm5.lean","line":263,"axioms":null}
+{"name":"Confirm5.residual2","path":"atlas5/Confirm5.lean","line":264,"axioms":null}
+{"name":"CrossGram.equivalent","path":"atlas5/CrossGram.lean","line":13,"axioms":null}
+{"name":"CrossGram.infer","path":"atlas5/CrossGram.lean","line":28,"axioms":null}
+{"name":"CrossGram.common","path":"atlas5/CrossGram.lean","line":49,"axioms":null}
+{"name":"DegreeLog.distinct","path":"atlas5/DegreeLog.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DegreeLog.counting","path":"atlas5/DegreeLog.lean","line":28,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DegreeLog.repair","path":"atlas5/DegreeLog.lean","line":43,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DegreeLog.singleton","path":"atlas5/DegreeLog.lean","line":64,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DegreeLog.noLower","path":"atlas5/DegreeLog.lean","line":72,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"DualRepair.cs","path":"atlas5/DualRepair.lean","line":19,"axioms":null}
+{"name":"DualRepair.correct","path":"atlas5/DualRepair.lean","line":25,"axioms":null}
+{"name":"DualRepair.annihilate","path":"atlas5/DualRepair.lean","line":36,"axioms":null}
+{"name":"DualRepair.full","path":"atlas5/DualRepair.lean","line":41,"axioms":null}
+{"name":"DualRepair.exactBound","path":"atlas5/DualRepair.lean","line":62,"axioms":null}
+{"name":"DualRepair.enough","path":"atlas5/DualRepair.lean","line":75,"axioms":null}
+{"name":"DualRepair.paper","path":"atlas5/DualRepair.lean","line":78,"axioms":null}
+{"name":"DualRepair.necessary","path":"atlas5/DualRepair.lean","line":82,"axioms":null}
+{"name":"DualRepair.combine","path":"atlas5/DualRepair.lean","line":90,"axioms":null}
+{"name":"ExactAtom.parallel","path":"atlas5/ExactAtom.lean","line":10,"axioms":null}
+{"name":"ExactAtom.escape","path":"atlas5/ExactAtom.lean","line":16,"axioms":null}
+{"name":"ExactAtom.collapse","path":"atlas5/ExactAtom.lean","line":52,"axioms":null}
+{"name":"ExactAtom.rank","path":"atlas5/ExactAtom.lean","line":61,"axioms":null}
+{"name":"ExpFamily.failure","path":"atlas5/ExpFail.lean","line":11,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.noConstant","path":"atlas5/ExpFail.lean","line":51,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.firstPower","path":"atlas5/ExpFail.lean","line":59,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.size","path":"atlas5/ExpFamily.lean","line":10,"axioms":null}
+{"name":"ExpFamily.degree","path":"atlas5/ExpFamily.lean","line":16,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.two","path":"atlas5/ExpFamily.lean","line":27,"axioms":null}
+{"name":"ExpFamily.once","path":"atlas5/ExpFamily.lean","line":40,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.overlaps","path":"atlas5/ExpFamily.lean","line":55,"axioms":null}
+{"name":"ExpFamily.many","path":"atlas5/ExpFamily.lean","line":65,"axioms":null}
+{"name":"ExpFamily.expand","path":"atlas5/ExpFamily.lean","line":76,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.less","path":"atlas5/ExpLaw.lean","line":8,"axioms":null}
+{"name":"ExpFamily.aspect","path":"atlas5/ExpLaw.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ExpFamily.fits","path":"atlas5/ExpLaw.lean","line":23,"axioms":null}
+{"name":"ExpFamily.sparse","path":"atlas5/ExpLaw.lean","line":40,"axioms":null}
+{"name":"ExpFamily.high","path":"atlas5/ExpLaw.lean","line":55,"axioms":null}
+{"name":"ExpFamily.scaled","path":"atlas5/ExpLaw.lean","line":73,"axioms":null}
+{"name":"TensorTail.multiply","path":"atlas5/Experiment.lean","line":64,"axioms":null}
+{"name":"TensorTail.targetProduct","path":"atlas5/Experiment.lean","line":73,"axioms":null}
+{"name":"TensorTail.absolute","path":"atlas5/Experiment.lean","line":81,"axioms":null}
+{"name":"TensorTail.both","path":"atlas5/Experiment.lean","line":89,"axioms":null}
+{"name":"TensorTail.weaken","path":"atlas5/Experiment.lean","line":94,"axioms":null}
+{"name":"TensorTail.chernoff","path":"atlas5/Experiment.lean","line":105,"axioms":null}
+{"name":"TensorTail.tangent","path":"atlas5/FiniteLayer.lean","line":5,"axioms":null}
+{"name":"TensorTail.layer","path":"atlas5/FiniteLayer.lean","line":10,"axioms":null}
+{"name":"TensorTail.tilted","path":"atlas5/FiniteLayer.lean","line":39,"axioms":null}
+{"name":"TensorTail.linearBound","path":"atlas5/FiniteLayer.lean","line":50,"axioms":null}
+{"name":"FourContexts.characterize","path":"atlas5/FourContexts.lean","line":18,"axioms":null}
+{"name":"FourContexts.hit","path":"atlas5/FourContexts.lean","line":32,"axioms":null}
+{"name":"FourContexts.necessary","path":"atlas5/FourContexts.lean","line":40,"axioms":null}
+{"name":"FourContexts.enough","path":"atlas5/FourContexts.lean","line":54,"axioms":null}
+{"name":"FourContexts.criterion","path":"atlas5/FourContexts.lean","line":86,"axioms":null}
+{"name":"FourContexts.solves","path":"atlas5/FourPrice.lean","line":29,"axioms":null}
+{"name":"FourContexts.charge","path":"atlas5/FourPrice.lean","line":33,"axioms":null}
+{"name":"FourContexts.fits","path":"atlas5/FourPrice.lean","line":39,"axioms":null}
+{"name":"FourContexts.lower","path":"atlas5/FourPrice.lean","line":55,"axioms":null}
+{"name":"FourContexts.attain","path":"atlas5/FourPrice.lean","line":75,"axioms":null}
+{"name":"FourContexts.five","path":"atlas5/FourPrice.lean","line":96,"axioms":null}
+{"name":"FourRows.iid","path":"atlas5/FourRows.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.small","path":"atlas5/FourRows.lean","line":24,"axioms":null}
+{"name":"FourRows.fixed","path":"atlas5/FourRows.lean","line":29,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.simultaneous","path":"atlas5/FourRows.lean","line":46,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.size","path":"atlas5/FourRows.lean","line":59,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.counter","path":"atlas5/FourRows.lean","line":67,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.source","path":"atlas5/FourRows.lean","line":72,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"FourRows.impossible","path":"atlas5/FourRows.lean","line":79,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"GaugeModel.last","path":"atlas5/GaugeCases.lean","line":6,"axioms":null}
+{"name":"GaugeModel.light","path":"atlas5/GaugeCases.lean","line":9,"axioms":null}
+{"name":"GaugeModel.identify","path":"atlas5/GaugeCases.lean","line":17,"axioms":null}
+{"name":"GaugeModel.zero","path":"atlas5/GaugeCases.lean","line":46,"axioms":null}
+{"name":"GaugeModel.model","path":"atlas5/GaugeCases.lean","line":61,"axioms":null}
+{"name":"GaugeModel.exactly","path":"atlas5/GaugeCases.lean","line":68,"axioms":null}
+{"name":"GaugeLaw.linear","path":"atlas5/GaugeLaw.lean","line":12,"axioms":null}
+{"name":"GaugeLaw.count","path":"atlas5/GaugeLaw.lean","line":17,"axioms":null}
+{"name":"GaugeLaw.Good.nonneg","path":"atlas5/GaugeLaw.lean","line":28,"axioms":null}
+{"name":"GaugeLaw.Good.cross","path":"atlas5/GaugeLaw.lean","line":31,"axioms":null}
+{"name":"GaugeLaw.Good.positive","path":"atlas5/GaugeLaw.lean","line":38,"axioms":null}
+{"name":"GaugeLaw.Good.subadd","path":"atlas5/GaugeLaw.lean","line":45,"axioms":null}
+{"name":"GaugeLaw.Good.back","path":"atlas5/GaugeLaw.lean","line":54,"axioms":null}
+{"name":"GaugeLaw.topCross","path":"atlas5/GaugeLaw.lean","line":62,"axioms":null}
+{"name":"GaugeLaw.select","path":"atlas5/GaugeLaw.lean","line":72,"axioms":null}
+{"name":"GaugeLaw.tilt","path":"atlas5/GaugeLaw.lean","line":81,"axioms":null}
+{"name":"GaugeModel.onto","path":"atlas5/GaugeModel.lean","line":15,"axioms":null}
+{"name":"GaugeModel.coord","path":"atlas5/GaugeModel.lean","line":21,"axioms":null}
+{"name":"GaugeModel.kernel","path":"atlas5/GaugeModel.lean","line":23,"axioms":null}
+{"name":"GaugeModel.nz","path":"atlas5/GaugeModel.lean","line":27,"axioms":null}
+{"name":"GaugeModel.form","path":"atlas5/GaugeModel.lean","line":30,"axioms":null}
+{"name":"GaugeModel.homogeneous","path":"atlas5/GaugeModel.lean","line":35,"axioms":null}
+{"name":"GaugeModel.threshold","path":"atlas5/GaugeModel.lean","line":40,"axioms":null}
+{"name":"GaugeModel.strictBound","path":"atlas5/GaugeModel.lean","line":64,"axioms":null}
+{"name":"GaugeLaw.universal","path":"atlas5/GaugeTransfer.lean","line":18,"axioms":null}
+{"name":"GaugeLaw.recover","path":"atlas5/GaugeTransfer.lean","line":28,"axioms":null}
+{"name":"GaugeLaw.returnCost","path":"atlas5/GaugeTransfer.lean","line":39,"axioms":null}
+{"name":"GaugeLaw.rule","path":"atlas5/GaugeTransfer.lean","line":42,"axioms":null}
+{"name":"GaugeLaw.ties","path":"atlas5/GaugeTransfer.lean","line":45,"axioms":null}
+{"name":"GaugeLaw.budget","path":"atlas5/GaugeTransfer.lean","line":58,"axioms":null}
+{"name":"GaugeLaw.force","path":"atlas5/GaugeTransfer.lean","line":63,"axioms":null}
+{"name":"GaugeLaw.extract","path":"atlas5/GaugeTransfer.lean","line":90,"axioms":null}
+{"name":"GaussianTest.center","path":"atlas5/GaussianTest.lean","line":13,"axioms":null}
+{"name":"GaussianTest.oneSide","path":"atlas5/GaussianTest.lean","line":33,"axioms":null}
+{"name":"GaussianTest.otherSide","path":"atlas5/GaussianTest.lean","line":57,"axioms":null}
+{"name":"GaussianTest.demand","path":"atlas5/GaussianTest.lean","line":64,"axioms":null}
+{"name":"GaussianTest.cap","path":"atlas5/GaussianTest.lean","line":81,"axioms":null}
+{"name":"GaussianTest.inverse","path":"atlas5/GaussianTest.lean","line":113,"axioms":null}
+{"name":"GaussianTest.fails","path":"atlas5/GaussianTest.lean","line":126,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"GaussianTest.reduceScalar","path":"atlas5/GaussianTest.lean","line":130,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Greedy.identify","path":"atlas5/GreedyBound.lean","line":12,"axioms":null}
+{"name":"Greedy.compressed","path":"atlas5/GreedyBound.lean","line":21,"axioms":null}
+{"name":"Greedy.scalar","path":"atlas5/GreedyBound.lean","line":28,"axioms":null}
+{"name":"Greedy.grouped","path":"atlas5/GreedyBound.lean","line":34,"axioms":null}
+{"name":"Greedy.outside","path":"atlas5/GreedyBound.lean","line":43,"axioms":null}
+{"name":"Greedy.gapBound","path":"atlas5/GreedyBound.lean","line":61,"axioms":null}
+{"name":"Greedy.chooseTrue","path":"atlas5/GreedyBound.lean","line":70,"axioms":null}
+{"name":"Greedy.original","path":"atlas5/GreedyBound.lean","line":102,"axioms":null}
+{"name":"Greedy.success","path":"atlas5/GreedyCriteria.lean","line":18,"axioms":null}
+{"name":"Greedy.start","path":"atlas5/GreedyCriteria.lean","line":23,"axioms":null}
+{"name":"Greedy.boundary","path":"atlas5/GreedyCriteria.lean","line":29,"axioms":null}
+{"name":"Greedy.paper","path":"atlas5/GreedyCriteria.lean","line":39,"axioms":null}
+{"name":"GreedyEdge.sq","path":"atlas5/GreedyEdge.lean","line":18,"axioms":null}
+{"name":"GreedyEdge.diagonal","path":"atlas5/GreedyEdge.lean","line":20,"axioms":null}
+{"name":"GreedyEdge.cross","path":"atlas5/GreedyEdge.lean","line":25,"axioms":null}
+{"name":"GreedyEdge.last","path":"atlas5/GreedyEdge.lean","line":35,"axioms":null}
+{"name":"GreedyEdge.goodCor","path":"atlas5/GreedyEdge.lean","line":48,"axioms":null}
+{"name":"GreedyEdge.extraCor","path":"atlas5/GreedyEdge.lean","line":55,"axioms":null}
+{"name":"Greedy.ortho","path":"atlas5/GreedyPath.lean","line":13,"axioms":null}
+{"name":"Greedy.reveal","path":"atlas5/GreedyPath.lean","line":24,"axioms":null}
+{"name":"Greedy.step","path":"atlas5/GreedyPath.lean","line":33,"axioms":null}
+{"name":"Greedy.path","path":"atlas5/GreedyPath.lean","line":47,"axioms":null}
+{"name":"GreedyEdge.quadratic","path":"atlas5/GreedySharp.lean","line":7,"axioms":null}
+{"name":"GreedyEdge.estimate","path":"atlas5/GreedySharp.lean","line":25,"axioms":null}
+{"name":"GreedyEdge.whole","path":"atlas5/GreedySharp.lean","line":32,"axioms":null}
+{"name":"GreedyEdge.restricted","path":"atlas5/GreedySharp.lean","line":48,"axioms":null}
+{"name":"GreedyEdge.length","path":"atlas5/GreedySharp.lean","line":59,"axioms":null}
+{"name":"GreedyEdge.supported","path":"atlas5/GreedySharp.lean","line":63,"axioms":null}
+{"name":"GreedyEdge.tie","path":"atlas5/GreedySharp.lean","line":66,"axioms":null}
+{"name":"GreedyEdge.fails","path":"atlas5/GreedySharp.lean","line":82,"axioms":null}
+{"name":"CircleGrid.circle","path":"atlas5/GridStep.lean","line":7,"axioms":null}
+{"name":"CircleGrid.opposite","path":"atlas5/GridStep.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CircleGrid.arc","path":"atlas5/GridStep.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CircleGrid.periodic","path":"atlas5/GridStep.lean","line":31,"axioms":null}
+{"name":"CircleGrid.nearby","path":"atlas5/GridStep.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CircleGrid.parameter","path":"atlas5/GridStep.lean","line":59,"axioms":null}
+{"name":"CircleGrid.grid","path":"atlas5/GridStep.lean","line":65,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfComplex.lower","path":"atlas5/HalfComplex.lean","line":10,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfComplex.collision","path":"atlas5/HalfComplex.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfFix.bound","path":"atlas5/HalfFix.lean","line":9,"axioms":null}
+{"name":"HalfFix.stable","path":"atlas5/HalfFix.lean","line":16,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfFix.unique","path":"atlas5/HalfFix.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfFix.necessaryTie","path":"atlas5/HalfFix.lean","line":27,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfFix.expand","path":"atlas5/HalfFix.lean","line":46,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Noise.solve","path":"atlas5/HalfNoise.lean","line":19,"axioms":null}
+{"name":"Noise.uniform","path":"atlas5/HalfNoise.lean","line":52,"axioms":null}
+{"name":"Noise.half","path":"atlas5/HalfNoise.lean","line":61,"axioms":null}
+{"name":"Noise.scaled","path":"atlas5/HalfNoise.lean","line":66,"axioms":null}
+{"name":"Noise.identify","path":"atlas5/HalfNoise.lean","line":74,"axioms":null}
+{"name":"HalfPaper.coefficient","path":"atlas5/HalfPaper.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfPaper.unique","path":"atlas5/HalfPaper.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfPaper.endpoint","path":"atlas5/HalfPaper.lean","line":23,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfPaper.alwaysLocal","path":"atlas5/HalfPaper.lean","line":38,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfPaper.interior","path":"atlas5/HalfPaper.lean","line":55,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.gap","path":"atlas5/HalfZero.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.compare","path":"atlas5/HalfZero.lean","line":22,"axioms":null}
+{"name":"HalfZero.trial","path":"atlas5/HalfZero.lean","line":28,"axioms":null}
+{"name":"HalfZero.necessary","path":"atlas5/HalfZero.lean","line":34,"axioms":null}
+{"name":"HalfZero.condition","path":"atlas5/HalfZero.lean","line":36,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.sufficient","path":"atlas5/HalfZero.lean","line":43,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.smaller","path":"atlas5/HalfZero.lean","line":47,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.guard","path":"atlas5/HalfZero.lean","line":51,"axioms":null}
+{"name":"HalfZero.required","path":"atlas5/HalfZero.lean","line":55,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.forget","path":"atlas5/HalfZero.lean","line":63,"axioms":null}
+{"name":"HalfZero.tied","path":"atlas5/HalfZero.lean","line":69,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HalfZero.localExample","path":"atlas5/HalfZero.lean","line":74,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HardBoundary.contraction","path":"atlas5/HardBoundary.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HardBoundary.counter","path":"atlas5/HardBoundary.lean","line":26,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HardBoundary.noChoice","path":"atlas5/HardBoundary.lean","line":48,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HardBoundary.missing","path":"atlas5/HardBoundary.lean","line":50,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"HardProjection.split","path":"atlas5/HardProjection.lean","line":13,"axioms":null}
+{"name":"HardProjection.cutError","path":"atlas5/HardProjection.lean","line":18,"axioms":null}
+{"name":"HardProjection.compare","path":"atlas5/HardProjection.lean","line":24,"axioms":null}
+{"name":"HardProjection.optimum","path":"atlas5/HardProjection.lean","line":27,"axioms":null}
+{"name":"HardProjection.converse","path":"atlas5/HardProjection.lean","line":36,"axioms":null}
+{"name":"HardProjection.criterion","path":"atlas5/HardProjection.lean","line":61,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TensorTail.oneMGF","path":"atlas5/Hoeffding.lean","line":5,"axioms":null}
+{"name":"TensorTail.negAtom","path":"atlas5/Hoeffding.lean","line":32,"axioms":null}
+{"name":"TensorTail.negSum","path":"atlas5/Hoeffding.lean","line":40,"axioms":null}
+{"name":"TensorTail.sym","path":"atlas5/Hoeffding.lean","line":43,"axioms":null}
+{"name":"TensorTail.copies","path":"atlas5/Hoeffding.lean","line":49,"axioms":null}
+{"name":"TensorTail.moment","path":"atlas5/Hoeffding.lean","line":51,"axioms":null}
+{"name":"TensorTail.hoeffding","path":"atlas5/Hoeffding.lean","line":60,"axioms":null}
+{"name":"TensorTail.twoSided","path":"atlas5/Hoeffding.lean","line":61,"axioms":null}
+{"name":"TensorTail.thresholds","path":"atlas5/Hoeffding.lean","line":63,"axioms":null}
+{"name":"TensorTail.symmetricWidth","path":"atlas5/Hoeffding.lean","line":71,"axioms":null}
+{"name":"TensorTail.decreasing","path":"atlas5/HoeffdingStep.lean","line":6,"axioms":null}
+{"name":"TensorTail.dM","path":"atlas5/HoeffdingStep.lean","line":18,"axioms":null}
+{"name":"TensorTail.dY","path":"atlas5/HoeffdingStep.lean","line":25,"axioms":null}
+{"name":"TensorTail.dJ","path":"atlas5/HoeffdingStep.lean","line":37,"axioms":null}
+{"name":"TensorTail.capJ","path":"atlas5/HoeffdingStep.lean","line":42,"axioms":null}
+{"name":"TensorTail.first","path":"atlas5/HoeffdingStep.lean","line":61,"axioms":null}
+{"name":"JointLocal.gram","path":"atlas5/JointBasis.lean","line":7,"axioms":null}
+{"name":"JointLocal.badGram","path":"atlas5/JointBasis.lean","line":18,"axioms":null}
+{"name":"JointLocal.missGlobal","path":"atlas5/JointBasis.lean","line":24,"axioms":null}
+{"name":"JointLocal.missGram","path":"atlas5/JointBasis.lean","line":42,"axioms":null}
+{"name":"JointLocal.criterion","path":"atlas5/JointBasis.lean","line":62,"axioms":null}
+{"name":"JointLocal.pair","path":"atlas5/JointBasis.lean","line":75,"axioms":null}
+{"name":"JointLocal.universal","path":"atlas5/JointLocal.lean","line":22,"axioms":null}
+{"name":"JointLocal.allLeast","path":"atlas5/JointLocal.lean","line":27,"axioms":null}
+{"name":"JointLocal.enough","path":"atlas5/JointLocal.lean","line":31,"axioms":null}
+{"name":"JointLocal.minimum","path":"atlas5/JointPrice.lean","line":6,"axioms":null}
+{"name":"JointLocal.unique","path":"atlas5/JointPrice.lean","line":8,"axioms":null}
+{"name":"JointLocal.price","path":"atlas5/JointPrice.lean","line":11,"axioms":null}
+{"name":"JointLocal.sy","path":"atlas5/JointSensor.lean","line":9,"axioms":null}
+{"name":"JointLocal.hy","path":"atlas5/JointSensor.lean","line":10,"axioms":null}
+{"name":"JointLocal.vanishes","path":"atlas5/JointSensor.lean","line":18,"axioms":null}
+{"name":"JointLocal.same","path":"atlas5/JointSensor.lean","line":29,"axioms":null}
+{"name":"JointLocal.full","path":"atlas5/JointSensor.lean","line":32,"axioms":null}
+{"name":"JointLocal.weak","path":"atlas5/JointSensor.lean","line":35,"axioms":null}
+{"name":"JointLocal.inject","path":"atlas5/JointSensor.lean","line":39,"axioms":null}
+{"name":"JointLocal.target","path":"atlas5/JointSensor.lean","line":43,"axioms":null}
+{"name":"JointSupport.row_le","path":"atlas5/JointSupport.lean","line":28,"axioms":null}
+{"name":"JointSupport.fit_iff","path":"atlas5/JointSupport.lean","line":40,"axioms":null}
+{"name":"JointSupport.least","path":"atlas5/JointSupport.lean","line":54,"axioms":null}
+{"name":"JointSupport.necessary","path":"atlas5/JointSupport.lean","line":62,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"JointSupport.sufficient","path":"atlas5/JointSupport.lean","line":78,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"JointSupport.transfer","path":"atlas5/JointSupport.lean","line":88,"axioms":null}
+{"name":"JointSupport.supportPort","path":"atlas5/JointSupport.lean","line":98,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"JointSupport.supportEq","path":"atlas5/JointSupport.lean","line":107,"axioms":null}
+{"name":"JointSupport.readback","path":"atlas5/JointSupport.lean","line":114,"axioms":null}
+{"name":"JointSupport.emptyFailure","path":"atlas5/JointSupport.lean","line":124,"axioms":null}
+{"name":"JointSupport.together","path":"atlas5/JointSupport.lean","line":149,"axioms":null}
+{"name":"JointSupport.extract","path":"atlas5/JointSupport.lean","line":155,"axioms":null}
+{"name":"KroneckerCoh.normalized","path":"atlas5/KroneckerCoh.lean","line":17,"axioms":null}
+{"name":"KroneckerCoh.restrict","path":"atlas5/KroneckerCoh.lean","line":24,"axioms":null}
+{"name":"KroneckerCoh.separate","path":"atlas5/KroneckerCoh.lean","line":30,"axioms":null}
+{"name":"KroneckerCoh.combine","path":"atlas5/KroneckerCoh.lean","line":41,"axioms":null}
+{"name":"KroneckerCoh.maximum","path":"atlas5/KroneckerCoh.lean","line":52,"axioms":null}
+{"name":"LaplaceGap.atZero","path":"atlas5/LaplaceFail.lean","line":12,"axioms":null}
+{"name":"LaplaceGap.conditions","path":"atlas5/LaplaceFail.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.denominator","path":"atlas5/LaplaceFail.lean","line":33,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.factor","path":"atlas5/LaplaceFail.lean","line":40,"axioms":null}
+{"name":"LaplaceGap.claim","path":"atlas5/LaplaceFail.lean","line":47,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.both","path":"atlas5/LaplaceFail.lean","line":53,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.rescale","path":"atlas5/LaplaceFail.lean","line":58,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceLine.derivative","path":"atlas5/LaplaceLine.lean","line":10,"axioms":null}
+{"name":"LaplaceLine.lower","path":"atlas5/LaplaceLine.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceLine.along","path":"atlas5/LaplaceLine.lean","line":36,"axioms":null}
+{"name":"LaplaceLine.beyond","path":"atlas5/LaplaceLine.lean","line":40,"axioms":null}
+{"name":"LaplaceGap.smallExp","path":"atlas5/LaplaceMass.lean","line":5,"axioms":null}
+{"name":"LaplaceGap.half","path":"atlas5/LaplaceMass.lean","line":10,"axioms":null}
+{"name":"LaplaceGap.segment","path":"atlas5/LaplaceMass.lean","line":31,"axioms":null}
+{"name":"LaplaceGap.gaussian","path":"atlas5/LaplaceMass.lean","line":42,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.lower","path":"atlas5/LaplaceMass.lean","line":70,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceLine.tail","path":"atlas5/LaplaceRepair.lean","line":9,"axioms":null}
+{"name":"LaplaceLine.inside","path":"atlas5/LaplaceRepair.lean","line":22,"axioms":null}
+{"name":"LaplaceLine.side","path":"atlas5/LaplaceRepair.lean","line":40,"axioms":null}
+{"name":"LaplaceLine.twoSides","path":"atlas5/LaplaceRepair.lean","line":58,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LaplaceGap.sq","path":"atlas5/LaplaceShape.lean","line":13,"axioms":null}
+{"name":"LaplaceGap.pos","path":"atlas5/LaplaceShape.lean","line":14,"axioms":null}
+{"name":"LaplaceGap.one","path":"atlas5/LaplaceShape.lean","line":15,"axioms":null}
+{"name":"LaplaceGap.ceiling","path":"atlas5/LaplaceShape.lean","line":16,"axioms":null}
+{"name":"LaplaceGap.bottom","path":"atlas5/LaplaceShape.lean","line":18,"axioms":null}
+{"name":"LaplaceGap.upper","path":"atlas5/LaplaceShape.lean","line":23,"axioms":null}
+{"name":"LaplaceGap.continuousRadius","path":"atlas5/LaplaceShape.lean","line":24,"axioms":null}
+{"name":"LaplaceGap.rootDeriv","path":"atlas5/LaplaceShape.lean","line":25,"axioms":null}
+{"name":"LaplaceGap.radiusDeriv","path":"atlas5/LaplaceShape.lean","line":30,"axioms":null}
+{"name":"LaplaceGap.first","path":"atlas5/LaplaceShape.lean","line":37,"axioms":null}
+{"name":"LaplaceGap.next","path":"atlas5/LaplaceShape.lean","line":41,"axioms":null}
+{"name":"LaplaceGap.smooth","path":"atlas5/LaplaceShape.lean","line":47,"axioms":null}
+{"name":"LaplaceGap.tangent","path":"atlas5/LaplaceShape.lean","line":55,"axioms":null}
+{"name":"LaplaceGap.convex","path":"atlas5/LaplaceShape.lean","line":65,"axioms":null}
+{"name":"LaplaceGap.localBound","path":"atlas5/LaplaceShape.lean","line":77,"axioms":null}
+{"name":"LocalGap.interval","path":"atlas5/LineSearch.lean","line":8,"axioms":null}
+{"name":"LocalGap.initial","path":"atlas5/LineSearch.lean","line":30,"axioms":null}
+{"name":"LocalGap.level","path":"atlas5/LineSearch.lean","line":39,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LocalGap.line","path":"atlas5/LineSearch.lean","line":64,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LocalCases.se","path":"atlas5/LocalCases.lean","line":15,"axioms":null}
+{"name":"LocalCases.sb","path":"atlas5/LocalCases.lean","line":16,"axioms":null}
+{"name":"LocalCases.at0","path":"atlas5/LocalCases.lean","line":18,"axioms":null}
+{"name":"LocalCases.at1","path":"atlas5/LocalCases.lean","line":19,"axioms":null}
+{"name":"LocalCases.coord","path":"atlas5/LocalCases.lean","line":20,"axioms":null}
+{"name":"LocalCases.gram","path":"atlas5/LocalCases.lean","line":22,"axioms":null}
+{"name":"LocalCases.poor","path":"atlas5/LocalCases.lean","line":40,"axioms":null}
+{"name":"LocalCases.kernel","path":"atlas5/LocalCases.lean","line":45,"axioms":null}
+{"name":"LocalCases.uniqueSmall","path":"atlas5/LocalCases.lean","line":47,"axioms":null}
+{"name":"LocalCert.nonneg","path":"atlas5/LocalCert.lean","line":17,"axioms":null}
+{"name":"LocalCert.extend","path":"atlas5/LocalCert.lean","line":20,"axioms":null}
+{"name":"LocalCert.reduce","path":"atlas5/LocalCert.lean","line":69,"axioms":null}
+{"name":"LocalGap.derivatives","path":"atlas5/LocalGap.lean","line":11,"axioms":null}
+{"name":"LocalGap.counter","path":"atlas5/LocalGap.lean","line":21,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LocalGap.right","path":"atlas5/LocalGap.lean","line":34,"axioms":null}
+{"name":"LocalGap.equivalent","path":"atlas5/LocalGap.lean","line":47,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LocalGap.repair","path":"atlas5/LocalGap.lean","line":69,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LocalCert.normalize","path":"atlas5/LocalGapRule.lean","line":9,"axioms":null}
+{"name":"LocalCert.compact","path":"atlas5/LocalGapRule.lean","line":31,"axioms":null}
+{"name":"LocalCert.close","path":"atlas5/LocalGapRule.lean","line":55,"axioms":null}
+{"name":"LocalCert.exactRule","path":"atlas5/LocalGapRule.lean","line":61,"axioms":null}
+{"name":"LocalCert.fixed","path":"atlas5/LocalGapRule.lean","line":66,"axioms":null}
+{"name":"LocalCert.ties","path":"atlas5/LocalGapRule.lean","line":70,"axioms":null}
+{"name":"LocalCases.weak","path":"atlas5/LocalTies.lean","line":7,"axioms":null}
+{"name":"LocalCases.notWeak","path":"atlas5/LocalTies.lean","line":11,"axioms":null}
+{"name":"LocalCases.noApprox","path":"atlas5/LocalTies.lean","line":16,"axioms":null}
+{"name":"LocalCases.bothBad","path":"atlas5/LocalTies.lean","line":32,"axioms":null}
+{"name":"LocalCases.okBoth","path":"atlas5/LocalTies.lean","line":37,"axioms":null}
+{"name":"LocalCases.notBoth","path":"atlas5/LocalTies.lean","line":40,"axioms":null}
+{"name":"LocalCases.approxBoth","path":"atlas5/LocalTies.lean","line":44,"axioms":null}
+{"name":"LocalCases.noGram","path":"atlas5/LocalTies.lean","line":53,"axioms":null}
+{"name":"LocalCases.weakOfStrict","path":"atlas5/LocalWorlds.lean","line":9,"axioms":null}
+{"name":"LocalCases.legal","path":"atlas5/LocalWorlds.lean","line":12,"axioms":null}
+{"name":"LocalCases.far","path":"atlas5/LocalWorlds.lean","line":18,"axioms":null}
+{"name":"LocalCases.closeBy","path":"atlas5/LocalWorlds.lean","line":24,"axioms":null}
+{"name":"LocalCases.row0000","path":"atlas5/LocalWorlds.lean","line":29,"axioms":null}
+{"name":"LocalCases.row0010","path":"atlas5/LocalWorlds.lean","line":31,"axioms":null}
+{"name":"LocalCases.row0100","path":"atlas5/LocalWorlds.lean","line":33,"axioms":null}
+{"name":"LocalCases.row0110","path":"atlas5/LocalWorlds.lean","line":36,"axioms":null}
+{"name":"LocalCases.row0111","path":"atlas5/LocalWorlds.lean","line":39,"axioms":null}
+{"name":"LocalCases.row1000","path":"atlas5/LocalWorlds.lean","line":41,"axioms":null}
+{"name":"LocalCases.row1010","path":"atlas5/LocalWorlds.lean","line":45,"axioms":null}
+{"name":"LocalCases.row1111","path":"atlas5/LocalWorlds.lean","line":48,"axioms":null}
+{"name":"LocalCases.exactly","path":"atlas5/LocalWorlds.lean","line":51,"axioms":null}
+{"name":"LoopProx.regular","path":"atlas5/LoopProx.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.coincide","path":"atlas5/LoopProx.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.prox","path":"atlas5/LoopProx.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.run","path":"atlas5/LoopProx.lean","line":36,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.drift","path":"atlas5/LoopProx.lean","line":42,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.gap","path":"atlas5/LoopProx.lean","line":51,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.alternative","path":"atlas5/LoopProx.lean","line":57,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"LoopProx.stable","path":"atlas5/LoopProx.lean","line":58,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MaxGap.equality","path":"atlas5/MaxGap.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MaxGap.tests","path":"atlas5/MaxGap.lean","line":28,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MaxGap.pair","path":"atlas5/MaxGap.lean","line":39,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MaxGap.row","path":"atlas5/MaxGap.lean","line":50,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.majority","path":"atlas5/MedianBound.lean","line":10,"axioms":null}
+{"name":"MedianBound.inside","path":"atlas5/MedianBound.lean","line":27,"axioms":null}
+{"name":"MedianBound.tail","path":"atlas5/MedianBound.lean","line":48,"axioms":null}
+{"name":"MedianBound.criterion","path":"atlas5/MedianBreak.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.family","path":"atlas5/MedianBreak.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.witness","path":"atlas5/MedianBreak.lean","line":25,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.split","path":"atlas5/MedianForward.lean","line":6,"axioms":null}
+{"name":"MedianBound.common","path":"atlas5/MedianForward.lean","line":8,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.same","path":"atlas5/MedianRate.lean","line":11,"axioms":null}
+{"name":"MedianBound.fibre","path":"atlas5/MedianRate.lean","line":13,"axioms":null}
+{"name":"MedianBound.error","path":"atlas5/MedianRate.lean","line":26,"axioms":null}
+{"name":"MedianBound.necessaryBest","path":"atlas5/MedianRate.lean","line":29,"axioms":null}
+{"name":"MedianBound.focus","path":"atlas5/MedianRate.lean","line":44,"axioms":null}
+{"name":"MedianBound.recover","path":"atlas5/MedianRate.lean","line":47,"axioms":null}
+{"name":"MedianBound.attain","path":"atlas5/MedianSharp.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.sharp","path":"atlas5/MedianSharp.lean","line":16,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MedianBound.gap","path":"atlas5/MedianSharp.lean","line":36,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MergeSupport.sufficient","path":"atlas5/MergeSupport.lean","line":12,"axioms":null}
+{"name":"MergeSupport.necessary","path":"atlas5/MergeSupport.lean","line":23,"axioms":null}
+{"name":"MergeSupport.common","path":"atlas5/MergeSupport.lean","line":41,"axioms":null}
+{"name":"MergeSupport.separate","path":"atlas5/MergeSupport.lean","line":44,"axioms":null}
+{"name":"Mesh.trapped","path":"atlas5/MeshFail.lean","line":11,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.positive","path":"atlas5/MeshFail.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.reversed","path":"atlas5/MeshFail.lean","line":23,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.wrongDimension","path":"atlas5/MeshFail.lean","line":35,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.absolute","path":"atlas5/MeshFail.lean","line":48,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.small","path":"atlas5/MeshMoment.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.moment","path":"atlas5/MeshMoment.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.peak","path":"atlas5/MeshPlane.lean","line":10,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.hits","path":"atlas5/MeshPlane.lean","line":28,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.energy","path":"atlas5/MeshPlane.lean","line":41,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.charge","path":"atlas5/MeshPlane.lean","line":46,"axioms":null}
+{"name":"Mesh.budget","path":"atlas5/MeshPlane.lean","line":53,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.mean","path":"atlas5/MeshWidth.lean","line":13,"axioms":null}
+{"name":"Mesh.coordinates","path":"atlas5/MeshWidth.lean","line":19,"axioms":null}
+{"name":"Mesh.wide","path":"atlas5/MeshWidth.lean","line":24,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mesh.thin","path":"atlas5/MeshWidth.lean","line":40,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"MetricCases.sq","path":"atlas5/MetricCases.lean","line":10,"axioms":null}
+{"name":"MetricCases.cube","path":"atlas5/MetricCases.lean","line":14,"axioms":null}
+{"name":"MetricCases.step1","path":"atlas5/MetricCases.lean","line":33,"axioms":null}
+{"name":"MetricCases.step2","path":"atlas5/MetricCases.lean","line":44,"axioms":null}
+{"name":"MetricCases.exactly","path":"atlas5/MetricCases.lean","line":58,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Mixing.measurableLine","path":"atlas5/MixLine.lean","line":7,"axioms":null}
+{"name":"Mixing.coeff","path":"atlas5/MixLine.lean","line":12,"axioms":null}
+{"name":"Mixing.slope","path":"atlas5/MixLine.lean","line":21,"axioms":null}
+{"name":"Mixing.singular","path":"atlas5/MixLine.lean","line":45,"axioms":null}
+{"name":"Mixing.recover","path":"atlas5/MixRecover.lean","line":11,"axioms":null}
+{"name":"Mixing.restore","path":"atlas5/MixRecover.lean","line":20,"axioms":null}
+{"name":"Mixing.common","path":"atlas5/MixRecover.lean","line":36,"axioms":null}
+{"name":"Mixing.flat","path":"atlas5/Mixing.lean","line":13,"axioms":null}
+{"name":"Mixing.continuous","path":"atlas5/Mixing.lean","line":25,"axioms":null}
+{"name":"Mixing.active","path":"atlas5/Mixing.lean","line":30,"axioms":null}
+{"name":"Mixing.eq","path":"atlas5/Mixing.lean","line":35,"axioms":null}
+{"name":"Mixing.subset","path":"atlas5/Mixing.lean","line":38,"axioms":null}
+{"name":"Mixing.preserve","path":"atlas5/Mixing.lean","line":50,"axioms":null}
+{"name":"Mixing.single","path":"atlas5/Mixing.lean","line":70,"axioms":null}
+{"name":"Pullback.liftsFirm","path":"atlas5/NativeMetric.lean","line":18,"axioms":null}
+{"name":"Pullback.liftsLip","path":"atlas5/NativeMetric.lean","line":26,"axioms":null}
+{"name":"Pullback.test","path":"atlas5/NativeMetric.lean","line":32,"axioms":null}
+{"name":"Pullback.testBound","path":"atlas5/NativeMetric.lean","line":38,"axioms":null}
+{"name":"Pullback.tests","path":"atlas5/NativeMetric.lean","line":46,"axioms":null}
+{"name":"Pullback.uniformRatio","path":"atlas5/NativeMetric.lean","line":48,"axioms":null}
+{"name":"Pullback.ratioUniform","path":"atlas5/NativeMetric.lean","line":53,"axioms":null}
+{"name":"Pullback.tight","path":"atlas5/NativeMetric.lean","line":66,"axioms":null}
+{"name":"Pullback.boundShort","path":"atlas5/NativeMetric.lean","line":72,"axioms":null}
+{"name":"Pullback.native","path":"atlas5/NativeMetric.lean","line":78,"axioms":null}
+{"name":"Pullback.genuine","path":"atlas5/NativeMetric.lean","line":85,"axioms":null}
+{"name":"Pullback.fromRange","path":"atlas5/NativeMetric.lean","line":94,"axioms":null}
+{"name":"Pullback.metric","path":"atlas5/NativeMetric.lean","line":104,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Pullback.product","path":"atlas5/NativeMetric.lean","line":109,"axioms":null}
+{"name":"Pullback.sharp","path":"atlas5/NativeMetric.lean","line":111,"axioms":null}
+{"name":"Pullback.allNative","path":"atlas5/NativeMetric.lean","line":113,"axioms":null}
+{"name":"Pullback.isotropy","path":"atlas5/NativeMetric.lean","line":114,"axioms":null}
+{"name":"Pullback.subsystem","path":"atlas5/NativeMetric.lean","line":115,"axioms":null}
+{"name":"NeighborMass.common","path":"atlas5/NeighborBridge.lean","line":8,"axioms":null}
+{"name":"NeighborMass.recover","path":"atlas5/NeighborBridge.lean","line":25,"axioms":null}
+{"name":"NeighborMass.count","path":"atlas5/NeighborMass.lean","line":13,"axioms":null}
+{"name":"NeighborMass.lift","path":"atlas5/NeighborMass.lean","line":23,"axioms":null}
+{"name":"NeighborMass.total","path":"atlas5/NeighborNorm.lean","line":10,"axioms":null}
+{"name":"NeighborMass.upper","path":"atlas5/NeighborNorm.lean","line":16,"axioms":null}
+{"name":"NeighborMass.charged","path":"atlas5/NeighborNorm.lean","line":22,"axioms":null}
+{"name":"NeighborMass.rip","path":"atlas5/NeighborNorm.lean","line":33,"axioms":null}
+{"name":"TensorTail.derivative","path":"atlas5/NoFlip.lean","line":12,"axioms":null}
+{"name":"TensorTail.longBound","path":"atlas5/NoFlip.lean","line":20,"axioms":null}
+{"name":"TensorTail.longOk","path":"atlas5/NoFlip.lean","line":36,"axioms":null}
+{"name":"TensorTail.closed","path":"atlas5/NoFlip.lean","line":44,"axioms":null}
+{"name":"TensorTail.noFlip","path":"atlas5/NoFlip.lean","line":58,"axioms":null}
+{"name":"TensorTail.skewCenter","path":"atlas5/NoProduct.lean","line":25,"axioms":null}
+{"name":"TensorTail.r1","path":"atlas5/NoProduct.lean","line":34,"axioms":null}
+{"name":"TensorTail.r2","path":"atlas5/NoProduct.lean","line":41,"axioms":null}
+{"name":"TensorTail.noninc","path":"atlas5/NoProduct.lean","line":47,"axioms":null}
+{"name":"TensorTail.small","path":"atlas5/NoProduct.lean","line":50,"axioms":null}
+{"name":"TensorTail.reflect","path":"atlas5/NoProduct.lean","line":68,"axioms":null}
+{"name":"TensorTail.noProduct","path":"atlas5/NoProduct.lean","line":74,"axioms":null}
+{"name":"NoiseEdge.chance","path":"atlas5/NoiseEdge.lean","line":11,"axioms":null}
+{"name":"NoiseEdge.decoder","path":"atlas5/NoiseEdge.lean","line":32,"axioms":null}
+{"name":"NoiseEdge.attain","path":"atlas5/NoiseEdge.lean","line":37,"axioms":null}
+{"name":"NoiseEdge.collision","path":"atlas5/NoiseEdge.lean","line":57,"axioms":null}
+{"name":"NoiseEdge.sharp","path":"atlas5/NoiseEdge.lean","line":69,"axioms":null}
+{"name":"NullRisk.force","path":"atlas5/NullRisk.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"NullRisk.worst","path":"atlas5/NullRisk.lean","line":31,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"NullRisk.denom","path":"atlas5/NullRisk.lean","line":41,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"NullRisk.nonzeroKernel","path":"atlas5/NullRisk.lean","line":43,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"NullRisk.common","path":"atlas5/NullRisk.lean","line":50,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OneColumn.compress","path":"atlas5/OneColumn.lean","line":14,"axioms":null}
+{"name":"OneColumn.scalar","path":"atlas5/OneColumn.lean","line":28,"axioms":null}
+{"name":"OneColumn.minimizer","path":"atlas5/OneColumn.lean","line":42,"axioms":null}
+{"name":"OneColumn.zero","path":"atlas5/OneColumn.lean","line":48,"axioms":null}
+{"name":"OneColumn.fixed","path":"atlas5/OneColumn.lean","line":61,"axioms":null}
+{"name":"OneColumn.uniqueSupport","path":"atlas5/OneColumn.lean","line":73,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OneColumn.realized","path":"atlas5/OneColumn.lean","line":77,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OrderOne.singleton","path":"atlas5/OrderOne.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OrderOne.optimum","path":"atlas5/OrderOne.lean","line":17,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OrderOne.dantzig","path":"atlas5/OrderOne.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OrderOne.violation","path":"atlas5/OrderOne.lean","line":25,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"OrderOne.noSelector","path":"atlas5/OrderOne.lean","line":29,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.sharp","path":"atlas5/PairScale.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.equal","path":"atlas5/PairScale.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.normalized","path":"atlas5/PairScale.lean","line":24,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.angle","path":"atlas5/PairScale.lean","line":40,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.facts","path":"atlas5/PairScale.lean","line":86,"axioms":null}
+{"name":"PairScale.distances","path":"atlas5/PairScale.lean","line":89,"axioms":null}
+{"name":"PairScale.gap","path":"atlas5/PairScale.lean","line":93,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.cosine","path":"atlas5/PairScale.lean","line":98,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.ends","path":"atlas5/PairScale.lean","line":105,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.explicit","path":"atlas5/PairScale.lean","line":123,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PairScale.family","path":"atlas5/PairScale.lean","line":127,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Paper5.upper","path":"atlas5/Paper5.lean","line":123,"axioms":null}
+{"name":"Paper5.total0","path":"atlas5/Paper5.lean","line":167,"axioms":null}
+{"name":"Paper5.perPaper0","path":"atlas5/Paper5.lean","line":168,"axioms":null}
+{"name":"Paper5.lower0","path":"atlas5/Paper5.lean","line":169,"axioms":null}
+{"name":"Paper5.total1","path":"atlas5/Paper5.lean","line":217,"axioms":null}
+{"name":"Paper5.perPaper1","path":"atlas5/Paper5.lean","line":218,"axioms":null}
+{"name":"Paper5.lower1","path":"atlas5/Paper5.lean","line":219,"axioms":null}
+{"name":"Paper5.total2","path":"atlas5/Paper5.lean","line":267,"axioms":null}
+{"name":"Paper5.perPaper2","path":"atlas5/Paper5.lean","line":268,"axioms":null}
+{"name":"Paper5.lower2","path":"atlas5/Paper5.lean","line":269,"axioms":null}
+{"name":"Paper5.total3","path":"atlas5/Paper5.lean","line":317,"axioms":null}
+{"name":"Paper5.perPaper3","path":"atlas5/Paper5.lean","line":318,"axioms":null}
+{"name":"Paper5.lower3","path":"atlas5/Paper5.lean","line":319,"axioms":null}
+{"name":"Paper5.total4","path":"atlas5/Paper5.lean","line":367,"axioms":null}
+{"name":"Paper5.perPaper4","path":"atlas5/Paper5.lean","line":368,"axioms":null}
+{"name":"Paper5.lower4","path":"atlas5/Paper5.lean","line":369,"axioms":null}
+{"name":"Paper5.total5","path":"atlas5/Paper5.lean","line":417,"axioms":null}
+{"name":"Paper5.perPaper5","path":"atlas5/Paper5.lean","line":418,"axioms":null}
+{"name":"Paper5.lower5","path":"atlas5/Paper5.lean","line":419,"axioms":null}
+{"name":"Paper5.total6","path":"atlas5/Paper5.lean","line":467,"axioms":null}
+{"name":"Paper5.perPaper6","path":"atlas5/Paper5.lean","line":468,"axioms":null}
+{"name":"Paper5.lower6","path":"atlas5/Paper5.lean","line":469,"axioms":null}
+{"name":"Paper5.essential","path":"atlas5/Paper5.lean","line":473,"axioms":null}
+{"name":"PatchMetric.adjoint","path":"atlas5/PatchMetric.lean","line":40,"axioms":null}
+{"name":"PatchMetric.count","path":"atlas5/PatchMetric.lean","line":43,"axioms":null}
+{"name":"PatchMetric.left","path":"atlas5/PatchMetric.lean","line":46,"axioms":null}
+{"name":"PatchMetric.exact","path":"atlas5/PatchMetric.lean","line":49,"axioms":null}
+{"name":"PatchMetric.gap","path":"atlas5/PatchMetric.lean","line":52,"axioms":null}
+{"name":"PatchMetric.shrink","path":"atlas5/PatchMetric.lean","line":56,"axioms":null}
+{"name":"PatchMetric.preserve","path":"atlas5/PatchMetric.lean","line":61,"axioms":null}
+{"name":"PatchMetric.witness","path":"atlas5/PatchMetric.lean","line":79,"axioms":null}
+{"name":"PatchMetric.fails","path":"atlas5/PatchMetric.lean","line":84,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Pivot.positive","path":"atlas5/Pivot.lean","line":14,"axioms":null}
+{"name":"Pivot.shift","path":"atlas5/Pivot.lean","line":21,"axioms":null}
+{"name":"Pivot.peel","path":"atlas5/Pivot.lean","line":34,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PivotCases.lower","path":"atlas5/PivotCases.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PivotCases.uniform","path":"atlas5/PivotCases.lean","line":22,"axioms":null}
+{"name":"PivotCases.fails","path":"atlas5/PivotCases.lean","line":25,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PivotCases.missing","path":"atlas5/PivotCases.lean","line":34,"axioms":null}
+{"name":"PivotCases.explicit","path":"atlas5/PivotCases.lean","line":39,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PivotCases.cannotBound","path":"atlas5/PivotCases.lean","line":48,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Pivot.combine","path":"atlas5/PivotLink.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Pivot.one","path":"atlas5/PivotLink.lean","line":20,"axioms":null}
+{"name":"Pivot.erase","path":"atlas5/PivotLink.lean","line":25,"axioms":null}
+{"name":"Pivot.before","path":"atlas5/PivotLink.lean","line":38,"axioms":null}
+{"name":"Pivot.allWithoutCap","path":"atlas5/PivotLink.lean","line":54,"axioms":null}
+{"name":"Pivot.recover","path":"atlas5/PivotLink.lean","line":61,"axioms":null}
+{"name":"Pivot.joint","path":"atlas5/PivotLink.lean","line":70,"axioms":null}
+{"name":"PivotCases.axesOk","path":"atlas5/PivotProfiles.lean","line":8,"axioms":null}
+{"name":"PivotCases.axesBig","path":"atlas5/PivotProfiles.lean","line":15,"axioms":null}
+{"name":"PivotCases.noPivot","path":"atlas5/PivotProfiles.lean","line":21,"axioms":null}
+{"name":"PivotCases.smaller","path":"atlas5/PivotProfiles.lean","line":26,"axioms":null}
+{"name":"PivotCases.entails","path":"atlas5/PivotProfiles.lean","line":30,"axioms":null}
+{"name":"PivotCases.exactly","path":"atlas5/PivotProfiles.lean","line":35,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.size","path":"atlas5/PolarRows.lean","line":9,"axioms":null}
+{"name":"PolarRows.gap","path":"atlas5/PolarRows.lean","line":11,"axioms":null}
+{"name":"PolarRows.valid","path":"atlas5/PolarRows.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.wrong","path":"atlas5/PolarRows.lean","line":28,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.counter","path":"atlas5/PolarRows.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.normalize","path":"atlas5/PolarRows.lean","line":42,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.split","path":"atlas5/PolarRows.lean","line":61,"axioms":null}
+{"name":"PolarRows.polar","path":"atlas5/PolarRows.lean","line":65,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.equal","path":"atlas5/PolarRows.lean","line":72,"axioms":null}
+{"name":"PolarRows.iff_loss","path":"atlas5/PolarRows.lean","line":86,"axioms":null}
+{"name":"PolarRows.exactRule","path":"atlas5/PolarRows.lean","line":92,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PolarRows.flip","path":"atlas5/PolarRows.lean","line":96,"axioms":null}
+{"name":"PolarRows.unique","path":"atlas5/PolarRows.lean","line":111,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.bounds","path":"atlas5/PositiveGap.lean","line":9,"axioms":null}
+{"name":"PositivePart.fixes","path":"atlas5/PositiveGap.lean","line":20,"axioms":null}
+{"name":"PositivePart.sees","path":"atlas5/PositiveGap.lean","line":25,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.hidden","path":"atlas5/PositiveGap.lean","line":32,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.repair","path":"atlas5/PositiveGap.lean","line":45,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.exampleGap","path":"atlas5/PositiveGap.lean","line":55,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.criterion","path":"atlas5/PositivePart.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.sufficient","path":"atlas5/PositivePart.lean","line":34,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.square","path":"atlas5/PositivePart.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.sandwich","path":"atlas5/PositivePart.lean","line":46,"axioms":null}
+{"name":"PositivePart.block","path":"atlas5/PositivePart.lean","line":50,"axioms":null}
+{"name":"PositivePart.extend","path":"atlas5/PositivePart.lean","line":58,"axioms":null}
+{"name":"PositivePart.build","path":"atlas5/PositivePart.lean","line":70,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PositivePart.back","path":"atlas5/PositivePart.lean","line":79,"axioms":null}
+{"name":"PowerEdge.generalPosition","path":"atlas5/PowerEdge.lean","line":15,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PowerEdge.minimizer","path":"atlas5/PowerEdge.lean","line":28,"axioms":null}
+{"name":"PowerEdge.dense","path":"atlas5/PowerEdge.lean","line":33,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PowerEdge.off","path":"atlas5/PowerEdge.lean","line":41,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PowerEdge.alternative","path":"atlas5/PowerEdge.lean","line":46,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PowerLocal.tangent","path":"atlas5/PowerLocal.lean","line":8,"axioms":null}
+{"name":"PowerLocal.part","path":"atlas5/PowerLocal.lean","line":15,"axioms":null}
+{"name":"PowerLocal.drop","path":"atlas5/PowerLocal.lean","line":43,"axioms":null}
+{"name":"PowerLocal.independent","path":"atlas5/PowerLocal.lean","line":57,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"PowerLocal.cardinal","path":"atlas5/PowerLocal.lean","line":81,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ProjectionBound.evaluate","path":"atlas5/ProjectionBound.lean","line":12,"axioms":null}
+{"name":"ProjectionBound.exhibit","path":"atlas5/ProjectionBound.lean","line":13,"axioms":null}
+{"name":"ProjectionBound.test","path":"atlas5/ProjectionBound.lean","line":24,"axioms":null}
+{"name":"ProjectionBound.minimize","path":"atlas5/ProjectionBound.lean","line":30,"axioms":null}
+{"name":"ProjectionBound.strong","path":"atlas5/ProjectionBound.lean","line":39,"axioms":null}
+{"name":"ProjectionBound.common","path":"atlas5/ProjectionBound.lean","line":51,"axioms":null}
+{"name":"ProjectionBound.lower","path":"atlas5/ProjectionBound.lean","line":59,"axioms":null}
+{"name":"Pullback.onRange","path":"atlas5/Pullback.lean","line":24,"axioms":null}
+{"name":"Pullback.vanish","path":"atlas5/Pullback.lean","line":26,"axioms":null}
+{"name":"Pullback.shortOrth","path":"atlas5/Pullback.lean","line":39,"axioms":null}
+{"name":"Pullback.leastOrth","path":"atlas5/Pullback.lean","line":50,"axioms":null}
+{"name":"Pullback.orthLeast","path":"atlas5/Pullback.lean","line":59,"axioms":null}
+{"name":"Pullback.projection","path":"atlas5/Pullback.lean","line":70,"axioms":null}
+{"name":"Pullback.projected","path":"atlas5/Pullback.lean","line":77,"axioms":null}
+{"name":"Pullback.stable","path":"atlas5/Pullback.lean","line":81,"axioms":null}
+{"name":"Pullback.firm","path":"atlas5/Pullback.lean","line":85,"axioms":null}
+{"name":"Pullback.averaged","path":"atlas5/Pullback.lean","line":91,"axioms":null}
+{"name":"Pullback.firmToLip","path":"atlas5/Pullback.lean","line":98,"axioms":null}
+{"name":"Pullback.probeLip","path":"atlas5/Pullback.lean","line":111,"axioms":null}
+{"name":"Pullback.necessary","path":"atlas5/Pullback.lean","line":118,"axioms":null}
+{"name":"Pullback.equivalent","path":"atlas5/Pullback.lean","line":133,"axioms":null}
+{"name":"Pullback.distance","path":"atlas5/Pullback.lean","line":134,"axioms":null}
+{"name":"Pullback.contract","path":"atlas5/Pullback.lean","line":135,"axioms":null}
+{"name":"Pullback.allFirm","path":"atlas5/Pullback.lean","line":136,"axioms":null}
+{"name":"Pullback.allLip","path":"atlas5/Pullback.lean","line":138,"axioms":null}
+{"name":"RangeCert.factor","path":"atlas5/RangeCert.lean","line":33,"axioms":null}
+{"name":"RangeCert.bounded","path":"atlas5/RangeCert.lean","line":48,"axioms":null}
+{"name":"RangeCert.extend","path":"atlas5/RangeCert.lean","line":54,"axioms":null}
+{"name":"RangeCert.full","path":"atlas5/RangeCert.lean","line":74,"axioms":null}
+{"name":"RangeCert.weighted","path":"atlas5/RangeCost.lean","line":14,"axioms":null}
+{"name":"RangeCert.split","path":"atlas5/RangeCost.lean","line":38,"axioms":null}
+{"name":"RangeCert.weak","path":"atlas5/RangeCost.lean","line":41,"axioms":null}
+{"name":"RangeCert.weakSigns","path":"atlas5/RangeCost.lean","line":61,"axioms":null}
+{"name":"RangeCert.lower","path":"atlas5/RangeCost.lean","line":63,"axioms":null}
+{"name":"RangeCert.positiveRange","path":"atlas5/RangeCost.lean","line":70,"axioms":null}
+{"name":"RangeCert.valid","path":"atlas5/RangeReturn.lean","line":10,"axioms":null}
+{"name":"RangeCert.opposite","path":"atlas5/RangeReturn.lean","line":14,"axioms":null}
+{"name":"RangeCert.vertices","path":"atlas5/RangeReturn.lean","line":34,"axioms":null}
+{"name":"RangeCert.toRatio","path":"atlas5/RangeReturn.lean","line":37,"axioms":null}
+{"name":"RangeCert.equivalent","path":"atlas5/RangeReturn.lean","line":47,"axioms":null}
+{"name":"RangeCert.box","path":"atlas5/RangeReturn.lean","line":49,"axioms":null}
+{"name":"RangeCert.massCost","path":"atlas5/RangeReturn.lean","line":53,"axioms":null}
+{"name":"RangeCert.strict","path":"atlas5/RangeReturn.lean","line":56,"axioms":null}
+{"name":"RangeCert.shared","path":"atlas5/RangeReturn.lean","line":80,"axioms":null}
+{"name":"RangeCert.off","path":"atlas5/RangeReturn.lean","line":90,"axioms":null}
+{"name":"RangeCert.rangeIff","path":"atlas5/RangeReturn.lean","line":95,"axioms":null}
+{"name":"RangeCert.allSigns","path":"atlas5/RangeReturn.lean","line":98,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Truncation.feasible","path":"atlas5/RankDual.lean","line":18,"axioms":null}
+{"name":"Truncation.energy","path":"atlas5/RankDual.lean","line":35,"axioms":null}
+{"name":"Truncation.same","path":"atlas5/RankDual.lean","line":39,"axioms":null}
+{"name":"Truncation.onAxis","path":"atlas5/RankDual.lean","line":47,"axioms":null}
+{"name":"Truncation.estimate","path":"atlas5/RankDual.lean","line":51,"axioms":null}
+{"name":"Truncation.normRule","path":"atlas5/RankDual.lean","line":73,"axioms":null}
+{"name":"Truncation.paired","path":"atlas5/RankDual.lean","line":87,"axioms":null}
+{"name":"Truncation.lower","path":"atlas5/RankDual.lean","line":92,"axioms":null}
+{"name":"Truncation.weaken","path":"atlas5/RankDual.lean","line":100,"axioms":null}
+{"name":"Truncation.upper","path":"atlas5/RankDual.lean","line":103,"axioms":null}
+{"name":"RankInstance.full","path":"atlas5/RankInstance.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RankInstance.row_iff","path":"atlas5/RankInstance.lean","line":49,"axioms":null}
+{"name":"RankInstance.rows","path":"atlas5/RankInstance.lean","line":53,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RankInstance.ranked","path":"atlas5/RankInstance.lean","line":56,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RankInstance.bound","path":"atlas5/RankInstance.lean","line":74,"axioms":null}
+{"name":"RankInstance.one","path":"atlas5/RankInstance.lean","line":124,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RankInstance.two","path":"atlas5/RankInstance.lean","line":128,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RankInstance.boundary","path":"atlas5/RankInstance.lean","line":147,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ReflectionGap.firm","path":"atlas5/ReflectionGap.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ReflectionGap.shrinks","path":"atlas5/ReflectionGap.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ReflectionGap.reverse","path":"atlas5/ReflectionGap.lean","line":16,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"RowDisk.estimate","path":"atlas5/RowDisk.lean","line":8,"axioms":null}
+{"name":"RowDisk.peak","path":"atlas5/RowDisk.lean","line":16,"axioms":null}
+{"name":"RowDisk.common","path":"atlas5/RowDisk.lean","line":20,"axioms":null}
+{"name":"RowDisk.test","path":"atlas5/RowPair.lean","line":13,"axioms":null}
+{"name":"RowDisk.force","path":"atlas5/RowPair.lean","line":15,"axioms":null}
+{"name":"RowDisk.diag","path":"atlas5/RowWitness.lean","line":7,"axioms":null}
+{"name":"RowDisk.necessary","path":"atlas5/RowWitness.lean","line":20,"axioms":null}
+{"name":"SharedRecovery.ident","path":"atlas5/SharedRecovery.lean","line":20,"axioms":null}
+{"name":"SharedRecovery.norm","path":"atlas5/SharedRecovery.lean","line":24,"axioms":null}
+{"name":"SharedRecovery.sign","path":"atlas5/SharedRecovery.lean","line":42,"axioms":null}
+{"name":"SharedRecovery.lowerPowers","path":"atlas5/SharedRecovery.lean","line":45,"axioms":null}
+{"name":"SharedRecovery.weakAtOne","path":"atlas5/SharedRecovery.lean","line":49,"axioms":null}
+{"name":"SharedRecovery.noLoss","path":"atlas5/SharedRecovery.lean","line":52,"axioms":null}
+{"name":"SharpSupport.zero","path":"atlas5/SharpSupport.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SharpSupport.erase","path":"atlas5/SharpSupport.lean","line":17,"axioms":null}
+{"name":"SharpSupport.reverse","path":"atlas5/SharpSupport.lean","line":29,"axioms":null}
+{"name":"SharpSupport.diff","path":"atlas5/SharpSupport.lean","line":39,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SharpSupport.restrict","path":"atlas5/SharpSupport.lean","line":49,"axioms":null}
+{"name":"SharpSupport.common","path":"atlas5/SharpSupport.lean","line":52,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"ShiftPanel.remainder","path":"atlas5/ShiftPanel.lean","line":7,"axioms":null}
+{"name":"ShiftPanel.scalar","path":"atlas5/ShiftPanel.lean","line":11,"axioms":null}
+{"name":"ShiftPanel.mid","path":"atlas5/ShiftPanel.lean","line":30,"axioms":null}
+{"name":"ShiftPanel.full","path":"atlas5/ShiftPanel.lean","line":43,"axioms":null}
+{"name":"ShiftPanel.binary","path":"atlas5/ShiftPanel.lean","line":55,"axioms":null}
+{"name":"ShiftPanel.sharp","path":"atlas5/ShiftPanel.lean","line":66,"axioms":null}
+{"name":"ShiftPanel.common","path":"atlas5/ShiftPanel.lean","line":71,"axioms":null}
+{"name":"Shifted.counter","path":"atlas5/ShiftedTail.lean","line":9,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.low","path":"atlas5/ShiftedTail.lean","line":18,"axioms":null}
+{"name":"Shifted.high","path":"atlas5/ShiftedTail.lean","line":20,"axioms":null}
+{"name":"Shifted.relaxation","path":"atlas5/ShiftedTail.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.pad","path":"atlas5/ShiftedTail.lean","line":26,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.repair","path":"atlas5/ShiftedTail.lean","line":34,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.iso","path":"atlas5/ShiftedTail.lean","line":48,"axioms":null}
+{"name":"Shifted.cap","path":"atlas5/ShiftedTail.lean","line":51,"axioms":null}
+{"name":"Shifted.fixedVector","path":"atlas5/ShiftedTail.lean","line":54,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.basisCounter","path":"atlas5/ShiftedTail.lean","line":68,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SoftClip.relation","path":"atlas5/SoftClip.lean","line":7,"axioms":null}
+{"name":"SoftClip.common","path":"atlas5/SoftClip.lean","line":23,"axioms":null}
+{"name":"SoftClip.outside","path":"atlas5/SoftClip.lean","line":33,"axioms":null}
+{"name":"SoftClip.improvement","path":"atlas5/SoftClip.lean","line":44,"axioms":null}
+{"name":"WeakSpark.use","path":"atlas5/SparkCases.lean","line":7,"axioms":null}
+{"name":"WeakSpark.activate","path":"atlas5/SparkCases.lean","line":17,"axioms":null}
+{"name":"WeakSpark.empty","path":"atlas5/SparkCases.lean","line":35,"axioms":null}
+{"name":"WeakSpark.classification","path":"atlas5/SparkCases.lean","line":39,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WeakSpark.strong","path":"atlas5/SparkCases.lean","line":52,"axioms":null}
+{"name":"WeakSpark.edge","path":"atlas5/SparkCases.lean","line":57,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WeakSpark.boundary","path":"atlas5/SparkCases.lean","line":75,"axioms":null}
+{"name":"WeakSpark.minimal","path":"atlas5/SparkLink.lean","line":8,"axioms":null}
+{"name":"WeakSpark.singleton","path":"atlas5/SparkLink.lean","line":38,"axioms":null}
+{"name":"WeakSpark.anyValue","path":"atlas5/SparkLink.lean","line":40,"axioms":null}
+{"name":"WeakSpark.recover","path":"atlas5/SparkLink.lean","line":44,"axioms":null}
+{"name":"WeakSpark.hamming","path":"atlas5/SparkLink.lean","line":47,"axioms":null}
+{"name":"WeakSpark.nonzeroMeasure","path":"atlas5/SparkLink.lean","line":50,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WeakSpark.toSparsest","path":"atlas5/SparkLink.lean","line":53,"axioms":null}
+{"name":"WeakSpark.price","path":"atlas5/SparkLink.lean","line":59,"axioms":null}
+{"name":"SpikeLaw.mass","path":"atlas5/SpikeLaw.lean","line":8,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.signed","path":"atlas5/SpikeLaw.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.first","path":"atlas5/SpikeLaw.lean","line":15,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.variance","path":"atlas5/SpikeLaw.lean","line":20,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.fourth","path":"atlas5/SpikeLaw.lean","line":25,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.normalize","path":"atlas5/SpikeLaw.lean","line":30,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.many","path":"atlas5/SpikeLaw.lean","line":38,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.chance","path":"atlas5/SpikeLaw.lean","line":45,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.upper","path":"atlas5/SpikeLimit.lean","line":11,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SpikeLaw.vanish","path":"atlas5/SpikeLimit.lean","line":24,"axioms":null}
+{"name":"SpikeLaw.fail","path":"atlas5/SpikeLimit.lean","line":31,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.left","path":"atlas5/SplitRight.lean","line":14,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.preserve","path":"atlas5/SplitRight.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.member","path":"atlas5/SplitRight.lean","line":26,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.right","path":"atlas5/SplitRight.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.total","path":"atlas5/SplitRight.lean","line":58,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SplitRight.budget","path":"atlas5/SplitRight.lean","line":77,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"StageChoice.common","path":"atlas5/StageChoice.lean","line":15,"axioms":null}
+{"name":"StageChoice.criterion","path":"atlas5/StageChoice.lean","line":21,"axioms":null}
+{"name":"StageChoice.leastNecessary","path":"atlas5/StageChoice.lean","line":30,"axioms":null}
+{"name":"StageChoice.failure","path":"atlas5/StageChoice.lean","line":35,"axioms":null}
+{"name":"StageChoice.atMostOne","path":"atlas5/StageChoice.lean","line":42,"axioms":null}
+{"name":"SupportPeak.denominator","path":"atlas5/SupportPeak.lean","line":7,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SupportPeak.product","path":"atlas5/SupportPeak.lean","line":19,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SupportPeak.quotient","path":"atlas5/SupportPeak.lean","line":32,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SupportPeak.margin","path":"atlas5/SupportPeak.lean","line":35,"axioms":null}
+{"name":"SupportPeak.separation","path":"atlas5/SupportPeak.lean","line":47,"axioms":null}
+{"name":"SupportPeak.atZero","path":"atlas5/SupportPeak.lean","line":62,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SupportPeak.sharpen","path":"atlas5/SupportPeak.lean","line":65,"axioms":null}
+{"name":"SupportPeak.first","path":"atlas5/SupportPeak.lean","line":75,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"SupportPeak.thresholds","path":"atlas5/SupportPeak.lean","line":82,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TailRepair.corr","path":"atlas5/TailRepair.lean","line":9,"axioms":null}
+{"name":"TailRepair.forward","path":"atlas5/TailRepair.lean","line":18,"axioms":null}
+{"name":"TailRepair.backward","path":"atlas5/TailRepair.lean","line":31,"axioms":null}
+{"name":"TailRepair.constants","path":"atlas5/TailRepair.lean","line":51,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TailRepair.quarter","path":"atlas5/TailRepair.lean","line":60,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Shifted.onb","path":"atlas5/TailSample.lean","line":12,"axioms":null}
+{"name":"Shifted.projW","path":"atlas5/TailSample.lean","line":16,"axioms":null}
+{"name":"Shifted.concrete","path":"atlas5/TailSample.lean","line":23,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TensorTail.amplify","path":"atlas5/TensorTail.lean","line":8,"axioms":null}
+{"name":"TensorTail.remove","path":"atlas5/TensorTail.lean","line":41,"axioms":null}
+{"name":"TensorTail.iffBoth","path":"atlas5/TensorTail.lean","line":59,"axioms":null}
+{"name":"TensorTail.iffExp","path":"atlas5/TensorTail.lean","line":61,"axioms":null}
+{"name":"Noise.tight","path":"atlas5/TightNoise.lean","line":11,"axioms":null}
+{"name":"Noise.overlap","path":"atlas5/TightNoise.lean","line":26,"axioms":null}
+{"name":"Noise.chooseApprox","path":"atlas5/TightNoise.lean","line":36,"axioms":null}
+{"name":"TinyWindow.boundary","path":"atlas5/TinyWindow.lean","line":8,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TinyWindow.first","path":"atlas5/TinyWindow.lean","line":12,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TinyWindow.second","path":"atlas5/TinyWindow.lean","line":13,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"TinyWindow.collision","path":"atlas5/TinyWindow.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"Truncation.lowerErr","path":"atlas5/TruncatedFit.lean","line":16,"axioms":null}
+{"name":"Truncation.optimum","path":"atlas5/TruncatedFit.lean","line":30,"axioms":null}
+{"name":"Truncation.saturation","path":"atlas5/TruncatedFit.lean","line":45,"axioms":null}
+{"name":"Truncation.equality","path":"atlas5/TruncatedFit.lean","line":69,"axioms":null}
+{"name":"Truncation.distance","path":"atlas5/TruncatedFit.lean","line":79,"axioms":null}
+{"name":"WeakSpark.positive","path":"atlas5/WeakSpark.lean","line":14,"axioms":null}
+{"name":"WeakSpark.decompose","path":"atlas5/WeakSpark.lean","line":18,"axioms":null}
+{"name":"WeakSpark.necessity","path":"atlas5/WeakSpark.lean","line":41,"axioms":null}
+{"name":"WeakSpark.distinguish","path":"atlas5/WeakSpark.lean","line":47,"axioms":null}
+{"name":"WeakSpark.conclude","path":"atlas5/WeakSpark.lean","line":60,"axioms":null}
+{"name":"WeakSpark.criterion","path":"atlas5/WeakSpark.lean","line":67,"axioms":null}
+{"name":"WeakSpark.remove","path":"atlas5/WeakSpark.lean","line":71,"axioms":null}
+{"name":"WeakSpark.supportBasis","path":"atlas5/WeakSpark.lean","line":73,"axioms":null}
+{"name":"WeakSpark.exclude","path":"atlas5/WeakSpark.lean","line":77,"axioms":null}
+{"name":"WeakSpark.restore","path":"atlas5/WeakSpark.lean","line":103,"axioms":null}
+{"name":"WeakSpark.raw","path":"atlas5/WeakSpark.lean","line":111,"axioms":null}
+{"name":"WidthCap.space","path":"atlas5/WidthCap.lean","line":7,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.bounded","path":"atlas5/WidthCap.lean","line":16,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.large","path":"atlas5/WidthCap.lean","line":22,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.impossible","path":"atlas5/WidthCap.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.near","path":"atlas5/WidthEvent.lean","line":11,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.cap","path":"atlas5/WidthEvent.lean","line":31,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.failure","path":"atlas5/WidthEvent.lean","line":56,"axioms":null}
+{"name":"WidthCap.miss","path":"atlas5/WidthRecovery.lean","line":8,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.dim","path":"atlas5/WidthRecovery.lean","line":29,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.sparse","path":"atlas5/WidthRecovery.lean","line":34,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.recovery","path":"atlas5/WidthRecovery.lean","line":45,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.threshold","path":"atlas5/WidthScale.lean","line":6,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.exponent","path":"atlas5/WidthScale.lean","line":18,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.choose","path":"atlas5/WidthScale.lean","line":37,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.same","path":"atlas5/WidthScale.lean","line":63,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"WidthCap.incompatible","path":"atlas5/WidthScale.lean","line":71,"axioms":"propext, Classical.choice, Quot.sound"}
+{"name":"CompleteEight.legal","path":"atlas6/JointAlgorithm.lean","line":19,"axioms":null}
+{"name":"CompleteEight.more","path":"atlas6/JointAlgorithm.lean","line":22,"axioms":null}
+{"name":"CompleteEight.least","path":"atlas6/JointAlgorithm.lean","line":25,"axioms":null}
+{"name":"CompleteEight.algorithm","path":"atlas6/JointAlgorithm.lean","line":66,"axioms":null}
+{"name":"CompleteEight.Boundary.fit","path":"atlas6/JointBoundary.lean","line":13,"axioms":null}
+{"name":"CompleteEight.Boundary.sharp","path":"atlas6/JointBoundary.lean","line":39,"axioms":null}
+{"name":"CompleteEight.Boundary.failure","path":"atlas6/JointBoundary.lean","line":48,"axioms":null}
+{"name":"CompleteEight.complete","path":"atlas6/JointComplete.lean","line":8,"axioms":null}
+{"name":"CompleteEight.sound","path":"atlas6/JointLaw.lean","line":24,"axioms":null}
+{"name":"CompleteEight.emptySize","path":"atlas6/JointLaw.lean","line":31,"axioms":null}
+{"name":"CompleteEight.emptyGram","path":"atlas6/JointLaw.lean","line":32,"axioms":null}
+{"name":"CompleteEight.emptyStrict","path":"atlas6/JointLaw.lean","line":38,"axioms":null}
+{"name":"CompleteEight.easy","path":"atlas6/JointLaw.lean","line":46,"axioms":null}
+{"name":"CompleteEight.equalCols","path":"atlas6/JointLaw.lean","line":55,"axioms":null}
+{"name":"CompleteEight.collide","path":"atlas6/JointLaw.lean","line":71,"axioms":null}
+{"name":"CompleteEight.vanish","path":"atlas6/JointLaw.lean","line":81,"axioms":null}
+{"name":"CompleteEight.inside","path":"atlas6/JointLift.lean","line":9,"axioms":null}
+{"name":"CompleteEight.lift","path":"atlas6/JointLift.lean","line":25,"axioms":null}
+{"name":"CompleteEight.bridge","path":"atlas6/JointLift.lean","line":57,"axioms":null}
+{"name":"CompleteEight.Long.members","path":"atlas6/JointLong.lean","line":17,"axioms":null}
+{"name":"CompleteEight.Long.small","path":"atlas6/JointLong.lean","line":18,"axioms":null}
+{"name":"CompleteEight.Long.injective","path":"atlas6/JointLong.lean","line":19,"axioms":null}
+{"name":"CompleteEight.Long.lost","path":"atlas6/JointLong.lean","line":40,"axioms":null}
+{"name":"CompleteEight.Long.approx","path":"atlas6/JointLong.lean","line":49,"axioms":null}
+{"name":"CompleteEight.nineCover","path":"atlas6/JointNine.lean","line":7,"axioms":null}
+{"name":"CompleteEight.onlyNine","path":"atlas6/JointNine.lean","line":142,"axioms":null}
+{"name":"CompleteEight.example1","path":"atlas6/JointProfiles.lean","line":11,"axioms":null}
+{"name":"CompleteEight.example2","path":"atlas6/JointProfiles.lean","line":24,"axioms":null}
+{"name":"CompleteEight.example3","path":"atlas6/JointProfiles.lean","line":41,"axioms":null}
+{"name":"CompleteEight.example4","path":"atlas6/JointProfiles.lean","line":55,"axioms":null}
+{"name":"CompleteEight.example5","path":"atlas6/JointProfiles.lean","line":69,"axioms":null}
+{"name":"CompleteEight.example6","path":"atlas6/JointProfiles.lean","line":82,"axioms":null}
+{"name":"CompleteEight.example7","path":"atlas6/JointProfiles.lean","line":97,"axioms":null}
+{"name":"CompleteEight.example8","path":"atlas6/JointProfiles.lean","line":113,"axioms":null}
+{"name":"CompleteEight.example9","path":"atlas6/JointProfiles.lean","line":127,"axioms":null}
+{"name":"CompleteEight.required","path":"atlas6/JointRequired.lean","line":7,"axioms":null}
+{"name":"CompleteEight.lowerBound","path":"atlas6/JointRequired.lean","line":113,"axioms":null}
+{"name":"CompleteEight.Short.members","path":"atlas6/JointShort.lean","line":16,"axioms":null}
+{"name":"CompleteEight.Short.small","path":"atlas6/JointShort.lean","line":17,"axioms":null}
+{"name":"CompleteEight.Short.zero","path":"atlas6/JointShort.lean","line":18,"axioms":null}
+{"name":"CompleteEight.Short.inj","path":"atlas6/JointShort.lean","line":35,"axioms":null}
+{"name":"CompleteEight.Short.allweak","path":"atlas6/JointShort.lean","line":40,"axioms":null}
+{"name":"CompleteEight.Short.fails","path":"atlas6/JointShort.lean","line":45,"axioms":null}
+{"name":"CompleteEight.Short.lost","path":"atlas6/JointShort.lean","line":52,"axioms":null}
+{"name":"CompleteEight.Short.gram","path":"atlas6/JointShort.lean","line":59,"axioms":null}
+{"name":"CompleteEight.count","path":"atlas6/JointTests.lean","line":16,"axioms":null}
+{"name":"CompleteEight.force","path":"atlas6/JointTests.lean","line":17,"axioms":null}
+{"name":"CompleteEight.lawOf","path":"atlas6/JointTests.lean","line":33,"axioms":null}
+{"name":"CompleteEight.Tie.members","path":"atlas6/JointTie.lean","line":17,"axioms":null}
+{"name":"CompleteEight.Tie.small","path":"atlas6/JointTie.lean","line":18,"axioms":null}
+{"name":"CompleteEight.Tie.injective","path":"atlas6/JointTie.lean","line":19,"axioms":null}
+{"name":"CompleteEight.Tie.tied","path":"atlas6/JointTie.lean","line":40,"axioms":null}
+{"name":"CompleteEight.Tie.least","path":"atlas6/JointTie.lean","line":51,"axioms":null}
+{"name":"CompleteEight.Tie.approx","path":"atlas6/JointTie.lean","line":59,"axioms":null}
+{"name":"Circuit.a","path":"full/Audit.lean","line":24,"axioms":null}
+{"name":"Circuit.b","path":"full/Audit.lean","line":26,"axioms":null}
+{"name":"Circuit.c","path":"full/Audit.lean","line":28,"axioms":null}
+{"name":"Circuit.d","path":"full/Audit.lean","line":30,"axioms":null}
+{"name":"Circuit.eRule","path":"full/Audit.lean","line":32,"axioms":null}
+{"name":"Circuit.f","path":"full/Audit.lean","line":34,"axioms":null}
+{"name":"Circuit.g","path":"full/Audit.lean","line":37,"axioms":null}
+{"name":"Zero.a","path":"full/Audit.lean","line":45,"axioms":null}
+{"name":"Zero.b","path":"full/Audit.lean","line":46,"axioms":null}
+{"name":"Recon.a","path":"full/Audit.lean","line":54,"axioms":null}
+{"name":"Robust.weak","path":"full/Audit.lean","line":63,"axioms":null}
+{"name":"Blocks.mem","path":"full/Blocks.lean","line":16,"axioms":null}
+{"name":"Blocks.split","path":"full/Blocks.lean","line":18,"axioms":null}
+{"name":"Blocks.spark","path":"full/Blocks.lean","line":43,"axioms":null}
+{"name":"Blocks.decoder","path":"full/Blocks.lean","line":63,"axioms":null}
+{"name":"Descent.expansion","path":"full/Descent.lean","line":15,"axioms":null}
+{"name":"Descent.recovery_descent","path":"full/Descent.lean","line":41,"axioms":null}
+{"name":"Descent.majorize","path":"full/Descent.lean","line":56,"axioms":null}
+{"name":"Descent.from_sandwich","path":"full/Descent.lean","line":64,"axioms":null}
+{"name":"Descent.upper_only","path":"full/Descent.lean","line":71,"axioms":null}
+{"name":"Descent.polar","path":"full/Descent.lean","line":93,"axioms":null}
+{"name":"Descent.disjoint_unit","path":"full/Descent.lean","line":114,"axioms":null}
+{"name":"Isometry.nested","path":"full/Isometry.lean","line":17,"axioms":null}
+{"name":"Isometry.monotone_constant","path":"full/Isometry.lean","line":20,"axioms":null}
+{"name":"Isometry.coherence_bound","path":"full/Isometry.lean","line":24,"axioms":null}
+{"name":"Isometry.order_two","path":"full/Isometry.lean","line":65,"axioms":null}
+{"name":"Proximal.of_cert","path":"full/Proximal.lean","line":17,"axioms":null}
+{"name":"Proximal.ordered_iff","path":"full/Proximal.lean","line":21,"axioms":null}
+{"name":"Proximal.firm_iff","path":"full/Proximal.lean","line":30,"axioms":null}
+{"name":"Proximal.reflect_iff","path":"full/Proximal.lean","line":45,"axioms":null}
+{"name":"Proximal.fixes","path":"full/Proximal.lean","line":54,"axioms":null}
+{"name":"Proximal.shrinks","path":"full/Proximal.lean","line":62,"axioms":null}
+{"name":"Proximal.scalar","path":"full/Proximal.lean","line":75,"axioms":null}
+{"name":"Proximal.separate","path":"full/Proximal.lean","line":82,"axioms":null}
+{"name":"Proximal.basis","path":"full/Proximal.lean","line":97,"axioms":null}
+{"name":"Stability.fiber","path":"full/Stability.lean","line":15,"axioms":null}
+{"name":"Stability.middle","path":"full/Stability.lean","line":27,"axioms":null}
+{"name":"Stability.exists_best","path":"full/Stability.lean","line":33,"axioms":null}
+{"name":"Stability.opt_shift","path":"full/Stability.lean","line":46,"axioms":null}
+{"name":"Stability.attained","path":"full/Stability.lean","line":56,"axioms":null}
+{"name":"Stability.tail","path":"full/Stability.lean","line":62,"axioms":null}
+{"name":"Stability.error","path":"full/Stability.lean","line":90,"axioms":null}
+{"name":"Stability.all_minimizers","path":"full/Stability.lean","line":93,"axioms":null}
+{"name":"Stability.fixed_reverse_fails","path":"full/Stability.lean","line":102,"axioms":null}
+{"name":"Stability.sharp","path":"full/Stability.lean","line":111,"axioms":null}
+{"name":"Stability.separator","path":"full/Stability.lean","line":122,"axioms":null}
+{"name":"Uniform.nonneg","path":"full/Uniform.lean","line":18,"axioms":null}
+{"name":"Uniform.split","path":"full/Uniform.lean","line":19,"axioms":null}
+{"name":"Uniform.forward","path":"full/Uniform.lean","line":22,"axioms":null}
+{"name":"Uniform.witness","path":"full/Uniform.lean","line":40,"axioms":null}
+{"name":"Uniform.reverse","path":"full/Uniform.lean","line":74,"axioms":null}
+{"name":"Uniform.repaired","path":"full/Uniform.lean","line":86,"axioms":null}
+{"name":"Chain.signRule","path":"round1/Chain.lean","line":18,"axioms":null}
+{"name":"Chain.uniqueRule","path":"round1/Chain.lean","line":21,"axioms":null}
+{"name":"Chain.countRule","path":"round1/Chain.lean","line":23,"axioms":null}
+{"name":"Chain.injectRule","path":"round1/Chain.lean","line":24,"axioms":null}
+{"name":"Chain.sparkRule","path":"round1/Chain.lean","line":25,"axioms":null}
+{"name":"Chain.decoderRule","path":"round1/Chain.lean","line":27,"axioms":null}
+{"name":"Chain.not_converse","path":"round1/Chain.lean","line":29,"axioms":null}
+{"name":"Cross.count_iff","path":"round1/Cross.lean","line":12,"axioms":null}
+{"name":"Cross.count_free","path":"round1/Cross.lean","line":29,"axioms":null}
+{"name":"Cross.count_identifies","path":"round1/Cross.lean","line":35,"axioms":null}
+{"name":"Cross.boundary","path":"round1/Cross.lean","line":68,"axioms":null}
+{"name":"Positive.restricted_of_free","path":"round1/Nonnegative.lean","line":26,"axioms":null}
+{"name":"Positive.restricted_iff_determined","path":"round1/Nonnegative.lean","line":30,"axioms":null}
+{"name":"Positive.determined_iff_escapes","path":"round1/Nonnegative.lean","line":47,"axioms":null}
+{"name":"Positive.free_iff_signedGap","path":"round1/Nonnegative.lean","line":72,"axioms":null}
+{"name":"Positive.escapes_to_gap","path":"round1/Nonnegative.lean","line":108,"axioms":null}
+{"name":"Positive.bridge","path":"round1/Nonnegative.lean","line":119,"axioms":null}
+{"name":"Positive.separation","path":"round1/Nonnegative.lean","line":134,"axioms":null}
+{"name":"Sparse.mem","path":"round1/Sparse.lean","line":16,"axioms":null}
+{"name":"Sparse.split","path":"round1/Sparse.lean","line":18,"axioms":null}
+{"name":"Sparse.spark","path":"round1/Sparse.lean","line":43,"axioms":null}
+{"name":"Sparse.decoder","path":"round1/Sparse.lean","line":63,"axioms":null}
+{"name":"Truncated.lower","path":"round1/Truncated.lean","line":20,"axioms":null}
+{"name":"Truncated.attained","path":"round1/Truncated.lean","line":36,"axioms":null}
+{"name":"Truncated.exact","path":"round1/Truncated.lean","line":59,"axioms":null}
+{"name":"Truncated.margin","path":"round1/Truncated.lean","line":77,"axioms":null}
+{"name":"SourceRisk.highCost","path":"sensitivity/Frontier.lean","line":9,"axioms":null}
+{"name":"SourceRisk.cap","path":"sensitivity/Frontier.lean","line":10,"axioms":null}
+{"name":"SourceRisk.alt","path":"sensitivity/Frontier.lean","line":12,"axioms":null}
+{"name":"SourceRisk.marked","path":"sensitivity/Frontier.lean","line":17,"axioms":null}
+{"name":"SourceRisk.budget","path":"sensitivity/Frontier.lean","line":20,"axioms":null}
+{"name":"SourceRisk.five","path":"sensitivity/Frontier.lean","line":22,"axioms":null}
+{"name":"SourceRisk.frontier","path":"sensitivity/Frontier.lean","line":32,"axioms":null}
+{"name":"SourceRisk.attain40","path":"sensitivity/Frontier.lean","line":42,"axioms":null}
+{"name":"SourceRisk.attain42","path":"sensitivity/Frontier.lean","line":46,"axioms":null}

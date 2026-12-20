@@ -1,0 +1,538 @@
+{
+  "10.1002/cpa.20124": {
+    "code": "302",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/cpa.20124"
+  },
+  "10.1007/978-1-4614-0772-0_5": {
+    "code": "302",
+    "url": "https://link.springer.com/10.1007/978-1-4614-0772-0_5"
+  },
+  "10.1007/978-3-540-30110-3_26": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/978-3-540-30110-3_26"
+  },
+  "10.1007/bf01581204": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/BF01581204"
+  },
+  "10.1007/s00041-008-9035-z": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s00041-008-9035-z"
+  },
+  "10.1007/s00211-016-0842-x": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s00211-016-0842-x"
+  },
+  "10.1007/s00365-007-9005-8": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s00365-007-9005-8"
+  },
+  "10.1007/s00454-005-1220-0": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s00454-005-1220-0"
+  },
+  "10.1007/s10107-009-0306-5": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10107-009-0306-5"
+  },
+  "10.1007/s10107-010-0422-2": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10107-010-0422-2"
+  },
+  "10.1007/s10114-015-4234-4": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10114-015-4234-4"
+  },
+  "10.1007/s10208-004-0162-x": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10208-004-0162-x"
+  },
+  "10.1007/s10208-014-9191-2": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10208-014-9191-2"
+  },
+  "10.1007/s10440-014-9984-y": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10440-014-9984-y"
+  },
+  "10.1007/s10851-009-0179-5": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10851-009-0179-5"
+  },
+  "10.1007/s10957-012-0245-9": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s10957-012-0245-9"
+  },
+  "10.1007/s11263-010-0357-3": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s11263-010-0357-3"
+  },
+  "10.1007/s40305-013-0010-2": {
+    "code": "302",
+    "url": "http://link.springer.com/10.1007/s40305-013-0010-2"
+  },
+  "10.1016/j.acha.2006.09.003": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520306001175"
+  },
+  "10.1016/j.acha.2007.02.002": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520307000188"
+  },
+  "10.1016/j.acha.2007.10.002": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S106352030700108X"
+  },
+  "10.1016/j.acha.2008.07.002": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520308000638"
+  },
+  "10.1016/j.acha.2009.08.002": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520309000864"
+  },
+  "10.1016/j.acha.2009.10.004": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520309001158"
+  },
+  "10.1016/j.acha.2010.11.002": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S106352031000120X"
+  },
+  "10.1016/j.acha.2011.07.001": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520311000790"
+  },
+  "10.1016/j.acha.2012.07.010": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520312001273"
+  },
+  "10.1016/j.acha.2013.10.003": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520313000948"
+  },
+  "10.1016/j.acha.2014.12.001": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520314001419"
+  },
+  "10.1016/j.acha.2015.02.003": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1063520315000196"
+  },
+  "10.1016/j.crma.2008.03.014": {
+    "code": "302",
+    "url": "https://comptes-rendus.academie-sciences.fr/mathematique/articles/10.1016/j.crma.2008.03.014/"
+  },
+  "10.1016/j.jco.2010.04.004": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0885064X10000282"
+  },
+  "10.1016/j.laa.2009.08.005": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0024379509004066"
+  },
+  "10.1016/j.media.2011.06.001": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1361841511000843"
+  },
+  "10.1016/j.sigpro.2010.05.025": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0165168410002276"
+  },
+  "10.1016/j.sigpro.2012.12.017": {
+    "code": "302",
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0165168412004598"
+  },
+  "10.1073/pnas.0437847100": {
+    "code": "302",
+    "url": "https://pnas.org/doi/full/10.1073/pnas.0437847100"
+  },
+  "10.1088/0266-5611/23/4/008": {
+    "code": "302",
+    "url": "https://iopscience.iop.org/article/10.1088/0266-5611/23/4/008"
+  },
+  "10.1088/0266-5611/24/3/035020": {
+    "code": "302",
+    "url": "https://iopscience.iop.org/article/10.1088/0266-5611/24/3/035020"
+  },
+  "10.1088/0266-5611/24/6/065014": {
+    "code": "302",
+    "url": "https://iopscience.iop.org/article/10.1088/0266-5611/24/6/065014"
+  },
+  "10.1093/imaiai/iau005": {
+    "code": "302",
+    "url": "https://academic.oup.com/imaiai/article-lookup/doi/10.1093/imaiai/iau005"
+  },
+  "10.1109/allerton.2008.4797556": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4797556/"
+  },
+  "10.1109/allerton.2008.4797608": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4797608/"
+  },
+  "10.1109/allerton.2009.5394834": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5394834/"
+  },
+  "10.1109/ciss.2006.286463": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4067804/"
+  },
+  "10.1109/ciss.2010.5464880": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5464880/"
+  },
+  "10.1109/icassp.2005.1416408": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1416408/"
+  },
+  "10.1109/icassp.2008.4518502": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4518502/"
+  },
+  "10.1109/icassp.2009.4960226": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/4960226"
+  },
+  "10.1109/icdsp.2009.5201211": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5201211/"
+  },
+  "10.1109/jstsp.2007.910264": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4407760/"
+  },
+  "10.1109/jstsp.2009.2039172": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5419037/"
+  },
+  "10.1109/jstsp.2009.2039178": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5419058/"
+  },
+  "10.1109/lsp.2007.898300": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4303060/"
+  },
+  "10.1109/map.2015.2397092": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7046378/"
+  },
+  "10.1109/tgrs.2013.2272076": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6568877/"
+  },
+  "10.1109/tim.2016.2521223": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7426836/"
+  },
+  "10.1109/tip.2014.2329449": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6827224/"
+  },
+  "10.1109/tip.2015.2511584": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7362209/"
+  },
+  "10.1109/tit.2004.828141": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1302316/"
+  },
+  "10.1109/tit.2004.834793": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1337101/"
+  },
+  "10.1109/tit.2004.839492": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1377501/"
+  },
+  "10.1109/tit.2005.855614": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1512430/"
+  },
+  "10.1109/tit.2006.871582": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1614066/"
+  },
+  "10.1109/tit.2009.2016006": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4839056/"
+  },
+  "10.1109/tit.2009.2016018": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4839045/"
+  },
+  "10.1109/tit.2009.2025528": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5208528/"
+  },
+  "10.1109/tit.2009.2030471": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5290295/"
+  },
+  "10.1109/tit.2010.2043876": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5452189/"
+  },
+  "10.1109/tit.2010.2048466": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/5484983/"
+  },
+  "10.1109/tit.2010.2054653": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5550495/"
+  },
+  "10.1109/tit.2010.2054730": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5550400/"
+  },
+  "10.1109/tit.2010.2094817": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5695122/"
+  },
+  "10.1109/tit.2011.2104999": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5714248/"
+  },
+  "10.1109/tit.2011.2111771": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5730578/"
+  },
+  "10.1109/tit.2011.2143890": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5773047/"
+  },
+  "10.1109/tit.2011.2161794": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5967912/"
+  },
+  "10.1109/tit.2011.2165825": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6034753/"
+  },
+  "10.1109/tit.2011.2171529": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6122004/"
+  },
+  "10.1109/tit.2011.2174612": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6069859/"
+  },
+  "10.1109/tit.2012.2191612": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6172580/"
+  },
+  "10.1109/tit.2012.2196256": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6189388/"
+  },
+  "10.1109/tit.2012.2232347": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6376185/"
+  },
+  "10.1109/tit.2013.2243201": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6471235/"
+  },
+  "10.1109/tit.2013.2254172": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6484162/"
+  },
+  "10.1109/tit.2013.2277451": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6576276/"
+  },
+  "10.1109/tit.2014.2308171": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6748087/"
+  },
+  "10.1109/tit.2014.2310482": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6762942/"
+  },
+  "10.1109/tit.2016.2524628": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7398041/"
+  },
+  "10.1109/tmi.2014.2330426": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/6832623"
+  },
+  "10.1109/tnnls.2012.2197412": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/6205396/"
+  },
+  "10.1109/tpami.2011.156": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5975166/"
+  },
+  "10.1109/tsp.2002.808076": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/1179771/"
+  },
+  "10.1109/tsp.2006.881263": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4014378/"
+  },
+  "10.1109/tsp.2008.927802": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4553693/"
+  },
+  "10.1109/tsp.2008.928503": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4563434/"
+  },
+  "10.1109/tsp.2009.2020750": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4814546/"
+  },
+  "10.1109/tsp.2009.2020754": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/4813252/"
+  },
+  "10.1109/tsp.2009.2034936": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5290058/"
+  },
+  "10.1109/tsp.2010.2044837": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5424069/"
+  },
+  "10.1109/tsp.2010.2082536": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5593914/"
+  },
+  "10.1109/tsp.2011.2107904": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5701799/"
+  },
+  "10.1109/tsp.2011.2157913": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5776709/"
+  },
+  "10.1109/tsp.2011.2161982": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/5954192/"
+  },
+  "10.1109/tsp.2011.2169249": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6025311/"
+  },
+  "10.1109/tsp.2012.2203124": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6213142/"
+  },
+  "10.1109/tsp.2012.2218810": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/6302206/"
+  },
+  "10.1109/tsp.2013.2259164": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6506110/"
+  },
+  "10.1109/tsp.2013.2273443": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6560426/"
+  },
+  "10.1109/tsp.2013.2281030": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6589953/"
+  },
+  "10.1109/tsp.2014.2309076": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6750753/"
+  },
+  "10.1109/tsp.2014.2318139": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6799311/"
+  },
+  "10.1109/tsp.2014.2385036": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/6994869/"
+  },
+  "10.1109/tsp.2015.2401536": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7035075/"
+  },
+  "10.1109/tsp.2015.2412915": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/7060714/"
+  },
+  "10.1109/tsp.2015.2420541": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7080862/"
+  },
+  "10.1109/tsp.2015.2468676": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7202899/"
+  },
+  "10.1109/tsp.2016.2595499": {
+    "code": "302",
+    "url": "https://ieeexplore.ieee.org/document/7524721/"
+  },
+  "10.1109/tsp.2016.2601299": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7547360/"
+  },
+  "10.1109/tsp.2016.2634550": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7763885/"
+  },
+  "10.1109/tsp.2016.2639467": {
+    "code": "302",
+    "url": "http://ieeexplore.ieee.org/document/7782855/"
+  },
+  "10.1137/050626090": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/050626090"
+  },
+  "10.1137/060657704": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/060657704"
+  },
+  "10.1137/060669498": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/060669498"
+  },
+  "10.1137/080716542": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/080716542"
+  },
+  "10.1137/090757034": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/090757034"
+  },
+  "10.1137/100781894": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/100781894"
+  },
+  "10.1137/110837681": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/110837681"
+  },
+  "10.1137/120872802": {
+    "code": "302",
+    "url": "https://epubs.siam.org/doi/10.1137/120872802"
+  },
+  "10.1142/s0219691311003955": {
+    "code": "302",
+    "url": "https://www.worldscientific.com/doi/abs/10.1142/S0219691311003955"
+  },
+  "10.1145/1859204.1859229": {
+    "code": "302",
+    "url": "https://dl.acm.org/doi/10.1145/1859204.1859229"
+  },
+  "10.1155/2013/192795": {
+    "code": "302",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1155/2013/192795"
+  },
+  "10.1186/1687-6180-2013-76": {
+    "code": "302",
+    "url": "https://asp-eurasipjournals.springeropen.com/articles/10.1186/1687-6180-2013-76"
+  },
+  "10.1214/07-aoas131": {
+    "code": "302",
+    "url": "https://projecteuclid.org/journals/annals-of-applied-statistics/volume-1/issue-2/Pathwise-coordinate-optimization/10.1214/07-AOAS131.full"
+  }
+}
