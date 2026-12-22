@@ -5,6 +5,7 @@ Open-source **Lean 4.19.0 + Mathlib** formalization corpus and sanitized bibliog
 - **Live Publication Portal**: [https://www.errxiv.org/](https://www.errxiv.org/) (mirror: [https://errxiv.com/](https://errxiv.com/))
 - **Machine-Readable Bidirectional Index**: [`index/errxiv_bidirectional_index.json`](index/errxiv_bidirectional_index.json) (`errXiv` dossiers ↔ `.lean` files & line numbers)
 - **Portal Dataset & LLM Dossiers**: [`/data/issues.json`](https://www.errxiv.org/data/issues.json) · [`/llms.txt`](https://www.errxiv.org/llms.txt) · [`/llms-full.txt`](https://www.errxiv.org/llms-full.txt)
+- **Official Channels**: [X (`@errxiv`)](https://x.com/errxiv) · [Bluesky (`@errxiv.org`)](https://bsky.app/profile/errxiv.org) · [Mathstodon (`@errXiv@mathstodon.xyz`)](https://mathstodon.xyz/@errXiv) · [YouTube (`@errxiv`)](https://www.youtube.com/@errxiv) · [Reddit (`u/errXiv`)](https://www.reddit.com/user/errXiv/) · [Hacker News (`errXiv`)](https://news.ycombinator.com/user?id=errXiv) · [Email (`contact@errxiv.org`)](mailto:contact@errxiv.org)
 
 ## Repository Layout
 
